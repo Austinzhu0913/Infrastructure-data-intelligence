@@ -48,7 +48,7 @@ def amount(value):
     require(x.is_finite(),"Nonfinite value")
     return format(x,"f")
 
-def parse(raw):
+def parse(raw, country="BD", iso3="BGD"):
     require(len(raw)<=LIMIT,"Source exceeds size limit")
     # The publisher supplies UTF-8 XML. Reject DTD/entity declarations before parse.
     text=raw.decode("utf-8-sig")
@@ -64,10 +64,10 @@ def parse(raw):
         seen.add(aid)
         org=act.find("reporting-org")
         require(org is not None and org.get("ref")==ORG,"Unexpected publisher")
-        require([r.get("code") for r in act.findall("recipient-country")]==["BD"] and not act.findall("recipient-region"),"Not a single Bangladesh activity")
+        require([r.get("code") for r in act.findall("recipient-country")]==[country] and not act.findall("recipient-region"),f"Not a single {country} activity")
         status=act.find("activity-status")
         status_code=status.get("code") if status is not None else None
-        activities.append((aid,"BGD",status_code,act.get("default-currency")))
+        activities.append((aid,iso3,status_code,act.get("default-currency")))
         for ordinal,tx in enumerate(act.findall("transaction"),1):
             kind=tx.find("transaction-type")
             require(kind is not None and bool(kind.get("code")),"Missing transaction type")
