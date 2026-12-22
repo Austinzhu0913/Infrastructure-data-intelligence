@@ -1,0 +1,17 @@
+{
+  "n": 10,
+  "top1_accuracy": 1,
+  "baseline_accuracy": 1,
+  "accepted_coverage": 0.9,
+  "accepted_accuracy": 1,
+  "review_count": 1,
+  "warning": "Small convenience sample with manual labels; not a representative validation benchmark.",
+  "threshold": 0.5,
+  "margin": 0.1,
+  "model": "MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33",
+  "provenance": {
+    "workflow_run": 50973696338,
+    "workflow_url": "https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50973696338",
+    "date": "2026-12-22"
+  }
+}

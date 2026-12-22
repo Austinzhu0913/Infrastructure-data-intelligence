@@ -1,0 +1,49 @@
+{
+  "boundary_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+  "boundary_sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+  "comparison_year": "2022",
+  "indicators": [
+    {
+      "indicator": "EG.ELC.ACCS.ZS",
+      "year": 2022,
+      "countries_observed": 12,
+      "countries_with_population_estimate": 12,
+      "estimated_people_without_access_observed_countries": 34512385,
+      "highest_gap_country": "NPL",
+      "highest_gap_pp": 8.700000000000003
+    },
+    {
+      "indicator": "IT.NET.USER.ZS",
+      "year": 2022,
+      "countries_observed": 11,
+      "countries_with_population_estimate": 11,
+      "estimated_people_without_access_observed_countries": 916117555,
+      "highest_gap_country": "BGD",
+      "highest_gap_pp": 58.38349915
+    },
+    {
+      "indicator": "SH.H2O.BASW.ZS",
+      "year": 2022,
+      "countries_observed": 12,
+      "countries_with_population_estimate": 12,
+      "estimated_people_without_access_observed_countries": 150531750,
+      "highest_gap_country": "KHM",
+      "highest_gap_pp": 19.140045076214705
+    },
+    {
+      "indicator": "SH.STA.BASS.ZS",
+      "year": 2022,
+      "countries_observed": 12,
+      "countries_with_population_estimate": 12,
+      "estimated_people_without_access_observed_countries": 525824627,
+      "highest_gap_country": "BGD",
+      "highest_gap_pp": 36.3497288701768
+    }
+  ],
+  "provenance": {
+    "workflow_run": 50973016579,
+    "commit": "8a89c264a4d7c6743732b7f71bff4e27521c4f9b",
+    "retrieval_date": "2026-12-22",
+    "note": "Extracted from successful workflow logs; indicators are WDI observations and estimated service-use gaps, not financing requirements."
+  }
+}

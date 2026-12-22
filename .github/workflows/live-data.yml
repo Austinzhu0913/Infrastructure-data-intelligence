@@ -1,0 +1,49 @@
+name: Live infrastructure data and maps
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/live-gis-ai, main]
+    paths:
+      - pipeline.py
+      - geospatial.py
+      - .github/workflows/live-data.yml
+permissions:
+  contents: read
+jobs:
+  live-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v
+      - run: python pipeline.py --start 2010 --end 2024 --year 2022
+      - run: python geospatial.py
+      - name: Validate observed data and report coverage
+        run: |
+          python - <<'PY'
+          import csv, json, sqlite3
+          from pathlib import Path
+          db=sqlite3.connect("data/infrastructure.sqlite")
+          n=db.execute("select count(*) from observations").fetchone()[0]
+          assert n == 1080, n
+          counts=dict(db.execute("select status,count(*) from observations group by status"))
+          assert counts.get("observed",0) > 0
+          assert counts.get("invalid",0) == 0
+          rows=list(csv.DictReader(open("outputs/access_gaps.csv")))
+          assert len(rows)==48 and any(r["status"]=="observed" for r in rows)
+          print("LIVE_STATUS_COUNTS",json.dumps(counts))
+          print("COVERAGE",Path("outputs/coverage.csv").read_text())
+          print("GIS_SUMMARY",Path("outputs/maps/summary.json").read_text())
+          assert len(list(Path("outputs/maps").glob("*.svg")))==4
+          assert len(json.loads(Path("outputs/maps/access_gaps.geojson").read_text())["features"])==48
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: infrastructure-live-data-and-maps
+          path: |
+            outputs/
+            data/infrastructure.sqlite
+          retention-days: 30

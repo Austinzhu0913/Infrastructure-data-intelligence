@@ -1,0 +1,7 @@
+indicator,expected_rows,observed_rows,missing_rows,not_returned_rows,invalid_rows,coverage_pct
+EG.ELC.ACCS.ZS,180,180,0,0,0,100.0
+IT.NET.USER.ZS,180,177,3,0,0,98.33
+NY.GDP.PCAP.KD,180,180,0,0,0,100.0
+SH.H2O.BASW.ZS,180,180,0,0,0,100.0
+SH.STA.BASS.ZS,180,180,0,0,0,100.0
+SP.POP.TOTL,180,180,0,0,0,100.0

@@ -1,0 +1,34 @@
+name: AI project triage evaluation
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/live-gis-ai, main]
+    paths:
+      - ai_triage.py
+      - examples/project_summaries.json
+      - .github/workflows/ai-evaluation.yml
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU inference dependencies
+        run: |
+          pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.51.3 sentencepiece protobuf
+      - run: python ai_triage.py
+        env:
+          TOKENIZERS_PARALLELISM: 'false'
+          OMP_NUM_THREADS: '2'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ai-triage-predictions
+          path: outputs/ai/
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,33 @@
+name: Generative extraction validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/live-gis-ai, main]
+    paths:
+      - llm_extract.py
+      - examples/project_summaries.json
+      - .github/workflows/generative-validation.yml
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.51.3
+      - run: python llm_extract.py --limit 4
+        env:
+          TOKENIZERS_PARALLELISM: 'false'
+          OMP_NUM_THREADS: '2'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: generative-extractions
+          path: outputs/generative/
+          if-no-files-found: error
+          retention-days: 30
