@@ -1,0 +1,50 @@
+[
+  {
+    "project_id": "P163328",
+    "basis": "original_approval",
+    "amount_usd": 82000000,
+    "as_of": "2020-03-27",
+    "source": "https://www.worldbank.org/en/news/press-release/2020/03/27/new-world-bank-project-to-provide-safe-resilient-and-well-performing-roads-in-himachal-pradesh-india",
+    "note": "Original approved financing; not a same-date net commitment."
+  },
+  {
+    "project_id": "P181032",
+    "basis": "original_approval",
+    "amount_usd": 1500000000,
+    "as_of": "2023-06-29",
+    "source": "https://www.worldbank.org/en/news/press-release/2023/06/29/world-bank-approves-1-5-billion-in-financing-to-support-india-s-low-carbon-transition",
+    "note": "Original approved financing; policy operation."
+  },
+  {
+    "project_id": "P181423",
+    "basis": "original_approval",
+    "amount_usd": 1000000000,
+    "as_of": "2024-06-10",
+    "source": "https://www.worldbank.org/en/news/press-release/2024/06/09/pakistan-world-bank-approves-1-billion-additional-financing-for-dasu-hydropower-project-to-support-the-transition-to-cle",
+    "note": "Second additional financing approval; not the entire parent project."
+  },
+  {
+    "project_id": "P161086",
+    "basis": "original_approval",
+    "amount_usd": 295000000,
+    "as_of": "2020-06-19",
+    "source": "https://www.worldbank.org/en/news/press-release/2020/06/19/world-bank-provides-bangladesh-over-1-billion-to-create-quality-jobs-and-respond-to-covid-19-pandemic",
+    "note": "Original approved amount."
+  },
+  {
+    "project_id": "P161086",
+    "basis": "later_net_ida_commitment",
+    "amount_usd": 146640000,
+    "as_of": "2025-09",
+    "source": "https://documents1.worldbank.org/curated/en/099092925035535145/pdf/P161086-cdbd6fea-6fc2-4ba7-b64b-43a823de438b.pdf",
+    "note": "Public restructuring paper, disbursement summary: IDA net commitment 146.64m; narrative reports 175m cancellation and 120m project budget. Different dates/bases; not a correction to API field."
+  },
+  {
+    "project_id": "P161086",
+    "basis": "later_project_budget",
+    "amount_usd": 120000000,
+    "as_of": "2025-09",
+    "source": "https://documents1.worldbank.org/curated/en/099092925035535145/pdf/P161086-cdbd6fea-6fc2-4ba7-b64b-43a823de438b.pdf",
+    "note": "Narrative reports cancellation of 175m from original 295m and project budget 120m; different measure from net IDA commitment."
+  }
+]
