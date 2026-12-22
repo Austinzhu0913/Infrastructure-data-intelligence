@@ -1,0 +1,22 @@
+name: ADB IATI Bangladesh live ingestion
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/adb-sovereign-ingestion]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v
+      - run: python adb_projects.py --output outputs/adb_iati
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adb-iati-bangladesh
+          path: outputs/adb_iati/
