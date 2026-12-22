@@ -85,6 +85,19 @@ Generated files:
 
 The database is refreshed by primary key (country, year, indicator), after all requested series have been fetched. Each observation retains its source update date when supplied and UTC retrieval timestamp. A refresh replaces current values rather than preserving historical vintages.
 
+## World Bank project-finance pilot
+
+The separate `mdb_projects.py` module adds project-level financing intelligence for Bangladesh, India and Pakistan (calendar approval years 2020–2024 by default). It covers **all sectors**, active/closed projects attributable to a single selected country, not only infrastructure. Current commitments at retrieval are grouped by approval year; they are not historical annual approvals, disbursements, project costs, total co-financing or capital requirements. Do not sum total, IBRD and IDA columns together. Regional/multi-country records are excluded and counted in the quality report.
+
+Source: World Bank, [Projects & Operations data catalog](https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations), licensed CC BY 4.0 as listed in the catalog; [dataset terms](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets). Data transformations: country-code mapping, date/status filtering, USD-million to USD conversion, project-ID uniqueness checks and country/year aggregation. The `curr_*_commitment` field convention is described in [World Bank API client documentation](https://m-muecke.github.io/worldbank/reference/wb_project.html). This independent research is not endorsed by the World Bank.
+
+```bash
+python -m unittest -v test_mdb_projects
+python mdb_projects.py --output outputs/mdb
+```
+
+The pipeline fetches bounded, paginated queries ordered by project ID; refuses incomplete pages, inconsistent totals, duplicates and invalid amounts; preserves null rather than zero; logs exclusions; and creates a separate SQLite database, project and country-year CSVs, and quality/provenance JSON. Country/year summaries include only observed groups, not an imputed complete grid. Sector source fields are retained as raw JSON where returned; no sector-specific funding allocation is attempted. CSV source text receives formula-injection protection. The live run uploads generated artifacts rather than committing raw project records. As-of commitment amounts and API responses can change; the output hash identifies normalized rows, not a historical vintage guarantee. Next steps: validate sector taxonomy and allocation, extend country coverage, compare with other MDBs and join country/year summaries to WDI only with explicit coverage/measurement caveats.
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.
