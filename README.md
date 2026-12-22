@@ -122,6 +122,17 @@ python mdb_finance_basis.py --artifact world-bank-projects-pilot.zip --output ou
 
 Use the same archived pilot artifact referenced above. This produces `finance_basis.sqlite`, `financing_observations.csv` and `finance_basis_report.json`. The supported `summarize` function permits only one API basis and one retrieval snapshot at a time, retains missing counts, and rejects documentary or mixed-basis totals. These controls are application-level; arbitrary SQL can still bypass the aggregation policy. The three API fields overlap; never add their totals. Documentary observations are selected evidence rather than a representative sample and are not verified same-date net exposures. This schema is a basis-preserving pilot, not a completed cross-MDB accounting harmonization. No new primary source records or inferred co-financing are introduced.
 
+### Expanded country and sector coverage
+
+The three-country pilot remains the default. An explicit extended query covers the same 12 economies as WDI, for the 2020–2024 approval cohort. The separate sector screen uses selected exact labels from the [World Bank sector taxonomy](https://projects.worldbank.org/en/projects-operations/project-sector): energy, transport, water/sanitation/waste (including irrigation), and ICT infrastructure. It preserves source labels and distinguishes missing, unrecognized, no selected-label match, and positive match. A positive match denotes a relevant sector tag, not necessarily physical asset investment. A negative match does not prove a project is outside infrastructure. No project-title inference or amount allocation is used; multi-sector counts overlap.
+
+```bash
+python mdb_projects.py --countries BD KH IN ID LA MN NP PK PH LK TH VN --output outputs/mdb_expanded
+python mdb_sector_coverage.py --source outputs/mdb_expanded --output outputs/mdb_sector
+```
+
+The sector database and CSV reports are separate from the financing ledger. They include project classifications, unique source labels, project-group memberships and country counts. The input is reconciled before classification. No sector financing totals are calculated because source labels alone provide no defensible allocation weights. Current API amount fields remain subject to the financing reconciliation caveats above. Historical three-country audit workflows continue to use their original archived snapshot.
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.
