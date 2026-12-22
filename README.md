@@ -111,6 +111,17 @@ python mdb_reconcile.py --artifact world-bank-projects-pilot.zip
 
 Use the original [pilot artifact](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50998356334/artifacts/17521673422) (retention applies). The independent read-only audit compares SQLite, both CSVs, embedded metadata, counts, sums and normalized-row SHA-256; it generates `outputs/mdb_reconciliation.json` with project-level field differences and [dated reference evidence](examples/mdb_reference_checks.json). Internal reconciliation does not establish external accuracy, current net commitments or the cause of field differences. Do not use the API totals as comparable lending exposure or estimated infrastructure financing without further reconciliation. Expansion and sector allocation are deferred until that basis is established.
 
+### Typed financing-basis ledger
+
+The independent `mdb_finance_basis.py` module converts the reconciled pilot snapshot into a separate long-form SQLite observation ledger. It retains three API fields per project (including null values) and the selected documentary reference observations, without replacing any original value. The six basis labels distinguish API total, IBRD and IDA fields from original approval, later net IDA commitment and later project budget. Source URLs, retrieval timestamps, reference dates and date precision are retained separately; financial effective dates remain unknown, rather than treating the API retrieval or document date as a verified effective date.
+
+```bash
+python -m unittest -v test_mdb_finance_basis
+python mdb_finance_basis.py --artifact world-bank-projects-pilot.zip --output outputs/finance_basis
+```
+
+Use the same archived pilot artifact referenced above. This produces `finance_basis.sqlite`, `financing_observations.csv` and `finance_basis_report.json`. The supported `summarize` function permits only one API basis and one retrieval snapshot at a time, retains missing counts, and rejects documentary or mixed-basis totals. These controls are application-level; arbitrary SQL can still bypass the aggregation policy. The three API fields overlap; never add their totals. Documentary observations are selected evidence rather than a representative sample and are not verified same-date net exposures. This schema is a basis-preserving pilot, not a completed cross-MDB accounting harmonization. No new primary source records or inferred co-financing are introduced.
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.
