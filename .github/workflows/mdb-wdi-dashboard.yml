@@ -1,0 +1,42 @@
+name: Archived MDB WDI dashboard
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/mdb-wdi-research-dashboard]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: infrastructure-live-data-and-maps
+          run-id: 50973016579
+          github-token: ${{ github.token }}
+          path: archive/wdi
+      - uses: actions/download-artifact@v4
+        with:
+          name: mdb-expanded-country-sector
+          run-id: 51018337962
+          github-token: ${{ github.token }}
+          path: archive/mdb
+      - run: python -m unittest -v
+      - run: python mdb_wdi_dashboard.py --wdi archive/wdi --mdb archive/mdb
+      - name: Verify checked-in derived assets when present
+        run: |
+          if test -f assets/mdb_wdi_dashboard.svg; then cmp assets/mdb_wdi_dashboard.svg outputs/mdb_wdi/mdb_wdi_dashboard.svg; fi
+          if test -f docs/mdb_wdi_research_brief.md; then cmp docs/mdb_wdi_research_brief.md outputs/mdb_wdi/mdb_wdi_research_brief.md; fi
+          if test -f results/2026-12-22/mdb_wdi_summary.json; then cmp results/2026-12-22/mdb_wdi_summary.json outputs/mdb_wdi/mdb_wdi_summary.json; fi
+      - name: Publication payload
+        run: |
+          python -c 'import json,pathlib; p=pathlib.Path("outputs/mdb_wdi"); print("PUBLICATION_PAYLOAD:"+json.dumps({n:(p/n).read_text() for n in ("mdb_wdi_dashboard.svg","mdb_wdi_research_brief.md","mdb_wdi_summary.json")},ensure_ascii=True))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mdb-wdi-dashboard
+          path: outputs/mdb_wdi/
