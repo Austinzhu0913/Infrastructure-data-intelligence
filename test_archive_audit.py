@@ -36,6 +36,15 @@ class ArchiveAuditTests(unittest.TestCase):
         self.assertEqual(r["trends"][0]["change_pp"],25)
         self.assertEqual(r["gaps"][0]["estimated_people_without_access_observed_countries"],50)
 
+    def test_half_up_and_canonical_country_order(self):
+        def modify(rows):
+            for x in rows:
+                if x["year"]==2011 and x["indicator"]==ACCESS[0]:
+                    x["value"]="70.225"
+        result=compute(fixture(modify), countries=("BBB","AAA"),first=2010,last=2011,start=2010,end=2011)
+        self.assertEqual(result["trends"][0]["countries"],["AAA","BBB"])
+        self.assertEqual(result["trends"][0]["change_pp"],20.23)
+
     def test_missing_not_zero(self):
         def modify(rows):
             for x in rows:
