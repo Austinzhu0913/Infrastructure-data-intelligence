@@ -1,0 +1,47 @@
+{
+  "dataset_kind": "synthetic",
+  "retrieved_utc": "2026-12-22T00:00:00+00:00",
+  "rights_basis": "Original fictional records for testing only; not AIIB project data.",
+  "rights_reference": "Repository synthetic fixture",
+  "projects": [
+    {
+      "project_id": "SYN-001",
+      "member": "Fictional economy A",
+      "iso3": "AAA",
+      "sector": "Energy",
+      "financing_type": "Sovereign",
+      "approval_date": "2024-07-01",
+      "amount": "12.5",
+      "currency": "USD",
+      "unit": "million",
+      "source_url": "https://example.invalid/synthetic/001",
+      "status": "Approved"
+    },
+    {
+      "project_id": "SYN-002",
+      "member": "Fictional economy B",
+      "iso3": "BBB",
+      "sector": "Transport",
+      "financing_type": "Nonsovereign",
+      "approval_date": "2025-01-22",
+      "amount": "3.25",
+      "currency": "EUR",
+      "unit": "million",
+      "source_url": "https://example.invalid/synthetic/002",
+      "status": "Approved"
+    },
+    {
+      "project_id": "SYN-003",
+      "member": "Fictional multicountry",
+      "iso3": null,
+      "sector": "Multi-sector",
+      "financing_type": "Sovereign",
+      "approval_date": "2024-09-01",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "source_url": "https://example.invalid/synthetic/003",
+      "status": "Approved"
+    }
+  ]
+}

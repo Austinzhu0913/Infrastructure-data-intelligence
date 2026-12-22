@@ -141,6 +141,17 @@ python mdb_sector_coverage.py --source outputs/mdb_expanded --output outputs/mdb
 
 The sector database and CSV reports are separate from the financing ledger. They include project classifications, unique source labels, project-group memberships and country counts. The input is reconciled before classification. No sector financing totals are calculated because source labels alone provide no defensible allocation weights. Current API amount fields remain subject to the financing reconciliation caveats above. Historical three-country audit workflows continue to use their original archived snapshot.
 
+## AIIB authorized-data import (synthetic verification only)
+
+The [AIIB official project list](https://www.aiib.org/en/projects/list/index.html) and detail pages expose project-level approval metadata. The [website copyright notice](https://www.aiib.org/en/general/copyright/index.html) restricts use and redistribution; no applicable open redistribution permission for the complete project dataset has been established. Consult the [AIIB public information contact](https://www.aiib.org/en/contact/index.html) before publishing any derived project data. This repository contains original import code and fictional test records only, not AIIB project data.
+
+```bash
+python -m unittest -v test_aiib_projects
+python aiib_projects.py --input examples/aiib_synthetic.json --output outputs/aiib_synthetic
+```
+
+The input JSON envelope requires a dataset kind, timezone-aware retrieval timestamp, rights basis, evidence reference and project records. For authorized local inputs, the operator must independently establish permission before supplying data; the declaration is recorded, not authenticated by software. Keep private input and output files outside version control. The importer performs no network requests. It accepts only explicitly approved records with a financing approval date, keeps six-digit IDs as strings, separates currency and source unit, normalizes decimal amounts without FX conversion, preserves missing amounts and unallocated member records, and flags discrepancies between URL year and approval year. It refuses duplicate IDs and output overwrites. The amount basis is AIIB-reported approved funding, not World Bank API current commitment fields, disbursements or net exposure. No financing sums across currencies, institutions or measures are calculated. CI runs fictional input only and uploads no data artifacts. This is a tested adapter, **not a live AIIB database or a verified cross-MDB comparison**.
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.
