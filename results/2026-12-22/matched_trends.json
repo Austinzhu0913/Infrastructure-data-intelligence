@@ -1,0 +1,96 @@
+{
+  "start_year": 2010,
+  "end_year": 2022,
+  "weighting": "unweighted matched-country arithmetic mean",
+  "results": [
+    {
+      "indicator": "EG.ELC.ACCS.ZS",
+      "matched_economies": 12,
+      "countries": [
+        "BGD",
+        "IND",
+        "IDN",
+        "KHM",
+        "LAO",
+        "LKA",
+        "MNG",
+        "NPL",
+        "PAK",
+        "PHL",
+        "THA",
+        "VNM"
+      ],
+      "start_mean_pct": 77.43,
+      "end_mean_pct": 97.66,
+      "change_pp": 20.23
+    },
+    {
+      "indicator": "IT.NET.USER.ZS",
+      "matched_economies": 11,
+      "countries": [
+        "BGD",
+        "IND",
+        "IDN",
+        "KHM",
+        "LAO",
+        "LKA",
+        "MNG",
+        "NPL",
+        "PHL",
+        "THA",
+        "VNM"
+      ],
+      "start_mean_pct": 12.13,
+      "end_mean_pct": 64.6,
+      "change_pp": 52.47
+    },
+    {
+      "indicator": "SH.H2O.BASW.ZS",
+      "matched_economies": 12,
+      "countries": [
+        "BGD",
+        "IND",
+        "IDN",
+        "KHM",
+        "LAO",
+        "LKA",
+        "MNG",
+        "NPL",
+        "PAK",
+        "PHL",
+        "THA",
+        "VNM"
+      ],
+      "start_mean_pct": 84.6,
+      "end_mean_pct": 91.92,
+      "change_pp": 7.32
+    },
+    {
+      "indicator": "SH.STA.BASS.ZS",
+      "matched_economies": 12,
+      "countries": [
+        "BGD",
+        "IND",
+        "IDN",
+        "KHM",
+        "LAO",
+        "LKA",
+        "MNG",
+        "NPL",
+        "PAK",
+        "PHL",
+        "THA",
+        "VNM"
+      ],
+      "start_mean_pct": 58.78,
+      "end_mean_pct": 81.88,
+      "change_pp": 23.1
+    }
+  ],
+  "provenance": {
+    "workflow_run": 50973016579,
+    "artifact_id": 17511996205,
+    "analysis_date": "2026-12-22",
+    "source": "outputs/panel.csv from verified live workflow"
+  }
+}
