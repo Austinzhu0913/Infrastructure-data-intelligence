@@ -63,9 +63,9 @@ def reconcile(root, references):
     for r in records:
         groups.setdefault((r["iso3"],r["approval_year"]),[]).append(r)
         countries.setdefault(r["iso3"],[]).append(r)
-    require(set(countries)==set(meta["quality"]),"Country coverage mismatch")
-    for c, group in countries.items():
-        q=meta["quality"][c]
+    require(set(countries)=={c for c,q in meta["quality"].items() if q["included"]>0},"Country coverage mismatch")
+    for c,q in meta["quality"].items():
+        group=countries.get(c,[])
         require(len(group)==q["included"] and q["included"]+sum(q["excluded"].values())==q["api_total"],f"Country count mismatch: {c}")
     summary=[]
     for (c,y),group in sorted(groups.items()):
