@@ -1,0 +1,13 @@
+{
+  "source_workflow_run": 50973016579,
+  "source_artifact_id": 17511996205,
+  "comparison_year": 2022,
+  "retrieved_on": "2026-12-22",
+  "assets_sha256": {
+    "EG_ELC_ACCS_ZS.svg": "a2bef855cba91ac3bb5315d05ce4936a5863155ec98a2fd801129146282271c3",
+    "IT_NET_USER_ZS.svg": "f7ad7d9bd150fe162b3d6b9ea81c3b87a722ddc2b2843299c091733aaff69c25",
+    "SH_H2O_BASW_ZS.svg": "5813b589659d4ff20209f28f014f6ac7776f10d432a0e6cf04abdbb7d61445cf",
+    "SH_STA_BASS_ZS.svg": "e4f40e9f10728f18033c471fecf1f87e4521608f6d90bcbdcf7fefdcb5dc5204",
+    "dashboard.svg": "f463ab180e4138439e35b982ea0d5eb1255c2f15a5ce9e63bc230bd28505c5cd"
+  }
+}

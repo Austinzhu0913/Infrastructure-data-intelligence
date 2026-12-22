@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="670" viewBox="0 0 1120 670" role="img">
+<title>Infrastructure data intelligence — 2022 service gaps</title>
+<rect x="0" y="0" width="1120" height="670" rx="0" fill="#f1f5f8"/>
+<rect x="0" y="0" width="1120" height="116" rx="0" fill="#16324a"/>
+<text x="36" y="30" font-family="Arial, sans-serif" font-size="14" fill="#b8e4db" font-weight="bold" text-anchor="start">INFRASTRUCTURE DATA INTELLIGENCE  /  RESEARCH SNAPSHOT</text>
+<text x="36" y="70" font-family="Arial, sans-serif" font-size="29" fill="white" font-weight="bold" text-anchor="start">Service access across selected Asian economies</text>
+<text x="36" y="96" font-family="Arial, sans-serif" font-size="14" fill="#d7e4ef" font-weight="normal" text-anchor="start">2022 comparison | World Bank WDI | retrieved 22 Dec 2026</text>
+<rect x="36" y="134" width="253" height="95" rx="8" fill="#fff"/>
+<text x="51" y="157" font-family="Arial, sans-serif" font-size="13" fill="#4e6478" font-weight="normal" text-anchor="start">Economies</text>
+<text x="51" y="190" font-family="Arial, sans-serif" font-size="29" fill="#126c65" font-weight="bold" text-anchor="start">12</text>
+<text x="51" y="212" font-family="Arial, sans-serif" font-size="12" fill="#253b50" font-weight="normal" text-anchor="start">Selected Asian sample</text>
+<rect x="301" y="134" width="253" height="95" rx="8" fill="#fff"/>
+<text x="316" y="157" font-family="Arial, sans-serif" font-size="13" fill="#4e6478" font-weight="normal" text-anchor="start">Panel coverage</text>
+<text x="316" y="190" font-family="Arial, sans-serif" font-size="29" fill="#126c65" font-weight="bold" text-anchor="start">99.72%</text>
+<text x="316" y="212" font-family="Arial, sans-serif" font-size="12" fill="#253b50" font-weight="normal" text-anchor="start">1,077 of 1,080 observations</text>
+<rect x="566" y="134" width="253" height="95" rx="8" fill="#fff"/>
+<text x="581" y="157" font-family="Arial, sans-serif" font-size="13" fill="#4e6478" font-weight="normal" text-anchor="start">Years</text>
+<text x="581" y="190" font-family="Arial, sans-serif" font-size="29" fill="#126c65" font-weight="bold" text-anchor="start">2010–24</text>
+<text x="581" y="212" font-family="Arial, sans-serif" font-size="12" fill="#253b50" font-weight="normal" text-anchor="start">Six WDI indicators</text>
+<rect x="831" y="134" width="253" height="95" rx="8" fill="#fff"/>
+<text x="846" y="157" font-family="Arial, sans-serif" font-size="13" fill="#4e6478" font-weight="normal" text-anchor="start">Spatial features</text>
+<text x="846" y="190" font-family="Arial, sans-serif" font-size="29" fill="#126c65" font-weight="bold" text-anchor="start">48</text>
+<text x="846" y="212" font-family="Arial, sans-serif" font-size="12" fill="#253b50" font-weight="normal" text-anchor="start">Four country-level maps</text>
+<rect x="36" y="246" width="625" height="359" rx="8" fill="#fff"/>
+<rect x="679" y="246" width="405" height="359" rx="8" fill="#fff"/>
+<text x="54" y="276" font-family="Arial, sans-serif" font-size="21" fill="#253b50" font-weight="bold" text-anchor="start">Estimated population gap</text>
+<text x="54" y="296" font-family="Arial, sans-serif" font-size="12" fill="#253b50" font-weight="normal" text-anchor="start">Millions of people in economies with valid data</text>
+<text x="697" y="276" font-family="Arial, sans-serif" font-size="20" fill="#253b50" font-weight="bold" text-anchor="start">Where rate and scale differ</text>
+<text x="697" y="296" font-family="Arial, sans-serif" font-size="12" fill="#253b50" font-weight="normal" text-anchor="start">Highest percentage gap vs largest population gap</text>
+<text x="54" y="322" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="start">Internet use</text>
+<rect x="54" y="331" width="500.0" height="22" rx="3" fill="#247b78"/>
+<text x="637" y="348" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="end">916.12</text>
+<text x="54" y="367" font-family="Arial, sans-serif" font-size="11" fill="#586e81" font-weight="normal" text-anchor="start">11/12 economies</text>
+<text x="54" y="387" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="start">Basic sanitation</text>
+<rect x="54" y="396" width="286.98534600180216" height="22" rx="3" fill="#247b78"/>
+<text x="637" y="413" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="end">525.82</text>
+<text x="54" y="432" font-family="Arial, sans-serif" font-size="11" fill="#586e81" font-weight="normal" text-anchor="start">12/12 economies</text>
+<text x="54" y="452" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="start">Basic drinking water</text>
+<rect x="54" y="461" width="82.15744211996898" height="22" rx="3" fill="#247b78"/>
+<text x="637" y="478" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="end">150.53</text>
+<text x="54" y="497" font-family="Arial, sans-serif" font-size="11" fill="#586e81" font-weight="normal" text-anchor="start">12/12 economies</text>
+<text x="54" y="517" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="start">Electricity access</text>
+<rect x="54" y="526" width="18.83622075116768" height="22" rx="3" fill="#247b78"/>
+<text x="637" y="543" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="end">34.51</text>
+<text x="54" y="562" font-family="Arial, sans-serif" font-size="11" fill="#586e81" font-weight="normal" text-anchor="start">12/12 economies</text>
+<text x="697" y="321" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="start">Electricity access</text>
+<text x="697" y="340" font-family="Arial, sans-serif" font-size="13" fill="#253b50" font-weight="normal" text-anchor="start">Rate: Nepal (8.7%)</text>
+<text x="697" y="358" font-family="Arial, sans-serif" font-size="13" fill="#126c65" font-weight="normal" text-anchor="start">Scale: Pakistan (12.2m)</text>
+<text x="697" y="386" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="start">Internet use</text>
+<text x="697" y="405" font-family="Arial, sans-serif" font-size="13" fill="#253b50" font-weight="normal" text-anchor="start">Rate: Bangladesh (58.4%)</text>
+<text x="697" y="423" font-family="Arial, sans-serif" font-size="13" fill="#126c65" font-weight="normal" text-anchor="start">Scale: India (628.6m)</text>
+<text x="697" y="451" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="start">Basic drinking water</text>
+<text x="697" y="470" font-family="Arial, sans-serif" font-size="13" fill="#253b50" font-weight="normal" text-anchor="start">Rate: Cambodia (19.1%)</text>
+<text x="697" y="488" font-family="Arial, sans-serif" font-size="13" fill="#126c65" font-weight="normal" text-anchor="start">Scale: India (79.6m)</text>
+<text x="697" y="516" font-family="Arial, sans-serif" font-size="14" fill="#253b50" font-weight="bold" text-anchor="start">Basic sanitation</text>
+<text x="697" y="535" font-family="Arial, sans-serif" font-size="13" fill="#253b50" font-weight="normal" text-anchor="start">Rate: Bangladesh (36.3%)</text>
+<text x="697" y="553" font-family="Arial, sans-serif" font-size="13" fill="#126c65" font-weight="normal" text-anchor="start">Scale: India (316.2m)</text>
+<text x="36" y="628" font-family="Arial, sans-serif" font-size="12" fill="#4e6478" font-weight="normal" text-anchor="start">Internet use excludes one economy with missing data. Service gaps overlap and cannot be summed.</text>
+<text x="36" y="647" font-family="Arial, sans-serif" font-size="12" fill="#4e6478" font-weight="normal" text-anchor="start">Access and usage proxies do not measure investment-financing needs. National estimates are approximate.</text>
+</svg>
