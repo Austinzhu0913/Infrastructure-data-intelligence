@@ -99,12 +99,14 @@ python llm_extract.py --limit 4
 python llm_extract.py --text-file project_excerpt.txt --source-url https://example.org/public-project
 ```
 
-No paid API credentials are required. Model weights are downloaded from Hugging Face. Run the AI workflows to reproduce inference and inspect output artifacts. The numerical model-evaluation results should only be reported once those runs complete.
+No paid API credentials are required. Model weights are downloaded from Hugging Face. Run the AI workflows to reproduce inference and inspect output artifacts.
+
+**Verified model runs (22 December 2026):** [zero-shot evaluation](results/2026-12-22/ai_evaluation.json) ([workflow](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50973696338)) and [generative extraction validation](results/2026-12-22/generative_validation.json) ([workflow](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50973543755)). On ten manually labeled summaries, zero-shot classification and the keyword baseline both achieved 10/10 top-1 accuracy; 9/10 were accepted at the selected confidence thresholds. This is not evidence of improvement over the baseline. In four generative trials, all outputs passed JSON schema checks, but only three non-null candidate fields passed literal grounding checks and eleven fields were rejected. Semantic correctness has not been independently established. Small-model results motivate evidence gating and human review, not automated database publication.
 
 Additional sources: [Natural Earth](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/), [World Bank Projects & Operations](https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations), [DeBERTa model card](https://huggingface.co/MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33), [Qwen model card](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct). Code licensing does not override upstream model or data licenses.
 
 ## Validation and limitations
 
-Offline tests use synthetic fixtures for pagination, missingness, duplicates, refresh behavior, map bins, model abstention and evidence validation. Live WDI and GIS integration succeeded. Model inference and semantic accuracy are separate from unit tests; this is a research prototype. Future extensions include original-document ingestion and chunking, independent human-labeled benchmark, sector-level investment pipeline linkage, richer geospatial accessibility metrics and temporal data vintages.
+Offline tests use synthetic fixtures for pagination, missingness, duplicates, refresh behavior, map bins, model abstention and evidence validation. All eleven offline regression tests passed after a syntax correction in the AI triage module. Live WDI and GIS integration and both model-inference workflows succeeded. Inference success is not semantic accuracy; this is a research prototype. Future extensions include original-document ingestion and chunking, independent human-labeled benchmark, sector-level investment pipeline linkage, richer geospatial accessibility metrics and temporal data vintages.
 
 Independent portfolio project; not affiliated with or endorsed by AIIB or the World Bank.
