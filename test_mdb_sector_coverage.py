@@ -38,6 +38,23 @@ class SectorCoverageTests(unittest.TestCase):
             self.assertEqual(r["included_projects"],12)
             self.assertEqual(set(r["quality"]),set(COUNTRY_MAP.values()))
 
+    def test_empty_country_explicit_opt_in(self):
+        def fetch(url):
+            q=parse_qs(urlsplit(url).query)
+            country=q["countrycode_exact"][0]
+            return fake([project(country="IN")] if country=="IN" else [])(url)
+        with tempfile.TemporaryDirectory() as d:
+            src=Path(d)/"src"
+            with self.assertRaisesRegex(ValueError,"No eligible projects"):
+                build(src,countries=("IN","TH"),fetch=fetch)
+            self.assertFalse((src/"projects.sqlite").exists())
+            meta=build(src,countries=("IN","TH"),fetch=fetch,allow_empty_country=True)
+            self.assertEqual(meta["countries_without_eligible_records"],["THA"])
+            self.assertEqual(meta["quality"]["THA"]["api_total"],0)
+            result=sectors(src,Path(d)/"sector")
+            self.assertEqual(result["countries"],["IND"])
+            self.assertEqual(result["project_count"],1)
+
     def test_integration_no_amount_allocation(self):
         with tempfile.TemporaryDirectory() as d:
             src,out=Path(d)/"src",Path(d)/"sector"
