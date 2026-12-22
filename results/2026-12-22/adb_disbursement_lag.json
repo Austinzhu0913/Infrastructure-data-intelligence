@@ -1,0 +1,373 @@
+{
+  "activity_count": 2039,
+  "status_counts": {
+    "eligible": 577,
+    "no_positive_commitment": 63,
+    "outside_cohort": 1399
+  },
+  "cohort_before_exclusions": 577,
+  "cohort_with_zero_disbursement_records_by_cutoff": 567,
+  "cohort_with_negative_disbursement_records_by_cutoff": 17,
+  "cutoff": "2025-12-31",
+  "horizons_days": [
+    30,
+    90,
+    180,
+    365
+  ],
+  "pooled": {
+    "eligible_activities": 577,
+    "reported_event_counts": {
+      "30": 34,
+      "90": 91,
+      "180": 166,
+      "365": 288
+    },
+    "reported_event_pct": {
+      "30": 5.89,
+      "90": 15.77,
+      "180": 28.77,
+      "365": 49.91
+    },
+    "no_positive_event_within_365": 289,
+    "first_event_after_365_by_cutoff": 85,
+    "no_positive_event_by_cutoff": 204,
+    "median_days_among_events_within_365": 161.5
+  },
+  "by_cohort_year": {
+    "2020": {
+      "eligible_activities": 116,
+      "reported_event_counts": {
+        "30": 15,
+        "90": 33,
+        "180": 55,
+        "365": 71
+      },
+      "reported_event_pct": {
+        "30": 12.93,
+        "90": 28.45,
+        "180": 47.41,
+        "365": 61.21
+      },
+      "no_positive_event_within_365": 45,
+      "first_event_after_365_by_cutoff": 15,
+      "no_positive_event_by_cutoff": 30,
+      "median_days_among_events_within_365": 98
+    },
+    "2021": {
+      "eligible_activities": 91,
+      "reported_event_counts": {
+        "30": 2,
+        "90": 9,
+        "180": 22,
+        "365": 44
+      },
+      "reported_event_pct": {
+        "30": 2.2,
+        "90": 9.89,
+        "180": 24.18,
+        "365": 48.35
+      },
+      "no_positive_event_within_365": 47,
+      "first_event_after_365_by_cutoff": 16,
+      "no_positive_event_by_cutoff": 31,
+      "median_days_among_events_within_365": 180.0
+    },
+    "2022": {
+      "eligible_activities": 104,
+      "reported_event_counts": {
+        "30": 8,
+        "90": 13,
+        "180": 21,
+        "365": 46
+      },
+      "reported_event_pct": {
+        "30": 7.69,
+        "90": 12.5,
+        "180": 20.19,
+        "365": 44.23
+      },
+      "no_positive_event_within_365": 58,
+      "first_event_after_365_by_cutoff": 23,
+      "no_positive_event_by_cutoff": 35,
+      "median_days_among_events_within_365": 185.5
+    },
+    "2023": {
+      "eligible_activities": 120,
+      "reported_event_counts": {
+        "30": 3,
+        "90": 16,
+        "180": 33,
+        "365": 52
+      },
+      "reported_event_pct": {
+        "30": 2.5,
+        "90": 13.33,
+        "180": 27.5,
+        "365": 43.33
+      },
+      "no_positive_event_within_365": 68,
+      "first_event_after_365_by_cutoff": 16,
+      "no_positive_event_by_cutoff": 52,
+      "median_days_among_events_within_365": 159.5
+    },
+    "2024": {
+      "eligible_activities": 146,
+      "reported_event_counts": {
+        "30": 6,
+        "90": 20,
+        "180": 35,
+        "365": 75
+      },
+      "reported_event_pct": {
+        "30": 4.11,
+        "90": 13.7,
+        "180": 23.97,
+        "365": 51.37
+      },
+      "no_positive_event_within_365": 71,
+      "first_event_after_365_by_cutoff": 15,
+      "no_positive_event_by_cutoff": 56,
+      "median_days_among_events_within_365": 192
+    }
+  },
+  "by_country": {
+    "BGD": {
+      "eligible_activities": 75,
+      "reported_event_counts": {
+        "30": 6,
+        "90": 10,
+        "180": 18,
+        "365": 36
+      },
+      "reported_event_pct": {
+        "30": 8.0,
+        "90": 13.33,
+        "180": 24.0,
+        "365": 48.0
+      },
+      "no_positive_event_within_365": 39,
+      "first_event_after_365_by_cutoff": 18,
+      "no_positive_event_by_cutoff": 21,
+      "median_days_among_events_within_365": 182.5
+    },
+    "IDN": {
+      "eligible_activities": 45,
+      "reported_event_counts": {
+        "30": 0,
+        "90": 12,
+        "180": 17,
+        "365": 26
+      },
+      "reported_event_pct": {
+        "30": 0.0,
+        "90": 26.67,
+        "180": 37.78,
+        "365": 57.78
+      },
+      "no_positive_event_within_365": 19,
+      "first_event_after_365_by_cutoff": 4,
+      "no_positive_event_by_cutoff": 15,
+      "median_days_among_events_within_365": 95.5
+    },
+    "IND": {
+      "eligible_activities": 131,
+      "reported_event_counts": {
+        "30": 2,
+        "90": 8,
+        "180": 36,
+        "365": 63
+      },
+      "reported_event_pct": {
+        "30": 1.53,
+        "90": 6.11,
+        "180": 27.48,
+        "365": 48.09
+      },
+      "no_positive_event_within_365": 68,
+      "first_event_after_365_by_cutoff": 14,
+      "no_positive_event_by_cutoff": 54,
+      "median_days_among_events_within_365": 168
+    },
+    "KHM": {
+      "eligible_activities": 44,
+      "reported_event_counts": {
+        "30": 1,
+        "90": 3,
+        "180": 8,
+        "365": 24
+      },
+      "reported_event_pct": {
+        "30": 2.27,
+        "90": 6.82,
+        "180": 18.18,
+        "365": 54.55
+      },
+      "no_positive_event_within_365": 20,
+      "first_event_after_365_by_cutoff": 11,
+      "no_positive_event_by_cutoff": 9,
+      "median_days_among_events_within_365": 195.0
+    },
+    "LAO": {
+      "eligible_activities": 19,
+      "reported_event_counts": {
+        "30": 0,
+        "90": 0,
+        "180": 0,
+        "365": 15
+      },
+      "reported_event_pct": {
+        "30": 0.0,
+        "90": 0.0,
+        "180": 0.0,
+        "365": 78.95
+      },
+      "no_positive_event_within_365": 4,
+      "first_event_after_365_by_cutoff": 2,
+      "no_positive_event_by_cutoff": 2,
+      "median_days_among_events_within_365": 262
+    },
+    "LKA": {
+      "eligible_activities": 25,
+      "reported_event_counts": {
+        "30": 4,
+        "90": 10,
+        "180": 12,
+        "365": 13
+      },
+      "reported_event_pct": {
+        "30": 16.0,
+        "90": 40.0,
+        "180": 48.0,
+        "365": 52.0
+      },
+      "no_positive_event_within_365": 12,
+      "first_event_after_365_by_cutoff": 2,
+      "no_positive_event_by_cutoff": 10,
+      "median_days_among_events_within_365": 34
+    },
+    "MNG": {
+      "eligible_activities": 46,
+      "reported_event_counts": {
+        "30": 2,
+        "90": 9,
+        "180": 15,
+        "365": 21
+      },
+      "reported_event_pct": {
+        "30": 4.35,
+        "90": 19.57,
+        "180": 32.61,
+        "365": 45.65
+      },
+      "no_positive_event_within_365": 25,
+      "first_event_after_365_by_cutoff": 7,
+      "no_positive_event_by_cutoff": 18,
+      "median_days_among_events_within_365": 109
+    },
+    "NPL": {
+      "eligible_activities": 39,
+      "reported_event_counts": {
+        "30": 2,
+        "90": 4,
+        "180": 7,
+        "365": 14
+      },
+      "reported_event_pct": {
+        "30": 5.13,
+        "90": 10.26,
+        "180": 17.95,
+        "365": 35.9
+      },
+      "no_positive_event_within_365": 25,
+      "first_event_after_365_by_cutoff": 8,
+      "no_positive_event_by_cutoff": 17,
+      "median_days_among_events_within_365": 181.0
+    },
+    "PAK": {
+      "eligible_activities": 52,
+      "reported_event_counts": {
+        "30": 11,
+        "90": 15,
+        "180": 21,
+        "365": 37
+      },
+      "reported_event_pct": {
+        "30": 21.15,
+        "90": 28.85,
+        "180": 40.38,
+        "365": 71.15
+      },
+      "no_positive_event_within_365": 15,
+      "first_event_after_365_by_cutoff": 7,
+      "no_positive_event_by_cutoff": 8,
+      "median_days_among_events_within_365": 167
+    },
+    "PHL": {
+      "eligible_activities": 60,
+      "reported_event_counts": {
+        "30": 6,
+        "90": 16,
+        "180": 21,
+        "365": 23
+      },
+      "reported_event_pct": {
+        "30": 10.0,
+        "90": 26.67,
+        "180": 35.0,
+        "365": 38.33
+      },
+      "no_positive_event_within_365": 37,
+      "first_event_after_365_by_cutoff": 9,
+      "no_positive_event_by_cutoff": 28,
+      "median_days_among_events_within_365": 53
+    },
+    "THA": {
+      "eligible_activities": 14,
+      "reported_event_counts": {
+        "30": 0,
+        "90": 2,
+        "180": 4,
+        "365": 6
+      },
+      "reported_event_pct": {
+        "30": 0.0,
+        "90": 14.29,
+        "180": 28.57,
+        "365": 42.86
+      },
+      "no_positive_event_within_365": 8,
+      "first_event_after_365_by_cutoff": 1,
+      "no_positive_event_by_cutoff": 7,
+      "median_days_among_events_within_365": 136.5
+    },
+    "VNM": {
+      "eligible_activities": 27,
+      "reported_event_counts": {
+        "30": 0,
+        "90": 2,
+        "180": 7,
+        "365": 10
+      },
+      "reported_event_pct": {
+        "30": 0.0,
+        "90": 7.41,
+        "180": 25.93,
+        "365": 37.04
+      },
+      "no_positive_event_within_365": 17,
+      "first_event_after_365_by_cutoff": 2,
+      "no_positive_event_by_cutoff": 15,
+      "median_days_among_events_within_365": 102.0
+    }
+  },
+  "source_fingerprint": "22d690717bec32685290238345b83bc251b89b318210a64a4c0c40468a3e585a",
+  "source_audit": {
+    "status": "pass",
+    "source_hashes_verified": 12,
+    "activities_reconciled": 2039,
+    "transactions_reconciled": 90696,
+    "summary_rows": 157
+  },
+  "method": "first positive type 2 to first positive type 3; fixed 365-day follow-up; reported events only"
+}
