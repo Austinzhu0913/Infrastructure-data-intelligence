@@ -152,6 +152,19 @@ python aiib_projects.py --input examples/aiib_synthetic.json --output outputs/ai
 
 The input JSON envelope requires a dataset kind, timezone-aware retrieval timestamp, rights basis, evidence reference and project records. For authorized local inputs, the operator must independently establish permission before supplying data; the declaration is recorded, not authenticated by software. Keep private input and output files outside version control. The importer performs no network requests. It accepts only explicitly approved records with a financing approval date, keeps six-digit IDs as strings, separates currency and source unit, normalizes decimal amounts without FX conversion, preserves missing amounts and unallocated member records, and flags discrepancies between URL year and approval year. It refuses duplicate IDs and output overwrites. The amount basis is AIIB-reported approved funding, not World Bank API current commitment fields, disbursements or net exposure. No financing sums across currencies, institutions or measures are calculated. CI runs fictional input only and uploads no data artifacts. This is a tested adapter, **not a live AIIB database or a verified cross-MDB comparison**.
 
+## ADB IATI Bangladesh transaction pilot
+
+The [ADB Data Library Bangladesh activity dataset](https://data.adb.org/dataset/adb-projects-bangladesh) is licensed CC BY 3.0 IGO. The original sovereign CSV catalog returned HTTP 403 in CI; this module instead uses ADB-published IATI 2.03 data from the official [IATI Bulk Data Service](https://bulk-data.iatistandard.org/), a separately provided public distribution channel. Attribution: Asian Development Bank, ADB Projects in Bangladesh, [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/). Transformations: selected transaction types, ISO3 mapping, precise decimal storage and annual aggregation; no endorsement implied.
+
+```bash
+python -m unittest -v test_adb_projects
+python adb_projects.py --output outputs/adb_iati
+# For an original downloaded XML snapshot:
+python adb_projects.py --input /path/to/asdb-bd.xml --output outputs/adb_archived
+```
+
+This Bangladesh-only pilot validates publisher XM-DAC-46004, unique IATI activity IDs, recipient country, dates and currency; preserves signed values and source ordinals for outgoing commitment (type 2) and disbursement (type 3) transactions, and counts excluded types. The annual summary uses **transaction years 2020–2024**, not approval years, and never pools currencies or different transaction types. Activity identifiers can represent individual loans or grants; activity counts are not unique projects. The source includes earlier activities and may omit other funds or forms of assistance. No disbursement ratio, net exposure, sector allocation or directly comparable World Bank/ADB financing total is inferred. Data generation date, retrieval date, raw XML SHA-256, source and license are recorded in the quality report. SQLite and annual CSV are generated artifacts, not committed source records. Reproducing an exact vintage requires retaining the original XML. See [IATI transaction types](https://reference.iatistandard.org/en/iati-standard/203/codelists/transactiontype/).
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.
