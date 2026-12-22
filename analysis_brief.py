@@ -3,6 +3,7 @@ import argparse
 import csv
 import json
 from pathlib import Path
+from decimal import Decimal, ROUND_HALF_UP
 from pipeline import ACCESS
 
 def analyze(path, start=2010, end=2022):
@@ -14,7 +15,7 @@ def analyze(path, start=2010, end=2022):
             key=(r["country"],int(r["year"]),r["indicator"])
             if key in lookup:
                 raise ValueError(f"Duplicate observation: {key}")
-            lookup[key]=float(r["value"])
+            lookup[key]=Decimal(r["value"])
     countries=sorted({r["country"] for r in rows})
     out=[]
     for code in ACCESS:
@@ -24,8 +25,9 @@ def analyze(path, start=2010, end=2022):
         a=sum(lookup[c,start,code] for c in matched)/len(matched)
         b=sum(lookup[c,end,code] for c in matched)/len(matched)
         out.append({"indicator":code,"matched_economies":len(matched),
-                    "countries":matched,"start_mean_pct":round(a,2),"end_mean_pct":round(b,2),
-                    "change_pp":round(b-a,2)})
+                    "countries":matched,"start_mean_pct":float(a.quantize(Decimal(".01"), rounding=ROUND_HALF_UP)),
+                    "end_mean_pct":float(b.quantize(Decimal(".01"), rounding=ROUND_HALF_UP)),
+                    "change_pp":float((b-a).quantize(Decimal(".01"), rounding=ROUND_HALF_UP))})
     return {"start_year":start,"end_year":end,"weighting":"unweighted matched-country arithmetic mean",
             "results":out}
 
