@@ -9,6 +9,7 @@ import io
 import json
 import math
 from collections import Counter
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -49,7 +50,7 @@ def compute(raw, countries=COUNTRIES, first=2010, last=2024, start=2010, end=202
         require(status in STATUSES, f"Unknown status: {key}")
         counts[key[2], status] += 1
         if status == "observed":
-            val = float(row["value"])
+            val = Decimal(row["value"])
             require(math.isfinite(val) and val >= 0 and (key[2] not in ACCESS or val <= 100),
                     f"Invalid observed value: {key}")
         else:
@@ -66,21 +67,22 @@ def compute(raw, countries=COUNTRIES, first=2010, last=2024, start=2010, end=202
     for code in ACCESS:
         matched = sorted(c for c in countries if panel[c,start,code] is not None and panel[c,end,code] is not None)
         require(bool(matched), f"No paired observations: {code}")
-        a = math.fsum(panel[c,start,code] for c in matched)/len(matched)
-        b = math.fsum(panel[c,end,code] for c in matched)/len(matched)
+        a = sum(panel[c,start,code] for c in matched)/len(matched)
+        b = sum(panel[c,end,code] for c in matched)/len(matched)
+        rounded = lambda x: float(x.quantize(Decimal('.01'), rounding=ROUND_HALF_UP))
         trends.append({"indicator":code,"matched_economies":len(matched),"countries":matched,
-                       "start_mean_pct":round(a,2),"end_mean_pct":round(b,2),"change_pp":round(b-a,2)})
+                       "start_mean_pct":rounded(a),"end_mean_pct":rounded(b),"change_pp":rounded(b-a)})
         rates = {c:100-panel[c,end,code] for c in countries if panel[c,end,code] is not None}
         require(bool(rates), f"No observed access values: {code}")
         # SQL ROUND for nonnegative counts: round each country before aggregation.
-        population_gaps = {c:math.floor(rate*panel[c,end,"SP.POP.TOTL"]/100 + .5)
+        population_gaps = {c:int((rate*panel[c,end,"SP.POP.TOTL"]/100).quantize(Decimal('1'), rounding=ROUND_HALF_UP))
                            for c,rate in rates.items() if panel[c,end,"SP.POP.TOTL"] is not None}
         highest = max(sorted(rates), key=rates.get)
         largest = max(sorted(population_gaps), key=population_gaps.get) if population_gaps else None
         gaps.append({"indicator":code,"year":end,"countries_observed":len(rates),
                      "countries_with_population_estimate":len(population_gaps),
                      "estimated_people_without_access_observed_countries":sum(population_gaps.values()),
-                     "highest_gap_country":highest,"highest_gap_pp":rates[highest],
+                     "highest_gap_country":highest,"highest_gap_pp":float(rates[highest]),
                      "largest_population_gap_country":largest,
                      "largest_population_gap_people":population_gaps.get(largest)})
     return {"panel_sha256":hashlib.sha256(raw).hexdigest(),"expected_keys":len(expected),
@@ -98,7 +100,9 @@ def reconcile(result, reference_dir):
     published = json.loads((ref/"matched_trends.json").read_text())
     require(published["start_year"]==result["start_year"] and published["end_year"]==result["end_year"],
             "Trend year mismatch")
-    require(published["results"]==result["trends"], "Matched trend mismatch")
+    require(len(published["results"]) == len(result["trends"]), "Matched trend count mismatch")
+    for expected, actual in zip(published["results"], result["trends"]):
+        require(expected == actual, f"Matched trend mismatch: expected {expected}, computed {actual}")
     gis = json.loads((ref/"gis_summary.json").read_text())
     require(str(gis["comparison_year"])==str(result["end_year"]), "Gap year mismatch")
     by_code = {r["indicator"]:r for r in gis["indicators"]}
