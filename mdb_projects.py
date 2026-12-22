@@ -167,7 +167,7 @@ def write_csv(path, cursor):
             w.writerow([("'" + x) if isinstance(x,str) and x.lstrip().startswith(("=","+","-","@","\t","\r")) else x for x in row])
 
 
-def build(output, start=2020, end=2024, countries=PILOT_COUNTRIES, fetch=get_json):
+def build(output, start=2020, end=2024, countries=PILOT_COUNTRIES, fetch=get_json, allow_empty_country=False):
     if not countries or len(set(countries))!=len(countries) or any(c not in COUNTRY_MAP for c in countries):
         raise ValueError("Invalid country selection")
     rows, seen, quality = [],set(),{}
@@ -185,10 +185,13 @@ def build(output, start=2020, end=2024, countries=PILOT_COUNTRIES, fetch=get_jso
         if q["included"]+sum(q["excluded"].values())!=total:
             raise ValueError("Project count mismatch")
         quality[COUNTRY_MAP[country]]=q
+        if fetch is get_json:
+            print(f"Country query {COUNTRY_MAP[country]}: {json.dumps(q,sort_keys=True)}")
     if not rows:
         raise ValueError("No eligible projects; refusing to publish empty pilot")
-    if any(q["included"]==0 for q in quality.values()):
-        raise ValueError("A requested country returned no eligible projects; inspect filters")
+    empty_countries=sorted(c for c,q in quality.items() if q["included"]==0)
+    if empty_countries and not allow_empty_country:
+        raise ValueError(f"No eligible projects in requested countries: {empty_countries}; inspect filters")
     rows.sort()
     meta={"source":"World Bank Projects & Operations","source_url":SOURCE,"api":API,
           "dataset_license":"CC BY 4.0 (catalog); code license separate",
@@ -198,6 +201,8 @@ def build(output, start=2020, end=2024, countries=PILOT_COUNTRIES, fetch=get_jso
           "amount_basis":"API-reported commitment fields at retrieval, grouped by approval year; effective date and net exposure unverified",
           "scope":"all sectors; active/closed; uniquely attributable country projects only",
           "quality":quality,"included_projects":len(rows),
+          "countries_without_eligible_records":empty_countries,
+          "empty_country_policy":"explicit opt-in; absent records do not establish zero actual financing" if allow_empty_country else "strict",
           "missing_total":sum(r[6] is None for r in rows),
           "reported_current_total_usd":sum(r[6] for r in rows if r[6] is not None) if any(r[6] is not None for r in rows) else None,
           "normalized_rows_sha256":hashlib.sha256(json.dumps(rows,ensure_ascii=False,separators=(",",":")).encode()).hexdigest()}
@@ -230,5 +235,6 @@ if __name__=="__main__":
     p.add_argument("--end",type=int,default=2024)
     p.add_argument("--countries",nargs="+",choices=tuple(COUNTRY_MAP),default=list(PILOT_COUNTRIES))
     p.add_argument("--output",default="outputs/mdb")
+    p.add_argument("--allow-empty-country",action="store_true",help="Retain explicit zero eligible API results; never impute zero financing")
     a=p.parse_args()
-    build(a.output,a.start,a.end,tuple(a.countries))
+    build(a.output,a.start,a.end,tuple(a.countries),allow_empty_country=a.allow_empty_country)
