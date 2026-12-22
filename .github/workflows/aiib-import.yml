@@ -1,0 +1,17 @@
+name: AIIB authorized import synthetic verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/aiib-authorized-import]
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v
+      - run: python aiib_projects.py --input examples/aiib_synthetic.json --output outputs/aiib_synthetic
