@@ -165,6 +165,18 @@ python adb_projects.py --input /path/to/asdb-bd.xml --output outputs/adb_archive
 
 This Bangladesh-only pilot validates publisher XM-DAC-46004, unique IATI activity IDs, recipient country, dates and currency; preserves signed values and source ordinals for outgoing commitment (type 2) and disbursement (type 3) transactions, and counts excluded types. The annual summary uses **transaction years 2020–2024**, not approval years, and never pools currencies or different transaction types. Activity identifiers can represent individual loans or grants; activity counts are not unique projects. The source includes earlier activities and may omit other funds or forms of assistance. No disbursement ratio, net exposure, sector allocation or directly comparable World Bank/ADB financing total is inferred. Data generation date, retrieval date, raw XML SHA-256, source and license are recorded in the quality report. SQLite and annual CSV are generated artifacts, not committed source records. Reproducing an exact vintage requires retaining the original XML. See [IATI transaction types](https://reference.iatistandard.org/en/iati-standard/203/codelists/transactiontype/).
 
+### Multi-country ADB transaction panel and archived audit
+
+The same 12 WDI economies are requested from the ADB publisher's country files in the [IATI Bulk Data Service](https://bulk-data.iatistandard.org/). ADB's [Data Library terms](https://data.adb.org/terms-use-data) specify CC BY 3.0 IGO unless otherwise stated; the [IATI publisher dashboard](https://merged.dashboard.iatistandard.org/publishers/asdb/) identifies the publisher and its country resources. Attribution: Asian Development Bank, country IATI activity files, [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/). The source covers reported OCR/ADF activities, not all assistance, and does not imply ADB endorsement.
+
+```bash
+python -m unittest -v
+python adb_panel.py --output outputs/adb_panel
+python adb_panel.py --audit-only --output outputs/adb_panel
+```
+
+The panel saves unmodified XML files, source-generation and retrieval timestamps, SHA-256 hashes and per-country coverage in a manifest. It creates a separate SQLite ledger and a 2020–2024 transaction-year CSV grouped by ISO3, transaction type and native currency. Only HTTP 404/410 are recorded as unavailable source files; other access or schema errors stop publication. Duplicate activities across files are rejected rather than counted twice. An independent XML-to-database/CSV reconciliation is required before publishing the output directory. The audit checks internal consistency, not the publisher's financial accuracy. Source files are archived as workflow artifacts (90-day requested retention, subject to repository policy), not committed to Git. Download and retain the artifact locally for long-term reproducibility. Activity counts are not unique projects; missing country/year groups are not zero finance. No cross-currency or cross-type sums, net exposure estimates, approval-cohort attribution or World Bank amount comparisons are made.
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.
