@@ -177,6 +177,20 @@ python adb_panel.py --audit-only --output outputs/adb_panel
 
 The panel saves unmodified XML files, source-generation and retrieval timestamps, SHA-256 hashes and per-country coverage in a manifest. It creates a separate SQLite ledger and a 2020–2024 transaction-year CSV grouped by ISO3, transaction type and native currency. Only HTTP 404/410 are recorded as unavailable source files; other access or schema errors stop publication. Duplicate activities across files are rejected rather than counted twice. An independent XML-to-database/CSV reconciliation is required before publishing the output directory. The audit checks internal consistency, not the publisher's financial accuracy. Source files are archived as workflow artifacts (90-day requested retention, subject to repository policy), not committed to Git. Download and retain the artifact locally for long-term reproducibility. Activity counts are not unique projects; missing country/year groups are not zero finance. No cross-currency or cross-type sums, net exposure estimates, approval-cohort attribution or World Bank amount comparisons are made.
 
+### ADB commitment-to-first-reported-disbursement research
+
+[Read the English research brief](docs/adb_disbursement_lag.md) · [Audited aggregate results](results/2026-12-22/adb_disbursement_lag.json).
+
+The archived twelve-economy ADB IATI panel supports a fixed-horizon descriptive study of first positive outgoing commitment in 2020–2024 and first positive disbursement within the same reported activity. A common 2025-12-31 cutoff provides at least 365 days of calendar follow-up for every eligible activity. Zero/negative amounts are not events; precommitment positive payouts and mixed positive transaction currencies are excluded. Of 577 eligible activities, 288 (49.91%) show a reported positive disbursement within 365 days. No reported event does not establish actual non-disbursement. The unit is an activity, not a unique project; observed gaps are not loan effectiveness or performance measures.
+
+```bash
+python -m unittest -v
+# Extract the archived ADB panel to archive/ before running:
+python adb_disbursement_lag.py --archive archive
+```
+
+The module verifies the composite snapshot hash and independently reconciles all twelve original XML files with the database and annual CSV before analysis. Outputs include activity-level screening CSV (artifact only), aggregate JSON and generated English brief. The published files are byte-compared against regenerated outputs in CI. The archive is available in [run 51070656085](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51070656085) subject to artifact retention. No causal claims, funding-adequacy rankings, or currency aggregation.
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.

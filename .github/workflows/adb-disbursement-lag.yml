@@ -1,0 +1,35 @@
+name: Archived ADB disbursement lag research
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/adb-disbursement-lag]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: adb-multicountry-panel
+          run-id: 51070656085
+          github-token: ${{ github.token }}
+          path: archive
+      - run: python -m unittest -v
+      - run: python adb_disbursement_lag.py --archive archive
+      - name: Verify published derived files
+        run: |
+          if test -f docs/adb_disbursement_lag.md; then cmp docs/adb_disbursement_lag.md outputs/adb_lags/adb_disbursement_lag.md; fi
+          if test -f results/2026-12-22/adb_disbursement_lag.json; then cmp results/2026-12-22/adb_disbursement_lag.json outputs/adb_lags/adb_disbursement_lag.json; fi
+      - name: Publication payload
+        run: python -c 'import json,pathlib; p=pathlib.Path("outputs/adb_lags"); print("PUBLICATION_PAYLOAD:"+json.dumps({n:(p/n).read_text() for n in ("adb_disbursement_lag.json","adb_disbursement_lag.md")}))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adb-disbursement-lag
+          path: outputs/adb_lags/
