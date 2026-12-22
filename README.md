@@ -124,10 +124,10 @@ Use the same archived pilot artifact referenced above. This produces `finance_ba
 
 ### Expanded country and sector coverage
 
-The three-country pilot remains the default. An explicit extended query covers the same 12 economies as WDI, for the 2020–2024 approval cohort. The separate sector screen uses selected exact labels from the [World Bank sector taxonomy](https://projects.worldbank.org/en/projects-operations/project-sector): energy, transport, water/sanitation/waste (including irrigation), and ICT infrastructure. It preserves source labels and distinguishes missing, unrecognized, no selected-label match, and positive match. A positive match denotes a relevant sector tag, not necessarily physical asset investment. A negative match does not prove a project is outside infrastructure. No project-title inference or amount allocation is used; multi-sector counts overlap.
+The three-country pilot remains the strict default. An explicit extended query requests the same 12 economies as WDI, for the 2020–2024 approval cohort. The opt-in empty-country policy preserves country-level query counts and exclusions even when a country has no eligible records; it does not establish that actual financing is zero. The sector outputs cover only countries with eligible project rows. The separate sector screen uses selected exact labels from the [World Bank sector taxonomy](https://projects.worldbank.org/en/projects-operations/project-sector): energy, transport, water/sanitation/waste (including irrigation), and ICT infrastructure. It preserves source labels and distinguishes missing, unrecognized, no selected-label match, and positive match. A positive match denotes a relevant sector tag, not necessarily physical asset investment. A negative match does not prove a project is outside infrastructure. No project-title inference or amount allocation is used; multi-sector counts overlap.
 
 ```bash
-python mdb_projects.py --countries BD KH IN ID LA MN NP PK PH LK TH VN --output outputs/mdb_expanded
+python mdb_projects.py --countries BD KH IN ID LA MN NP PK PH LK TH VN --allow-empty-country --output outputs/mdb_expanded
 python mdb_sector_coverage.py --source outputs/mdb_expanded --output outputs/mdb_sector
 ```
 
