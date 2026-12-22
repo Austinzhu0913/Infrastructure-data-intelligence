@@ -1,0 +1,27 @@
+name: Archived WDI snapshot audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [maintenance/archive-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: infrastructure-live-data-and-maps
+          run-id: 50973016579
+          github-token: ${{ github.token }}
+          path: archive
+      - run: python archive_audit.py --artifact archive --expected-sha256 685423aa6a174b22704640b1a0e48168197257fed6edd5db7a2dcdbc0337c8e1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snapshot-audit
+          path: outputs/archive_audit.json

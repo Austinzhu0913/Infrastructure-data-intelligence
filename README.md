@@ -85,6 +85,16 @@ Generated files:
 
 The database is refreshed by primary key (country, year, indicator), after all requested series have been fetched. Each observation retains its source update date when supplied and UTC retrieval timestamp. A refresh replaces current values rather than preserving historical vintages.
 
+## Independent snapshot audit
+
+The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.
+
+```bash
+python archive_audit.py --artifact infrastructure-live-data-and-maps.zip --expected-sha256 685423aa6a174b22704640b1a0e48168197257fed6edd5db7a2dcdbc0337c8e1
+```
+
+Download the original ZIP from [workflow run 50973016579](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50973016579) (artifact retention applies), or supply its extracted root. The script rejects incomplete grids, duplicate keys, nonfinite/invalid values, mismatched summaries and a different snapshot hash; it independently recalculates matched samples, per-country rounded population gaps and coverage. The audit uses explicit decimal half-up rounding to two decimal places for trends, canonical ISO3 country ordering, and half-up whole-person rounding before summing population gaps. The archive originally listed IND before IDN; the canonical ordering was corrected without changing any country membership or published statistics. Outputs are local `outputs/archive_audit.json`. Offline fixture tests are included; a separate manually runnable archive workflow requires the historical artifact to remain available. This verifies internal consistency, not external source accuracy, current WDI values or causal conclusions. Source attribution: World Bank, World Development Indicators (including original indicator providers); [dataset terms](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets). No raw WDI panel is newly redistributed in this revision.
+
 ## Research methodology
 
 For a valid percentage indicator, the access gap is 100 minus the reported percentage. The estimated population without access is the same-year population multiplied by the gap divided by 100. Missing or invalid inputs remain null, not zero. Status distinguishes observed, missing (API null), not_returned (absent key) and invalid (failed validation). Coverage is calculated over the explicit expected grid.
