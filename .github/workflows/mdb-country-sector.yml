@@ -1,0 +1,25 @@
+name: Expanded MDB country and sector coverage
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/mdb-country-sector-coverage]
+permissions:
+  contents: read
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v
+      - run: python mdb_projects.py --countries BD KH IN ID LA MN NP PK PH LK TH VN --output outputs/mdb_expanded
+      - run: python mdb_sector_coverage.py --source outputs/mdb_expanded --output outputs/mdb_sector
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mdb-expanded-country-sector
+          path: |
+            outputs/mdb_expanded/
+            outputs/mdb_sector/
