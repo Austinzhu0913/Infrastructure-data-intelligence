@@ -1,12 +1,20 @@
 # Infrastructure Data Intelligence
 
-**v1.0 — Portfolio edition | 22 December 2026** · Independent research prototype
+**Portfolio research edition | 22 December 2026** · Independent research prototype
 
 [![Offline tests](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/workflows/tests.yml/badge.svg)](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions) 
 
 ![Executive dashboard: verified World Bank WDI observations and estimated infrastructure service gaps](assets/dashboard.svg)
 
 [Read the economic research brief](docs/research_brief.md) · [Verified results](results/2026-12-22/) · [Reproduce the project](#reproduce)
+
+## Development finance and infrastructure research
+
+![Development finance dashboard: 2019 WDI baseline and 2020–2024 World Bank project cohort](assets/mdb_wdi_dashboard.svg)
+
+[Read the development finance research brief](docs/mdb_wdi_research_brief.md) · [Audited country-comparison JSON](results/2026-12-22/mdb_wdi_summary.json)
+
+Compare pre-cohort infrastructure service coverage with subsequent project counts and separately labeled API amount fields, preserving empty query results and sector-label limitations. The dashboard and brief are generated from the two fixed archived snapshots; CI verifies checked-in assets against regenerated files. To reproduce, download and extract the [WDI archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50973016579) and [expanded project archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51018337962), then run `python mdb_wdi_dashboard.py --wdi archive/wdi --mdb archive/mdb`. See the brief for scope and source attribution. Artifact retention applies. No causal or funding-adequacy claim is made.
 
 ## Research highlights
 
@@ -109,7 +117,7 @@ python -m unittest -v test_mdb_reconcile
 python mdb_reconcile.py --artifact world-bank-projects-pilot.zip
 ```
 
-Use the original [pilot artifact](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50998356334/artifacts/17521673422) (retention applies). The independent read-only audit compares SQLite, both CSVs, embedded metadata, counts, sums and normalized-row SHA-256; it generates `outputs/mdb_reconciliation.json` with project-level field differences and [dated reference evidence](examples/mdb_reference_checks.json). Internal reconciliation does not establish external accuracy, current net commitments or the cause of field differences. Do not use the API totals as comparable lending exposure or estimated infrastructure financing without further reconciliation. Expansion and sector allocation are deferred until that basis is established.
+Use the original [pilot artifact](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50998356334/artifacts/17521673422) (retention applies). The independent read-only audit compares SQLite, both CSVs, embedded metadata, counts, sums and normalized-row SHA-256; it generates `outputs/mdb_reconciliation.json` with project-level field differences and [dated reference evidence](examples/mdb_reference_checks.json). Internal reconciliation does not establish external accuracy, current net commitments or the cause of field differences. Do not use the API totals as comparable lending exposure or estimated infrastructure financing without further reconciliation. Sector amount allocation and comparable net-exposure analysis remain deferred; expanded project counts and API-field summaries are separately labeled below.
 
 ### Typed financing-basis ledger
 
