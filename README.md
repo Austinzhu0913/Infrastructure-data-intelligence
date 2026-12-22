@@ -87,7 +87,7 @@ The database is refreshed by primary key (country, year, indicator), after all r
 
 ## World Bank project-finance pilot
 
-The separate `mdb_projects.py` module adds project-level financing intelligence for Bangladesh, India and Pakistan (calendar approval years 2020–2024 by default). It covers **all sectors**, active/closed projects attributable to a single selected country, not only infrastructure. Current commitments at retrieval are grouped by approval year; they are not historical annual approvals, disbursements, project costs, total co-financing or capital requirements. Do not sum total, IBRD and IDA columns together. Regional/multi-country records are excluded and counted in the quality report.
+The separate `mdb_projects.py` module adds project-level financing intelligence for Bangladesh, India and Pakistan (calendar approval years 2020–2024 by default). It covers **all sectors**, active/closed projects attributable to a single selected country, not only infrastructure. API-reported commitment fields at retrieval are grouped by approval year (see reconciliation caveats below); they are not historical annual approvals, disbursements, project costs, total co-financing or capital requirements. Do not sum total, IBRD and IDA columns together. Regional/multi-country records are excluded and counted in the quality report.
 
 Source: World Bank, [Projects & Operations data catalog](https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations), licensed CC BY 4.0 as listed in the catalog; [dataset terms](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets). Data transformations: country-code mapping, date/status filtering, USD-million to USD conversion, project-ID uniqueness checks and country/year aggregation. The `curr_*_commitment` field convention is described in [World Bank API client documentation](https://m-muecke.github.io/worldbank/reference/wb_project.html). This independent research is not endorsed by the World Bank.
 
@@ -97,6 +97,19 @@ python mdb_projects.py --output outputs/mdb
 ```
 
 The pipeline fetches bounded, paginated queries ordered by project ID; refuses incomplete pages, inconsistent totals, duplicates and invalid amounts; preserves null rather than zero; logs exclusions; and creates a separate SQLite database, project and country-year CSVs, and quality/provenance JSON. Country/year summaries include only observed groups, not an imputed complete grid. Sector source fields are retained as raw JSON where returned; no sector-specific funding allocation is attempted. CSV source text receives formula-injection protection. The live run uploads generated artifacts rather than committing raw project records. As-of commitment amounts and API responses can change; the output hash identifies normalized rows, not a historical vintage guarantee. Next steps: validate sector taxonomy and allocation, extend country coverage, compare with other MDBs and join country/year summaries to WDI only with explicit coverage/measurement caveats.
+
+### Commitment reconciliation: read before using financing totals
+
+The `curr_*_commitment` names are source field labels, not independent proof of contemporaneous net commitments. An audit of the 22 December 2026 pilot archive identified 22 of 159 projects with nonzero total-minus-IBRD-minus-IDA field differences (signed sum USD 2,197,175,309). The aggregate of the API total field is USD 45,907,706,269, not a verified net World Bank lending exposure. No unexplained residual is labeled co-financing.
+
+Four deliberately selected projects match original approval amounts in official World Bank releases, which establishes a limited unit/scale cross-check, not same-date net commitments. For Bangladesh EDGE (P161086), the API reports USD 295m, also its original approval. A later public restructuring paper documents USD 175m cancellation, a USD 120m project budget and a separately reported USD 146.64m net IDA commitment. These are distinct measures and dates. The audit preserves source values and flags them for review rather than substituting a different measure.
+
+```bash
+python -m unittest -v test_mdb_reconcile
+python mdb_reconcile.py --artifact world-bank-projects-pilot.zip
+```
+
+Use the original [pilot artifact](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50998356334/artifacts/17521673422) (retention applies). The independent read-only audit compares SQLite, both CSVs, embedded metadata, counts, sums and normalized-row SHA-256; it generates `outputs/mdb_reconciliation.json` with project-level field differences and [dated reference evidence](examples/mdb_reference_checks.json). Internal reconciliation does not establish external accuracy, current net commitments or the cause of field differences. Do not use the API totals as comparable lending exposure or estimated infrastructure financing without further reconciliation. Expansion and sector allocation are deferred until that basis is established.
 
 ## Independent snapshot audit
 
