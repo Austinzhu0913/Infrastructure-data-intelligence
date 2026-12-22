@@ -1,0 +1,102 @@
+[
+  {
+    "id": "P174650",
+    "country": "BGD",
+    "reference_sector": "energy",
+    "title": "Electricity Distribution Modernization Program",
+    "text": "Improve electricity delivery, reliability and efficiency; strengthen institutions for sustainable power-sector transformation.",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174650",
+    "text_type": "manual paraphrase of public project objective",
+    "reference_label_type": "manual primary-sector label for demonstration"
+  },
+  {
+    "id": "P161869",
+    "country": "BGD",
+    "reference_sector": "energy",
+    "title": "Bangladesh Scaling-up Renewable Energy Project",
+    "text": "Expand renewable power generation capacity and mobilize financing for renewable energy.",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P161869",
+    "text_type": "manual paraphrase of public project objective",
+    "reference_label_type": "manual primary-sector label for demonstration"
+  },
+  {
+    "id": "P178190",
+    "country": "MNG",
+    "reference_sector": "energy",
+    "title": "Third Energy Sector Project",
+    "text": "Improve transmission grid capacity and reliability to integrate renewable electricity.",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178190",
+    "text_type": "manual paraphrase of public project objective",
+    "reference_label_type": "manual primary-sector label for demonstration"
+  },
+  {
+    "id": "P170409",
+    "country": "NPL",
+    "reference_sector": "transport",
+    "title": "Nepal Strategic Road Connectivity and Trade Improvement Project",
+    "text": "Improve transport infrastructure safety and efficiency, cross-border trade and strategic road network management.",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P170409",
+    "text_type": "manual paraphrase of public project objective",
+    "reference_label_type": "manual primary-sector label for demonstration"
+  },
+  {
+    "id": "P161929",
+    "country": "NPL",
+    "reference_sector": "transport",
+    "title": "Second Bridges Improvement and Maintenance Program",
+    "text": "Provide safe, resilient and cost-effective bridges on the strategic roads network.",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P161929",
+    "text_type": "manual paraphrase of public project objective",
+    "reference_label_type": "manual primary-sector label for demonstration"
+  },
+  {
+    "id": "P161928",
+    "country": "BGD",
+    "reference_sector": "transport",
+    "title": "Operation for Supporting Rural Bridges",
+    "text": "Improve rural bridges for connectivity and climate resilience, and strengthen institutional management.",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P161928",
+    "text_type": "manual paraphrase of public project objective",
+    "reference_label_type": "manual primary-sector label for demonstration"
+  },
+  {
+    "id": "P085375",
+    "country": "IDN",
+    "reference_sector": "water and sanitation",
+    "title": "Third Water Supply and Sanitation for Low-Income Communities",
+    "text": "Expand access to improved drinking water and sanitation and strengthen hygiene in low-income rural and peri-urban communities.",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P085375",
+    "text_type": "manual paraphrase of public project objective",
+    "reference_label_type": "manual primary-sector label for demonstration"
+  },
+  {
+    "id": "P156125",
+    "country": "IDN",
+    "reference_sector": "water and sanitation",
+    "title": "National Urban Water Supply Project",
+    "text": "Improve urban water access and operational performance of water service providers.",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P156125",
+    "text_type": "manual paraphrase of public project objective",
+    "reference_label_type": "manual primary-sector label for demonstration"
+  },
+  {
+    "id": "P519865",
+    "country": "PHL",
+    "reference_sector": "digital connectivity",
+    "title": "Philippines First Digital Acceleration and Integration DPL",
+    "text": "Expand digital connectivity and secure interoperable digital services, and support digital and AI skills. This is a pipeline policy operation, not an approved physical asset.",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P519865",
+    "text_type": "manual paraphrase of public project objective",
+    "reference_label_type": "manual primary-sector label for demonstration"
+  },
+  {
+    "id": "P171419",
+    "country": "PHL",
+    "reference_sector": "other",
+    "title": "Philippines Seismic Risk Reduction and Resilience Project",
+    "text": "Improve seismic safety and resilience of public buildings in Metro Manila and strengthen emergency response capacity.",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P171419",
+    "text_type": "manual paraphrase of public project objective",
+    "reference_label_type": "manual primary-sector label for demonstration"
+  }
+]
