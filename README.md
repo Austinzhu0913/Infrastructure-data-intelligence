@@ -1,17 +1,48 @@
 # Infrastructure Data Intelligence
 
+**v1.0 — Portfolio edition | 22 December 2026** · Independent research prototype
+
+[![Offline tests](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/workflows/tests.yml/badge.svg)](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions) 
+
+![Executive dashboard: verified World Bank WDI observations and estimated infrastructure service gaps](assets/dashboard.svg)
+
+[Read the economic research brief](docs/research_brief.md) · [Verified results](results/2026-12-22/) · [Reproduce the project](#reproduce)
+
+## Research highlights
+
+- **99.72% data coverage:** 1,077 valid observations across 12 Asian economies, six indicators and 15 years.
+- **Rate versus scale:** Nepal has the largest relative electricity access gap in the 2022 sample, while Pakistan has the largest estimated population gap.
+- **Matched-country progress:** between 2010 and 2022, the mean electricity access rate rose 20.23 percentage points across 12 matched economies; internet use rose 52.47 points across 11. These are unweighted country means, not population-weighted rates.
+- **AI evaluation:** both zero-shot classification and the keyword baseline achieved 10/10 on a small convenience sample. The generative extraction pilot rejected 11 unsupported candidate fields, underscoring the need for human review.
+
+## Geographic analysis | 2022
+
+| Electricity access gap | Internet use gap |
+|---|---|
+| ![Electricity map](assets/EG_ELC_ACCS_ZS.svg) | ![Internet use map](assets/IT_NET_USER_ZS.svg) |
+| **Basic drinking water gap** | **Basic sanitation gap** |
+| ![Drinking water map](assets/SH_H2O_BASW_ZS.svg) | ![Sanitation map](assets/SH_STA_BASS_ZS.svg) |
+
+These four maps are the original outputs of the verified live workflow, preserved with an [asset manifest](assets/manifest.json). Click a map for the full-size SVG. Gray represents missing data. Estimates are descriptive, not capital requirements.
+
+## System architecture
+
+![Architecture: WDI pipeline, GIS and separate AI feasibility track](assets/architecture.svg)
+
+---
+
 An independent, open-source research prototype for infrastructure economics and development finance. The project builds a country-year panel from the World Bank's World Development Indicators (WDI), quantifies service-access gaps, and makes data limitations visible.
 
 **Research question:** Where do gaps in basic infrastructure services persist across selected Asian economies, and what evidence is available for further development-finance analysis?
 
-## Scope (v0.2)
+## Scope (v1.0 portfolio edition)
 
 - 12 selected economies: Bangladesh, Cambodia, India, Indonesia, Lao PDR, Mongolia, Nepal, Pakistan, Philippines, Sri Lanka, Thailand and Viet Nam. This is an illustrative sample, not the full AIIB membership.
 - Annual observations, 2010–2024 by default; common comparison year 2022.
 - Six WDI indicators: electricity access (EG.ELC.ACCS.ZS), internet use (IT.NET.USER.ZS), at least basic drinking water (SH.H2O.BASW.ZS), at least basic sanitation (SH.STA.BASS.ZS), population (SP.POP.TOTL), GDP per capita in constant US dollars (NY.GDP.PCAP.KD).
 - Expected panel: 12 × 15 × 6 = 1,080 country-year-indicator keys. A live run on 22 December 2026 retrieved 1,077 valid observations (99.72%); 3 internet-use observations were missing.
 
-## Architecture
+## Data and AI processing flow
 
 ```text
 World Bank WDI API (JSON, source 2)
@@ -33,7 +64,10 @@ python -m unittest -v
 python pipeline.py --start 2010 --end 2024 --year 2022
 python pipeline.py --report-only --year 2022
 python geospatial.py
+python analysis_brief.py --panel outputs/panel.csv
 ```
+
+To reproduce the archived dashboard and maps from the original downloaded [workflow artifact](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50973016579), unzip it into a directory and run `python portfolio_assets.py --artifact <directory> --output assets`. The archived script validates the exact snapshot before rendering; later WDI vintages may differ.
 
 Generated files:
 
@@ -107,6 +141,6 @@ Additional sources: [Natural Earth](https://www.naturalearthdata.com/downloads/1
 
 ## Validation and limitations
 
-Offline tests use synthetic fixtures for pagination, missingness, duplicates, refresh behavior, map bins, model abstention and evidence validation. All eleven offline regression tests passed after a syntax correction in the AI triage module. Live WDI and GIS integration and both model-inference workflows succeeded. Inference success is not semantic accuracy; this is a research prototype. Future extensions include original-document ingestion and chunking, independent human-labeled benchmark, sector-level investment pipeline linkage, richer geospatial accessibility metrics and temporal data vintages.
+Offline tests use synthetic fixtures for pagination, missingness, duplicates, refresh behavior, map bins, model abstention and evidence validation. All eleven offline regression tests passed. Live WDI and GIS integration and both model-inference workflows succeeded. Inference success is not semantic accuracy; this is a research prototype. Future extensions include original-document ingestion and chunking, independent human-labeled benchmark, sector-level investment pipeline linkage, richer geospatial accessibility metrics and temporal data vintages.
 
 Independent portfolio project; not affiliated with or endorsed by AIIB or the World Bank.
