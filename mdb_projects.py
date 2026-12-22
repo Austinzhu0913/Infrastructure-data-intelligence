@@ -1,0 +1,232 @@
+"""World Bank project-level financing pilot; stdlib only.
+
+Current commitment amounts at retrieval, grouped by calendar approval year.
+Not disbursements, original annual commitments, or infrastructure-only financing.
+"""
+import argparse
+import csv
+from datetime import date, datetime, timezone
+from decimal import Decimal, InvalidOperation
+import hashlib
+import json
+from pathlib import Path
+import re
+import sqlite3
+import time
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError, URLError
+
+API = "https://search.worldbank.org/api/v2/projects"
+SOURCE = "https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations"
+COUNTRY_MAP = {"BD":"BGD", "IN":"IND", "PK":"PAK"}
+FIELDS = "id,project_name,countrycode,boardapprovaldate,status,projectstatusdisplay,curr_total_commitment,curr_ibrd_commitment,curr_ida_commitment,lendinginstr,sector"
+AMOUNTS = ("curr_total_commitment","curr_ibrd_commitment","curr_ida_commitment")
+PAGE_SIZE = 100
+MAX_PAGES = 20
+
+
+def get_json(url):
+    for attempt in range(3):
+        try:
+            with urlopen(Request(url, headers={"User-Agent":"IndependentResearchPortfolio/1.0","Accept":"application/json"}), timeout=40) as response:
+                return json.load(response)
+        except HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                raise
+            retry = exc.headers.get("Retry-After", "")
+            time.sleep(min(120, int(retry)) if retry.isdigit() else 2**(attempt+1))
+        except (URLError, TimeoutError):
+            if attempt == 2:
+                raise
+            time.sleep(2**(attempt+1))
+    raise RuntimeError("Unreachable")
+
+
+def pages(country, start, end, fetch=get_json, page_size=PAGE_SIZE):
+    """Fail closed on unstable totals, duplicate IDs or incomplete pages."""
+    if country not in COUNTRY_MAP or not 1 <= page_size <= 100 or not 1947 <= start <= end <= 2100:
+        raise ValueError("Invalid pilot query")
+    rows = {}
+    total = None
+    for p in range(MAX_PAGES):
+        q = {"format":"json","countrycode_exact":country,"strdate":f"{start}-01-01",
+             "enddate":f"{end}-12-31","rows":page_size,"os":p*page_size,
+             "fl":FIELDS,"srt":"id","order":"desc"}
+        payload = fetch(API+"?"+urlencode(q))
+        if not isinstance(payload,dict) or "total" not in payload:
+            raise ValueError("Unexpected Projects API response")
+        now_total = int(payload["total"])
+        if now_total < 0 or (total is not None and total != now_total):
+            raise ValueError("Unstable API total")
+        total = now_total
+        records = payload.get("projects",{})
+        if not isinstance(records,dict):
+            if records == [] and total == 0:
+                records = {}
+            else:
+                raise ValueError("Unexpected projects object")
+        expected = min(page_size, max(0,total-p*page_size))
+        if len(records) != expected:
+            raise ValueError(f"Incomplete page {p}: expected {expected}, got {len(records)}")
+        for key, record in records.items():
+            if not isinstance(record,dict) or key != record.get("id") or not re.fullmatch(r"P\d+",key):
+                raise ValueError(f"Invalid project ID: {key}")
+            if key in rows:
+                raise ValueError(f"Duplicate paginated project: {key}")
+            rows[key] = record
+        if len(rows) == total:
+            return list(rows.values()), total
+        if fetch is get_json:
+            time.sleep(.4)
+    raise ValueError("Page cap exceeded: reduce query scope; no partial publication")
+
+
+def millions_to_usd(value):
+    """Source curr_*_commitment fields report USD millions. Missing is not zero."""
+    if value is None or (isinstance(value,str) and value.strip() in ("","N/A","NA","--")):
+        return None
+    if isinstance(value,bool) or not isinstance(value,(int,float,str,Decimal)):
+        raise ValueError("Invalid commitment type")
+    try:
+        text = str(value).strip()
+        if "," in text and not re.fullmatch(r"\d{1,3}(,\d{3})+(\.\d+)?",text):
+            raise ValueError("Malformed numeric grouping")
+        amount = Decimal(text.replace(",",""))*1_000_000
+    except InvalidOperation as exc:
+        raise ValueError("Invalid commitment value") from exc
+    if not amount.is_finite() or amount < 0 or amount != amount.to_integral_value() or amount > 10**15:
+        raise ValueError("Commitment must be a nonnegative whole USD amount after scaling")
+    return int(amount)
+
+
+def country_codes(raw):
+    if isinstance(raw,str):
+        raw = re.split(r"[,;^|\s]+",raw.strip())
+    if not isinstance(raw,list) or any(not isinstance(x,str) for x in raw):
+        return ()
+    return tuple(sorted(set(x.strip().upper() for x in raw if x.strip())))
+
+
+def normalize(record, query_country, start, end):
+    """Keep only uniquely attributable active/closed projects approved in window."""
+    pid = record["id"]
+    status = str(record.get("projectstatusdisplay") or record.get("status") or "").strip().lower()
+    if status not in ("active","closed"):
+        return None,"status_excluded"
+    if country_codes(record.get("countrycode")) != (query_country,):
+        return None,"non_single_country_or_mismatch"
+    raw_date = record.get("boardapprovaldate")
+    if not isinstance(raw_date,str):
+        return None,"approval_date_missing_or_invalid"
+    try:
+        approved = date.fromisoformat(raw_date[:10])
+    except ValueError:
+        return None,"approval_date_missing_or_invalid"
+    if not start <= approved.year <= end:
+        return None,"outside_approval_window"
+    title = record.get("project_name")
+    if not isinstance(title,str) or not title.strip():
+        raise ValueError(f"Missing project title: {pid}")
+    amounts = [millions_to_usd(record.get(x)) for x in AMOUNTS]
+    return (pid,COUNTRY_MAP[query_country],title.strip(),approved.isoformat(),approved.year,status,
+            *amounts,str(record.get("lendinginstr") or ""),
+            json.dumps(record.get("sector"),ensure_ascii=False,sort_keys=True),
+            f"https://projects.worldbank.org/en/projects-operations/project-detail/{pid}"),None
+
+
+SCHEMA = """
+CREATE TABLE projects(
+ project_id TEXT PRIMARY KEY, iso3 TEXT NOT NULL, title TEXT NOT NULL,
+ approval_date TEXT NOT NULL, approval_year INTEGER NOT NULL, status TEXT NOT NULL,
+ current_total_usd INTEGER, current_ibrd_usd INTEGER, current_ida_usd INTEGER,
+ lending_instrument TEXT, sector_raw_json TEXT, source_url TEXT NOT NULL
+);
+CREATE INDEX projects_country_year ON projects(iso3,approval_year);
+CREATE TABLE metadata(key TEXT PRIMARY KEY,value TEXT NOT NULL);
+"""
+SUMMARY = """
+SELECT iso3,approval_year,COUNT(*) project_count,
+ COUNT(current_total_usd) projects_with_total,
+ COUNT(*)-COUNT(current_total_usd) projects_missing_total,
+ SUM(current_total_usd) reported_current_total_usd,
+ SUM(current_ibrd_usd) reported_current_ibrd_usd,
+ SUM(current_ida_usd) reported_current_ida_usd
+FROM projects GROUP BY iso3,approval_year ORDER BY iso3,approval_year
+"""
+
+
+def write_csv(path, cursor):
+    with path.open("w",encoding="utf-8",newline="") as f:
+        w=csv.writer(f)
+        w.writerow([d[0] for d in cursor.description])
+        # Prevent spreadsheet formula execution for source text fields.
+        for row in cursor:
+            w.writerow([("'" + x) if isinstance(x,str) and x.lstrip().startswith(("=","+","-","@","\t","\r")) else x for x in row])
+
+
+def build(output, start=2020, end=2024, countries=tuple(COUNTRY_MAP), fetch=get_json):
+    if not countries or len(set(countries))!=len(countries) or any(c not in COUNTRY_MAP for c in countries):
+        raise ValueError("Invalid country selection")
+    rows, seen, quality = [],set(),{}
+    for country in countries:
+        raw,total=pages(country,start,end,fetch)
+        q={"api_total":total,"included":0,"excluded":{}}
+        for record in raw:
+            row, reason=normalize(record,country,start,end)
+            if row is None:
+                q["excluded"][reason]=q["excluded"].get(reason,0)+1
+                continue
+            if row[0] in seen:
+                raise ValueError(f"Duplicate included ID across queries: {row[0]}")
+            rows.append(row); seen.add(row[0]); q["included"]+=1
+        if q["included"]+sum(q["excluded"].values())!=total:
+            raise ValueError("Project count mismatch")
+        quality[COUNTRY_MAP[country]]=q
+    if not rows:
+        raise ValueError("No eligible projects; refusing to publish empty pilot")
+    if any(q["included"]==0 for q in quality.values()):
+        raise ValueError("A requested country returned no eligible projects; inspect filters")
+    rows.sort()
+    meta={"source":"World Bank Projects & Operations","source_url":SOURCE,"api":API,
+          "dataset_license":"CC BY 4.0 (catalog); code license separate",
+          "retrieved_utc":datetime.now(timezone.utc).isoformat(),
+          "approval_year_start":start,"approval_year_end":end,"countries":list(countries),
+          "amount_unit":"USD; curr_*_commitment fields scaled from USD millions",
+          "amount_basis":"current commitments at retrieval grouped by calendar approval year, not original approval amounts or disbursements",
+          "scope":"all sectors; active/closed; uniquely attributable country projects only",
+          "quality":quality,"included_projects":len(rows),
+          "missing_total":sum(r[6] is None for r in rows),
+          "reported_current_total_usd":sum(r[6] for r in rows if r[6] is not None) if any(r[6] is not None for r in rows) else None,
+          "normalized_rows_sha256":hashlib.sha256(json.dumps(rows,ensure_ascii=False,separators=(",",":")).encode()).hexdigest()}
+    out=Path(output)
+    out.mkdir(parents=True,exist_ok=True)
+    tmp=out/"projects.sqlite.tmp"
+    if tmp.exists():
+        raise FileExistsError(tmp)
+    try:
+        with sqlite3.connect(tmp) as con:
+            con.executescript(SCHEMA)
+            con.executemany("INSERT INTO projects VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",rows)
+            con.executemany("INSERT INTO metadata VALUES(?,?)",[(k,json.dumps(v)) for k,v in meta.items()])
+            if con.execute("PRAGMA integrity_check").fetchone()[0]!="ok":
+                raise ValueError("Database integrity failure")
+            write_csv(out/"country_year.csv",con.execute(SUMMARY))
+            write_csv(out/"projects.csv",con.execute("SELECT * FROM projects ORDER BY project_id"))
+        tmp.replace(out/"projects.sqlite")
+    except BaseException:
+        tmp.unlink(missing_ok=True)
+        raise
+    (out/"quality.json").write_text(json.dumps(meta,indent=2,allow_nan=False)+"\n",encoding="utf-8")
+    print(json.dumps(meta,indent=2,allow_nan=False))
+    return meta
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--start",type=int,default=2020)
+    p.add_argument("--end",type=int,default=2024)
+    p.add_argument("--countries",nargs="+",choices=tuple(COUNTRY_MAP),default=list(COUNTRY_MAP))
+    p.add_argument("--output",default="outputs/mdb")
+    a=p.parse_args()
+    build(a.output,a.start,a.end,tuple(a.countries))

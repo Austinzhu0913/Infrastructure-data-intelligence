@@ -1,0 +1,23 @@
+name: World Bank projects live pilot
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/world-bank-project-finance]
+    paths: [mdb_projects.py, test_mdb_projects.py, README.md, .github/workflows/mdb-projects.yml]
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_mdb_projects
+      - run: python mdb_projects.py --output outputs/mdb
+      - uses: actions/upload-artifact@v4
+        with:
+          name: world-bank-projects-pilot
+          path: outputs/mdb/
