@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [feature/world-bank-project-finance]
-    paths: [mdb_projects.py, test_mdb_projects.py, .github/workflows/mdb-projects.yml]
+    paths: [mdb_projects.py, test_mdb_projects.py, README.md, .github/workflows/mdb-projects.yml]
 permissions:
   contents: read
 jobs:
