@@ -66,7 +66,7 @@ def extract(record, classifier, threshold=0.50, margin=0.10):
     decision = best if score >= threshold and gap >= margin else "review"
     # Select a sentence from the actual input as a review aid, not model rationale.
     sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", text) if s.strip()]
-    evidence = max(sentences, key=lambda s: sentence_score(s, best, classifier) if len(sentences) > 1 else sentences[0]
+    evidence = max(sentences, key=lambda s: sentence_score(s, best, classifier)) if len(sentences) > 1 else sentences[0]
     # The input is a paraphrase, so this is never represented as a source quotation.
     assert evidence in text
     return {"project_id": record["id"], "country": record["country"],
