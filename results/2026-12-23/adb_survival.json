@@ -1,0 +1,330 @@
+{
+  "source_fingerprint": "22d690717bec32685290238345b83bc251b89b318210a64a4c0c40468a3e585a",
+  "source_audit": {
+    "status": "pass",
+    "source_hashes_verified": 12,
+    "activities_reconciled": 2039,
+    "transactions_reconciled": 90696,
+    "summary_rows": 157
+  },
+  "cutoff": "2025-12-31",
+  "fixed_365": {
+    "n": 577,
+    "events": 288,
+    "censored": 289,
+    "median_days": null,
+    "max_observed_day": 365,
+    "checkpoints": {
+      "30": {
+        "reported_event_pct": 5.8925,
+        "at_risk_before_day": 544,
+        "observed_events_by_day": 34,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 29.0867
+      },
+      "90": {
+        "reported_event_pct": 15.7712,
+        "at_risk_before_day": 487,
+        "observed_events_by_day": 91,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 82.2565
+      },
+      "180": {
+        "reported_event_pct": 28.7695,
+        "at_risk_before_day": 414,
+        "observed_events_by_day": 166,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 152.2062
+      },
+      "365": {
+        "reported_event_pct": 49.9133,
+        "at_risk_before_day": 291,
+        "observed_events_by_day": 288,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 259.8856
+      }
+    }
+  },
+  "pooled_730": {
+    "n": 577,
+    "events": 342,
+    "censored": 235,
+    "median_days": 369,
+    "max_observed_day": 730,
+    "checkpoints": {
+      "30": {
+        "reported_event_pct": 5.8925,
+        "at_risk_before_day": 544,
+        "observed_events_by_day": 34,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 29.0867
+      },
+      "90": {
+        "reported_event_pct": 15.7712,
+        "at_risk_before_day": 487,
+        "observed_events_by_day": 91,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 82.2565
+      },
+      "180": {
+        "reported_event_pct": 28.7695,
+        "at_risk_before_day": 414,
+        "observed_events_by_day": 166,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 152.2062
+      },
+      "365": {
+        "reported_event_pct": 49.9133,
+        "at_risk_before_day": 291,
+        "observed_events_by_day": 288,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 259.8856
+      },
+      "730": {
+        "reported_event_pct": 60.6039,
+        "at_risk_before_day": 179,
+        "observed_events_by_day": 342,
+        "censored_before_day": 56,
+        "restricted_mean_event_free_days": 418.5035
+      }
+    }
+  },
+  "early_2020_2023_fixed_730": {
+    "n": 431,
+    "events": 252,
+    "censored": 179,
+    "median_days": 390,
+    "max_observed_day": 730,
+    "checkpoints": {
+      "30": {
+        "reported_event_pct": 6.4965,
+        "at_risk_before_day": 404,
+        "observed_events_by_day": 28,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 28.9443
+      },
+      "90": {
+        "reported_event_pct": 16.4733,
+        "at_risk_before_day": 361,
+        "observed_events_by_day": 71,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 81.7448
+      },
+      "180": {
+        "reported_event_pct": 30.3944,
+        "at_risk_before_day": 300,
+        "observed_events_by_day": 131,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 150.2274
+      },
+      "365": {
+        "reported_event_pct": 49.42,
+        "at_risk_before_day": 220,
+        "observed_events_by_day": 213,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 258.3318
+      },
+      "730": {
+        "reported_event_pct": 58.4687,
+        "at_risk_before_day": 179,
+        "observed_events_by_day": 252,
+        "censored_before_day": 0,
+        "restricted_mean_event_free_days": 423.065
+      }
+    }
+  },
+  "full_cutoff_counts": {
+    "n": 577,
+    "events": 373,
+    "censored": 204
+  },
+  "by_cohort_year": {
+    "2020": {
+      "n": 116,
+      "events": 71,
+      "censored": 45,
+      "median_days": 190,
+      "max_observed_day": 365,
+      "checkpoints": {
+        "30": {
+          "reported_event_pct": 12.931,
+          "at_risk_before_day": 102,
+          "observed_events_by_day": 15,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 27.681
+        },
+        "90": {
+          "reported_event_pct": 28.4483,
+          "at_risk_before_day": 84,
+          "observed_events_by_day": 33,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 75.1638
+        },
+        "180": {
+          "reported_event_pct": 47.4138,
+          "at_risk_before_day": 61,
+          "observed_events_by_day": 55,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 129.5776
+        },
+        "365": {
+          "reported_event_pct": 61.2069,
+          "at_risk_before_day": 46,
+          "observed_events_by_day": 71,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 212.5259
+        }
+      }
+    },
+    "2021": {
+      "n": 91,
+      "events": 44,
+      "censored": 47,
+      "median_days": null,
+      "max_observed_day": 365,
+      "checkpoints": {
+        "30": {
+          "reported_event_pct": 2.1978,
+          "at_risk_before_day": 89,
+          "observed_events_by_day": 2,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 29.8022
+        },
+        "90": {
+          "reported_event_pct": 9.8901,
+          "at_risk_before_day": 82,
+          "observed_events_by_day": 9,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 85.956
+        },
+        "180": {
+          "reported_event_pct": 24.1758,
+          "at_risk_before_day": 69,
+          "observed_events_by_day": 22,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 157.8022
+        },
+        "365": {
+          "reported_event_pct": 48.3516,
+          "at_risk_before_day": 48,
+          "observed_events_by_day": 44,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 276.011
+        }
+      }
+    },
+    "2022": {
+      "n": 104,
+      "events": 46,
+      "censored": 58,
+      "median_days": null,
+      "max_observed_day": 365,
+      "checkpoints": {
+        "30": {
+          "reported_event_pct": 7.6923,
+          "at_risk_before_day": 96,
+          "observed_events_by_day": 8,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 28.9231
+        },
+        "90": {
+          "reported_event_pct": 12.5,
+          "at_risk_before_day": 91,
+          "observed_events_by_day": 13,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 82.4038
+        },
+        "180": {
+          "reported_event_pct": 20.1923,
+          "at_risk_before_day": 83,
+          "observed_events_by_day": 21,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 158.25
+        },
+        "365": {
+          "reported_event_pct": 44.2308,
+          "at_risk_before_day": 58,
+          "observed_events_by_day": 46,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 276.6923
+        }
+      }
+    },
+    "2023": {
+      "n": 120,
+      "events": 52,
+      "censored": 68,
+      "median_days": null,
+      "max_observed_day": 365,
+      "checkpoints": {
+        "30": {
+          "reported_event_pct": 2.5,
+          "at_risk_before_day": 117,
+          "observed_events_by_day": 3,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 29.5333
+        },
+        "90": {
+          "reported_event_pct": 13.3333,
+          "at_risk_before_day": 104,
+          "observed_events_by_day": 16,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 84.3417
+        },
+        "180": {
+          "reported_event_pct": 27.5,
+          "at_risk_before_day": 87,
+          "observed_events_by_day": 33,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 157.4917
+        },
+        "365": {
+          "reported_event_pct": 43.3333,
+          "at_risk_before_day": 68,
+          "observed_events_by_day": 52,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 273.2917
+        }
+      }
+    },
+    "2024": {
+      "n": 146,
+      "events": 75,
+      "censored": 71,
+      "median_days": 318,
+      "max_observed_day": 365,
+      "checkpoints": {
+        "30": {
+          "reported_event_pct": 4.1096,
+          "at_risk_before_day": 140,
+          "observed_events_by_day": 6,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 29.5068
+        },
+        "90": {
+          "reported_event_pct": 13.6986,
+          "at_risk_before_day": 126,
+          "observed_events_by_day": 20,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 83.7671
+        },
+        "180": {
+          "reported_event_pct": 23.9726,
+          "at_risk_before_day": 114,
+          "observed_events_by_day": 35,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 158.0479
+        },
+        "365": {
+          "reported_event_pct": 51.3699,
+          "at_risk_before_day": 71,
+          "observed_events_by_day": 75,
+          "censored_before_day": 0,
+          "restricted_mean_event_free_days": 264.4726
+        }
+      }
+    }
+  },
+  "method": "Kaplan\u2013Meier product limit; administrative censoring, events before tied censoring; RMST is area under event-free curve",
+  "limitations": "Reported activity events only; no verified cash receipt. Administrative follow-up does not guarantee complete reporting. Pooled estimates after day 365 require noninformative censoring; cohort mix may violate this. Earlier-cohort sensitivity changes population. No confidence intervals, p-values or causal comparisons; correlated financing instruments and competing cancellation risks not modeled."
+}
