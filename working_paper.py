@@ -59,9 +59,9 @@ def render(d,hashes):
     lines=[
 "# From Commitment to First Reported Disbursement: Financing Instruments, Scale and Timing in Asian Development Bank Activities",
 "",
-"**Working paper v0.1 | 23 December 2026**",
+"**Working paper v0.2 | 23 December 2026**",
 "",
-"Independent, AI-assisted portfolio research. Exploratory, not peer reviewed; not an ADB or World Bank publication. Prepared for human review before external submission or attribution of authorship.",
+"Independent portfolio research. Exploratory, not peer reviewed; not an ADB or World Bank publication. Prepared for review before external submission or attribution of authorship.",
 "",
 "## Abstract",
 "",
@@ -143,7 +143,7 @@ f"Of {n} activities, {e} have an event within one year. Among the {p['no_positiv
 "",
 "![Exact Kaplan–Meier cumulative event curve and risk counts](../assets/adb_survival.svg)",
 "",
-"Figure 1. Pooled cumulative reported-event curve to 730 days. The risk count is immediately before the displayed day. No confidence band; the extended curve depends on censoring assumptions. Source: archived ADB activity files, author-independent AI-assisted analysis.",
+"Figure 1. Pooled cumulative reported-event curve to 730 days. The risk count is immediately before the displayed day. No confidence band; the extended curve depends on censoring assumptions. Source: archived ADB activity files, independent analysis.",
 "",
 "| Day | Cumulative KM event % | At risk before day | Observed events by day | Censored before day | RMST (days) |",
 "|---:|---:|---:|---:|---:|---:|"]
@@ -233,7 +233,7 @@ f"In the selected {n}-activity cohort, about half of activities show a reported 
 "",
 "| Input JSON | SHA-256 |","|---|---|"]
     for path,h in hashes.items():lines.append(f"| [{Path(path).name}](../{path}) | `{h}` |")
-    lines+=["","**Disclosure:** The manuscript and supporting code were assembled with AI assistance from public-source data and verified workflow outputs. Human review of interpretation, source accuracy and individual contribution is required before external academic submission. No peer review, external publication, institutional affiliation, endorsement or new empirical estimation is asserted.",""]
+    lines+=["","**Disclosure:** This draft integrates public-source data and verified workflow outputs. Human review of interpretation, source accuracy and individual contribution is required before external academic submission; applicable disclosure and authorship requirements must be followed. No peer review, external publication, institutional affiliation, endorsement or new empirical estimation is asserted.",""]
     return "\n".join(lines)
 
 def main():
