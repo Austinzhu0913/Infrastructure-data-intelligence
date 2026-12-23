@@ -191,6 +191,22 @@ python adb_disbursement_lag.py --archive archive
 
 The module verifies the composite snapshot hash and independently reconciles all twelve original XML files with the database and annual CSV before analysis. Outputs include activity-level screening CSV (artifact only), aggregate JSON and generated English brief. The published files are byte-compared against regenerated outputs in CI. The archive is available in [run 51070656085](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51070656085) subject to artifact retention. No causal claims, funding-adequacy rankings, or currency aggregation.
 
+### Survival analysis of first reported disbursement
+
+![Kaplan–Meier cumulative reported-event curve](assets/adb_survival.svg)
+
+[Read the research brief](docs/adb_survival.md) · [Audited aggregate results](results/2026-12-23/adb_survival.json).
+
+The same 577 eligible ADB activities are analyzed using exact product-limit Kaplan–Meier arithmetic, administrative right censoring at 2025-12-31 or the specified horizon, and restricted mean event-free days. The common 365-day estimate is 49.91%; the pooled 730-day estimate is 60.60%, with an estimated median of 369 days. The 2020–2023 sensitivity cohort (431 activities with full 730-day calendar follow-up) has a day-730 estimate of 58.47%. After day 365, pooled estimates depend on noninformative censoring, which may fail when cohort timing differs. These are descriptive reported-event measures, not verified cash receipt or execution performance. No confidence intervals, competing-risk adjustment or causal claims.
+
+```bash
+python -m unittest -v
+# Extract the original archived ADB panel to archive/ before running:
+python adb_survival.py --archive archive
+```
+
+The script rebuilds the prior activity-level dataset after verifying all twelve source hashes, reconciles fixed-horizon counts, and generates the exact step curve, risk-set CSV, aggregate JSON and brief. CI byte-compares the published files with regenerated outputs. The original [archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51070656085/artifacts/17552041550) remains subject to retention.
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.
