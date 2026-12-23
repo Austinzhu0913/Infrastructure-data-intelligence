@@ -109,7 +109,7 @@ def render(output):
         elif s.startswith("- "):story.append(para("• "+s[2:]))
         else:story.append(para(s))
         i+=1
-    if tables!=7 or figures!=1:raise ValueError(f"Unexpected structure: {tables} tables, {figures} figures")
+    if tables!=8 or figures!=1:raise ValueError(f"Unexpected structure: {tables} tables, {figures} figures")
     def footer(canvas,doc):
         w,h=A4
         canvas.setStrokeColor(colors.HexColor("#b9c9d0"));canvas.line(51,35,w-51,35)
