@@ -252,6 +252,22 @@ python adb_project_sector_audit.py --archive archive --covariates covariates
 
 The audit rechecks the twelve original XML files, pins the upstream covariate CSV and emits activity-level evidence and sector attributes in an artifact; CI verifies the published aggregate JSON and Markdown. Sources: [ADB panel](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51070656085), [covariates](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51240413456), official project links in the brief and [IATI sector specification](https://reference.iatistandard.org/en/iati-standard/203/activity-standard/iati-activities/iati-activity/sector/). Artifact retention applies.
 
+### Sector-adjusted Cox and event-time sensitivity
+
+[Research brief](docs/adb_sector_cox.md) · [Full estimates and diagnostics](results/2026-12-23/adb_sector_cox.json).
+
+Using 530 USD loan/grant observations and 287 events, the strict sector-adjusted HR per doubling of the first-day positive USD commitment is 1.303 (M3: 1.301). Duplicate-code sensitivity yields 1.303; the strict complete-label subset (444 activities) yields 1.274. Grant versus loan intervals include 1 in the complete-label subset. These overlapping retrospective models are not independent confirmations. Broad sector groups are analytical rather than official; rare ICT belongs to other assigned, unassigned labels remain separate, and duplicate share summation is sensitivity only.
+
+Raw Breslow Schoenfeld residuals are independently checked against weighted risk-set means, statsmodels and fitted scores. Scaled-residual rank correlations are descriptive, not formal PH tests. The previously explored day-90 split gives amount HRs of 1.568 and 1.215 under strict grouping; nominal joint interaction p=0.0066. This cut point was not preregistered. Other coefficients are held constant; candidate project group dependence is not independently validated. No causal, predictive or verified receipt claim.
+
+```bash
+python -m pip install -r requirements-cox.txt
+python -m unittest -v
+python adb_sector_cox.py --covariates covariates --lags lags --sector sector
+```
+
+Extract the pinned artifacts from [covariate](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51240413456), [lag](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51075572436) and [sector audit](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51247974468) workflows into the corresponding directories. Source fingerprints and input hashes are checked; CI byte-compares publication files. Three numerical tests are optional in dependency-free CI and run in the dedicated workflow. Artifact retention applies.
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.
