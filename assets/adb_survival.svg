@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 435" role="img"><title>First reported positive disbursement: Kaplan–Meier cumulative event curve</title>
+<rect width="850" height="435" fill="#f7fafc"/>
+<text x="25" y="30" font-family="Arial,sans-serif" font-size="23" fill="#20394b" text-anchor="start" font-weight="bold">First reported positive disbursement</text>
+<text x="25" y="51" font-family="Arial,sans-serif" font-size="13" fill="#20394b" text-anchor="start" font-weight="normal">ADB IATI activities | first commitment 2020–24 | administrative cutoff 31 Dec 2025</text>
+<line x1="85" y1="340.0" x2="795" y2="340.0" stroke="#d8e2e8"/>
+<text x="72" y="344.0" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="end" font-weight="normal">0%</text>
+<line x1="85" y1="286.0" x2="795" y2="286.0" stroke="#d8e2e8"/>
+<text x="72" y="290.0" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="end" font-weight="normal">20%</text>
+<line x1="85" y1="232.0" x2="795" y2="232.0" stroke="#d8e2e8"/>
+<text x="72" y="236.0" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="end" font-weight="normal">40%</text>
+<line x1="85" y1="178.0" x2="795" y2="178.0" stroke="#d8e2e8"/>
+<text x="72" y="182.0" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="end" font-weight="normal">60%</text>
+<line x1="85" y1="124.0" x2="795" y2="124.0" stroke="#d8e2e8"/>
+<text x="72" y="128.0" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="end" font-weight="normal">80%</text>
+<line x1="85" y1="70.0" x2="795" y2="70.0" stroke="#d8e2e8"/>
+<text x="72" y="74.0" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="end" font-weight="normal">100%</text>
+<path d="M 85.0 340.0 H 85.000 V 339.064 H 86.945 V 337.660 H 90.836 V 337.192 H 91.808 V 334.385 H 93.753 V 333.917 H 95.699 V 333.449 H 96.671 V 332.981 H 97.644 V 332.045 H 98.616 V 331.577 H 99.589 V 331.109 H 100.562 V 330.173 H 101.534 V 329.705 H 104.452 V 328.302 H 105.425 V 327.834 H 106.397 V 327.366 H 110.288 V 326.898 H 112.233 V 326.430 H 113.205 V 324.558 H 114.178 V 324.090 H 116.123 V 323.622 H 117.096 V 322.218 H 118.068 V 321.282 H 119.041 V 320.815 H 120.014 V 320.347 H 120.986 V 319.411 H 124.877 V 317.071 H 125.849 V 316.603 H 129.740 V 316.135 H 130.712 V 315.667 H 131.685 V 314.263 H 133.630 V 313.795 H 134.603 V 313.328 H 135.575 V 312.860 H 136.548 V 312.392 H 138.493 V 311.924 H 139.466 V 311.456 H 140.438 V 310.520 H 141.411 V 310.052 H 143.356 V 309.116 H 145.301 V 308.180 H 147.247 V 307.712 H 148.219 V 306.776 H 150.164 V 304.905 H 151.137 V 304.437 H 153.082 V 303.969 H 154.055 V 303.033 H 156.000 V 302.097 H 157.945 V 299.757 H 158.918 V 298.821 H 159.890 V 298.354 H 168.644 V 297.886 H 172.534 V 297.418 H 173.507 V 295.546 H 175.452 V 295.078 H 177.397 V 294.142 H 178.370 V 293.206 H 180.315 V 292.738 H 183.233 V 291.334 H 184.205 V 289.463 H 185.178 V 288.527 H 189.068 V 287.123 H 190.041 V 286.655 H 191.014 V 286.187 H 195.877 V 285.251 H 199.767 V 284.783 H 201.712 V 284.315 H 206.575 V 282.444 H 207.548 V 281.508 H 212.411 V 280.572 H 214.356 V 280.104 H 215.329 V 279.636 H 218.247 V 278.700 H 219.219 V 278.232 H 220.192 V 277.296 H 226.027 V 276.828 H 232.836 V 275.893 H 234.781 V 274.957 H 235.753 V 274.489 H 236.726 V 274.021 H 238.671 V 273.553 H 239.644 V 273.085 H 240.616 V 272.617 H 243.534 V 271.213 H 244.507 V 270.277 H 245.479 V 269.809 H 246.452 V 269.341 H 247.425 V 268.406 H 248.397 V 267.002 H 249.370 V 266.534 H 250.342 V 266.066 H 252.288 V 265.598 H 256.178 V 265.130 H 257.151 V 264.662 H 258.123 V 264.194 H 259.096 V 263.726 H 260.068 V 262.322 H 261.041 V 261.854 H 262.014 V 259.983 H 262.986 V 259.515 H 264.932 V 258.579 H 265.904 V 257.643 H 269.795 V 256.239 H 270.767 V 255.771 H 271.740 V 254.835 H 272.712 V 254.367 H 274.658 V 252.028 H 276.603 V 250.624 H 277.575 V 249.688 H 278.548 V 249.220 H 279.521 V 248.284 H 281.466 V 247.816 H 284.384 V 247.348 H 285.356 V 246.880 H 287.301 V 246.412 H 288.274 V 245.945 H 292.164 V 244.073 H 294.110 V 241.733 H 297.027 V 241.265 H 299.945 V 240.797 H 301.890 V 239.861 H 302.863 V 238.925 H 303.836 V 238.458 H 304.808 V 237.990 H 306.753 V 237.522 H 309.671 V 235.182 H 310.644 V 234.714 H 316.479 V 234.246 H 317.452 V 233.310 H 320.370 V 232.842 H 321.342 V 231.438 H 322.315 V 230.971 H 325.233 V 230.503 H 326.205 V 230.035 H 330.096 V 229.567 H 333.014 V 229.099 H 333.986 V 228.631 H 334.959 V 228.163 H 336.904 V 227.227 H 337.877 V 226.759 H 339.822 V 225.355 H 347.603 V 224.887 H 353.438 V 224.419 H 355.384 V 223.484 H 356.356 V 223.016 H 359.274 V 222.548 H 360.247 V 221.612 H 366.082 V 221.144 H 369.000 V 219.740 H 369.973 V 219.272 H 373.863 V 217.868 H 376.781 V 217.400 H 380.671 V 216.932 H 381.644 V 215.997 H 387.479 V 215.061 H 389.425 V 214.593 H 394.288 V 213.657 H 396.233 V 213.189 H 397.205 V 212.721 H 402.068 V 212.253 H 405.959 V 211.785 H 408.877 V 211.317 H 409.849 V 210.849 H 410.822 V 210.381 H 414.712 V 209.445 H 416.658 V 208.977 H 418.603 V 208.510 H 424.438 V 208.042 H 427.356 V 207.574 H 432.219 V 206.638 H 433.192 V 206.170 H 440.000 V 205.234 H 443.890 V 204.298 H 446.808 V 204.298 H 447.781 V 204.298 H 450.699 V 204.298 H 451.671 V 204.298 H 452.644 V 203.804 H 453.616 V 203.309 H 455.562 V 202.811 H 457.507 V 202.811 H 459.452 V 202.312 H 464.315 V 201.805 H 467.233 V 201.805 H 469.178 V 201.294 H 470.151 V 200.783 H 471.123 V 200.783 H 474.041 V 200.783 H 475.986 V 200.268 H 479.877 V 200.268 H 484.740 V 199.752 H 488.630 V 199.235 H 491.548 V 199.235 H 492.521 V 198.716 H 493.493 V 198.716 H 494.466 V 198.716 H 495.438 V 197.669 H 500.301 V 197.146 H 506.137 V 196.099 H 513.918 V 195.576 H 515.863 V 195.576 H 517.808 V 193.993 H 528.507 V 193.466 H 529.479 V 192.410 H 541.151 V 192.410 H 543.096 V 191.880 H 545.041 V 191.348 H 546.014 V 190.816 H 548.932 V 190.284 H 555.740 V 190.284 H 556.712 V 190.284 H 557.685 V 189.747 H 561.575 V 189.210 H 565.466 V 188.673 H 568.384 V 188.673 H 581.027 V 188.133 H 585.890 V 187.594 H 602.425 V 187.055 H 603.397 V 185.976 H 609.233 V 185.436 H 610.205 V 184.894 H 620.904 V 184.894 H 621.877 V 184.894 H 623.822 V 184.894 H 635.493 V 184.342 H 642.301 V 184.342 H 649.110 V 183.787 H 652.027 V 183.232 H 658.836 V 183.232 H 663.699 V 182.116 H 681.205 V 181.558 H 683.151 V 181.558 H 686.068 V 180.995 H 692.877 V 180.995 H 711.356 V 180.420 H 714.274 V 179.845 H 715.247 V 178.695 H 735.671 V 178.695 H 745.397 V 178.116 H 752.205 V 177.538 H 759.014 V 176.957 H 770.685 V 176.957 H 778.466 V 176.957 H 779.438 V 176.369 H 785.274 V 176.369 H 795.000 V 176.369" fill="none" stroke="#127b77" stroke-width="2.7"/>
+<line x1="446.81" y1="201.30" x2="446.81" y2="207.30" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="447.78" y1="201.30" x2="447.78" y2="207.30" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="450.70" y1="201.30" x2="450.70" y2="207.30" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="451.67" y1="201.30" x2="451.67" y2="207.30" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="452.64" y1="200.80" x2="452.64" y2="206.80" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="453.62" y1="200.31" x2="453.62" y2="206.31" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="457.51" y1="199.81" x2="457.51" y2="205.81" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="459.45" y1="199.31" x2="459.45" y2="205.31" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="464.32" y1="198.81" x2="464.32" y2="204.81" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="467.23" y1="198.81" x2="467.23" y2="204.81" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="471.12" y1="197.78" x2="471.12" y2="203.78" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="474.04" y1="197.78" x2="474.04" y2="203.78" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="479.88" y1="197.27" x2="479.88" y2="203.27" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="491.55" y1="196.23" x2="491.55" y2="202.23" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="493.49" y1="195.72" x2="493.49" y2="201.72" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="494.47" y1="195.72" x2="494.47" y2="201.72" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="513.92" y1="192.58" x2="513.92" y2="198.58" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="515.86" y1="192.58" x2="515.86" y2="198.58" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="541.15" y1="189.41" x2="541.15" y2="195.41" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="543.10" y1="188.88" x2="543.10" y2="194.88" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="555.74" y1="187.28" x2="555.74" y2="193.28" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="556.71" y1="187.28" x2="556.71" y2="193.28" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="568.38" y1="185.67" x2="568.38" y2="191.67" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="609.23" y1="182.44" x2="609.23" y2="188.44" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="620.90" y1="181.89" x2="620.90" y2="187.89" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="621.88" y1="181.89" x2="621.88" y2="187.89" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="623.82" y1="181.89" x2="623.82" y2="187.89" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="642.30" y1="181.34" x2="642.30" y2="187.34" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="658.84" y1="180.23" x2="658.84" y2="186.23" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="683.15" y1="178.56" x2="683.15" y2="184.56" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="692.88" y1="178.00" x2="692.88" y2="184.00" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="735.67" y1="175.69" x2="735.67" y2="181.69" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="752.21" y1="174.54" x2="752.21" y2="180.54" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="770.68" y1="173.96" x2="770.68" y2="179.96" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="778.47" y1="173.96" x2="778.47" y2="179.96" stroke="#71869a" stroke-opacity=".55"/>
+<line x1="785.27" y1="173.37" x2="785.27" y2="179.37" stroke="#71869a" stroke-opacity=".55"/>
+<text x="85.0" y="360" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="middle" font-weight="normal">0</text>
+<text x="85.0" y="384" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="middle" font-weight="normal">577</text>
+<text x="172.53424657534248" y="360" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="middle" font-weight="normal">90</text>
+<text x="172.53424657534248" y="384" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="middle" font-weight="normal">487</text>
+<text x="260.06849315068496" y="360" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="middle" font-weight="normal">180</text>
+<text x="260.06849315068496" y="384" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="middle" font-weight="normal">414</text>
+<text x="440.0" y="360" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="middle" font-weight="normal">365</text>
+<text x="440.0" y="384" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="middle" font-weight="normal">291</text>
+<text x="795.0" y="360" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="middle" font-weight="normal">730</text>
+<text x="795.0" y="384" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="middle" font-weight="normal">179</text>
+<text x="25" y="384" font-family="Arial,sans-serif" font-size="11" fill="#20394b" text-anchor="start" font-weight="normal">At risk</text>
+<text x="440" y="405" font-family="Arial,sans-serif" font-size="13" fill="#20394b" text-anchor="middle" font-weight="normal">Days since first positive commitment</text>
+<text x="25" y="425" font-family="Arial,sans-serif" font-size="12" fill="#20394b" text-anchor="start" font-weight="normal">After day 365: unequal calendar follow-up; estimates depend on censoring assumptions.</text>
+</svg>
