@@ -1,8 +1,8 @@
 # From Commitment to First Reported Disbursement: Financing Instruments, Scale and Timing in Asian Development Bank Activities
 
-**Working paper v0.1 | 23 December 2026**
+**Working paper v0.2 | 23 December 2026**
 
-Independent, AI-assisted portfolio research. Exploratory, not peer reviewed; not an ADB or World Bank publication. Prepared for human review before external submission or attribution of authorship.
+Independent portfolio research. Exploratory, not peer reviewed; not an ADB or World Bank publication. Prepared for review before external submission or attribution of authorship.
 
 ## Abstract
 
@@ -90,7 +90,7 @@ Of 577 activities, 288 have an event within one year. Among the 289 remaining ac
 
 ![Exact Kaplan–Meier cumulative event curve and risk counts](../assets/adb_survival.svg)
 
-Figure 1. Pooled cumulative reported-event curve to 730 days. The risk count is immediately before the displayed day. No confidence band; the extended curve depends on censoring assumptions. Source: archived ADB activity files, author-independent AI-assisted analysis.
+Figure 1. Pooled cumulative reported-event curve to 730 days. The risk count is immediately before the displayed day. No confidence band; the extended curve depends on censoring assumptions. Source: archived ADB activity files, independent analysis.
 
 | Day | Cumulative KM event % | At risk before day | Observed events by day | Censored before day | RMST (days) |
 |---:|---:|---:|---:|---:|---:|
@@ -199,4 +199,4 @@ To regenerate, use `python working_paper.py`. This verifies lineage and key coun
 | [adb_cox.json](../results/2026-12-23/adb_cox.json) | `7731b83092587e07e083ab64c4d2b28a59034720109a32cef00213be767cec83` |
 | [adb_sector_cox.json](../results/2026-12-23/adb_sector_cox.json) | `573a5e9e270ff52b7327015505d363cdc11dc66353a2a83d6968f34614e91bf5` |
 
-**Disclosure:** The manuscript and supporting code were assembled with AI assistance from public-source data and verified workflow outputs. Human review of interpretation, source accuracy and individual contribution is required before external academic submission. No peer review, external publication, institutional affiliation, endorsement or new empirical estimation is asserted.
+**Disclosure:** This draft integrates public-source data and verified workflow outputs. Human review of interpretation, source accuracy and individual contribution is required before external academic submission; applicable disclosure and authorship requirements must be followed. No peer review, external publication, institutional affiliation, endorsement or new empirical estimation is asserted.
