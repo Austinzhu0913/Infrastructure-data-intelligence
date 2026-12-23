@@ -207,6 +207,20 @@ python adb_survival.py --archive archive
 
 The script rebuilds the prior activity-level dataset after verifying all twelve source hashes, reconciles fixed-horizon counts, and generates the exact step curve, risk-set CSV, aggregate JSON and brief. CI byte-compares the published files with regenerated outputs. The original [archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51070656085/artifacts/17552041550) remains subject to retention.
 
+### Candidate covariates for ADB event-time modeling
+
+[Read the readiness brief](docs/adb_covariates.md) · [Audited aggregate results](results/2026-12-23/adb_covariates.json).
+
+The same 577 eligible activities are linked to first-day positive commitment amounts, native currency, reported financing type (transaction override or activity default), conservative DAC sector candidates and six prior-reference-year WDI indicators. There are 550 USD activities; 520 have USD amounts and all six WDI indicators. Sector candidates are assigned for 448 activities; 97 have tied maximum shares and 32 have duplicate DAC codes (the latter are conservatively flagged as unrecognized). An identifier-pattern proxy yields 444 candidate groups, 102 with multiple activities and one crossing countries; it is not an official project count or a validated clustering unit. All classifications are retrospective and WDI observations may have been revised. No point-in-time availability, predictive validity, fitted regression or causal effects are claimed.
+
+```bash
+python -m unittest -v
+# Extract the original ADB and WDI artifacts to archive/ and wdi/:
+python adb_covariates.py --archive archive --wdi wdi
+```
+
+The pipeline reconstructs the audited ADB cohort, pins the WDI panel hash, preserves non-USD and missing values, and does not use later commitments, payout outcomes or completion status as explanatory features. CI verifies the published aggregate JSON and Markdown against regeneration. The activity-level candidate dataset is an artifact only. Sources: [ADB panel archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51070656085), [WDI archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50973016579); artifact retention applies.
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.

@@ -1,0 +1,41 @@
+name: Archived ADB covariate readiness
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/adb-baseline-covariates]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: adb-multicountry-panel
+          run-id: 51070656085
+          github-token: ${{ github.token }}
+          path: archive
+      - uses: actions/download-artifact@v4
+        with:
+          name: infrastructure-live-data-and-maps
+          run-id: 50973016579
+          github-token: ${{ github.token }}
+          path: wdi
+      - run: python -m unittest -v
+      - run: python adb_covariates.py --archive archive --wdi wdi
+      - name: Verify published derived files
+        run: |
+          if test -f docs/adb_covariates.md; then cmp docs/adb_covariates.md outputs/adb_covariates/adb_covariates.md; fi
+          if test -f results/2026-12-23/adb_covariates.json; then cmp results/2026-12-23/adb_covariates.json outputs/adb_covariates/adb_covariates.json; fi
+      - name: Publication payload
+        run: python -c 'import json,pathlib; p=pathlib.Path("outputs/adb_covariates"); print("PUBLICATION_PAYLOAD:"+json.dumps({n:(p/n).read_text() for n in ("adb_covariates.json","adb_covariates.md")}))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adb-covariates
+          path: outputs/adb_covariates/
