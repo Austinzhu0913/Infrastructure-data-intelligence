@@ -8,6 +8,18 @@
 
 [Read the economic research brief](docs/research_brief.md) · [Verified results](results/2026-12-22/) · [Reproduce the project](#reproduce)
 
+## Featured working paper
+
+**[From Commitment to First Reported Disbursement: Financing Instruments, Scale and Timing in Asian Development Bank Activities](docs/working-paper.md)**
+
+*Working paper v0.1 · 23 December 2026 · Independent, AI-assisted research · Not peer reviewed*
+
+A transaction-level study using 12 archived ADB IATI country files, 2,039 activities, 90,696 commitment/disbursement records, and a 577-activity first-commitment cohort (2020–2024). Includes fixed-horizon event rates, Kaplan–Meier survival and RMST, Cox regression, sector and sample sensitivity, and exploratory time-varying associations. The manuscript integrates six versioned result files, six tables, a survival curve, literature and institutional context, limitations and a reproducibility appendix. It is not an ADB publication and makes no causal or cash-receipt claim.
+
+[Read the full working paper](docs/working-paper.md) · [Research output files](results/2026-12-23/) · [Survival analysis](docs/adb_survival.md) · [Sector-adjusted regression](docs/adb_sector_cox.md)
+
+Reproduce the manuscript: `python working_paper.py --check`. This verifies cross-study lineage and regenerates the manuscript from committed aggregate outputs; model refitting is documented in the individual research workflows. Human review is required before external academic submission.
+
 ## Development finance and infrastructure research
 
 ![Development finance dashboard: 2019 WDI baseline and 2020–2024 World Bank project cohort](assets/mdb_wdi_dashboard.svg)

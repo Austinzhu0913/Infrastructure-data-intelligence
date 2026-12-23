@@ -1,0 +1,28 @@
+name: Working paper reproduction
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/adb-working-paper]
+permissions:
+  contents: read
+jobs:
+  manuscript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v
+      - run: |
+          if test -f docs/working-paper.md; then
+            python working_paper.py --check
+          else
+            python working_paper.py
+          fi
+      - name: Publication payload
+        run: python -c 'import json,pathlib; print("PAPER_PAYLOAD:"+json.dumps(pathlib.Path("docs/working-paper.md").read_text()))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adb-working-paper
+          path: docs/working-paper.md
