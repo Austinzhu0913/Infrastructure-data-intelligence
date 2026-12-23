@@ -221,7 +221,7 @@ def brief(r):
     for k,v in r["models"].items():
         lines.append(f"| {k} | {v['n']} | {v['events']} | {fmt(v['effects']['grant_vs_loan'])} | {fmt(v['effects'].get('doubling_initial_usd'))} |")
     d=r["time_diagnostic"]
-    lines+=["","## Proportional-hazards sensitivity","A predeclared exploratory split at day 90 lets the grant and amount coefficients differ across days 0–90 and 91–365. Risk sets use delayed entry at day 91; the no-interaction split reproduces M3. The joint proxy-cluster Wald screen is descriptive, not confirmatory.","",
+    lines+=["","## Proportional-hazards sensitivity","An exploratory split at day 90 (not a preregistered test) lets the grant and amount coefficients differ across days 0–90 and 91–365. Risk sets use delayed entry at day 91; the no-interaction split reproduces M3. The joint proxy-cluster Wald screen is descriptive, not confirmatory.","",
              "| Contrast | Days 0–90 HR (interval) | Days 91–365 HR (interval) | Late/early HR ratio (interval) |",
              "|---|---|---|---|"]
     for k,v in d["effects"].items():
