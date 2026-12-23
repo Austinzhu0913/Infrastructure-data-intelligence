@@ -1,0 +1,41 @@
+name: Archived ADB project and sector audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/adb-project-sector-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: adb-multicountry-panel
+          run-id: 51070656085
+          github-token: ${{ github.token }}
+          path: archive
+      - uses: actions/download-artifact@v4
+        with:
+          name: adb-covariates
+          run-id: 51240413456
+          github-token: ${{ github.token }}
+          path: covariates
+      - run: python -m unittest -v
+      - run: python adb_project_sector_audit.py --archive archive --covariates covariates
+      - name: Verify published files
+        run: |
+          if test -f docs/adb_project_sector_audit.md; then cmp docs/adb_project_sector_audit.md outputs/adb_project_sector_audit/adb_project_sector_audit.md; fi
+          if test -f results/2026-12-23/adb_project_sector_audit.json; then cmp results/2026-12-23/adb_project_sector_audit.json outputs/adb_project_sector_audit/adb_project_sector_audit.json; fi
+      - name: Publication payload
+        run: python -c 'import json,pathlib; p=pathlib.Path("outputs/adb_project_sector_audit"); print("PUBLICATION_PAYLOAD:"+json.dumps({n:(p/n).read_text() for n in ("adb_project_sector_audit.json","adb_project_sector_audit.md")}))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adb-project-sector-audit
+          path: outputs/adb_project_sector_audit/
