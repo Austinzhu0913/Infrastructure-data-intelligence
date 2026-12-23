@@ -221,6 +221,21 @@ python adb_covariates.py --archive archive --wdi wdi
 
 The pipeline reconstructs the audited ADB cohort, pins the WDI panel hash, preserves non-USD and missing values, and does not use later commitments, payout outcomes or completion status as explanatory features. CI verifies the published aggregate JSON and Markdown against regeneration. The activity-level candidate dataset is an artifact only. Sources: [ADB panel archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51070656085), [WDI archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50973016579); artifact retention applies.
 
+### Exploratory Cox regression of reported disbursement timing
+
+[Read the Cox research brief](docs/adb_cox.md) · [Full coefficient and diagnostic results](results/2026-12-23/adb_cox.json).
+
+The fixed-365-day activity cohort contains 577 observations and 288 events. All 24 common-equity activities have zero observed events in this window; they remain in descriptive counts but are excluded from ordinary unpenalized regression to avoid separation. The 553 loan/grant sample and common 530-observation USD sample are compared before adding log2 first-day USD commitment, country and commitment-year indicators, and an exploratory prior-year real GDP-per-capita sensitivity. In M3, grant versus loan HR is 0.568 and the HR per doubling of initial USD commitment is 1.301. These are descriptive retrospective associations, not causal effects or cash receipt. Candidate project-prefix cluster intervals are exploratory; group IDs are not independently validated. A non-preregistered day-90 split finds time variation in the amount association, so constant HRs are only summaries; this is not a comprehensive proportional-hazards validation. No sector model, competing-risk model or predictive validity claim.
+
+```bash
+python -m pip install -r requirements-cox.txt
+python -m unittest -v
+# Extract archived covariate and lag outputs to covariates/ and lags/:
+python adb_cox.py --covariates covariates --lags lags
+```
+
+Four input hashes and the audited upstream source fingerprint are verified before fitting; CI checks rank, fitted scores, information matrix, sandwich covariance and split risk-set equivalence. Two numerical tests are skipped in the dependency-free offline workflow and run in full in the Cox workflow. Generated Markdown and JSON are byte-compared against regeneration. Sources: [covariate archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51240413456), [lag archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51075572436); artifact retention applies.
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.
