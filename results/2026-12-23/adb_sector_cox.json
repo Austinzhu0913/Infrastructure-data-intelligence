@@ -1,0 +1,1031 @@
+{
+  "cohort_n": 577,
+  "usd_loan_grant_n": 530,
+  "models": {
+    "M3_same_sample": {
+      "n": 530,
+      "events": 287,
+      "candidate_clusters": 406,
+      "parameters": 17,
+      "events_per_parameter": 16.8824,
+      "sector_counts": {},
+      "sector_reference": null,
+      "condition_number": 3.6385,
+      "log_partial_likelihood": -1629.909189,
+      "effects": {
+        "grant_vs_loan": {
+          "beta": -0.566485,
+          "se": 0.284653,
+          "hr": 0.567517,
+          "ci_low": 0.324849,
+          "ci_high": 0.991461
+        },
+        "doubling_initial_usd": {
+          "beta": 0.263218,
+          "se": 0.042206,
+          "hr": 1.30111,
+          "ci_low": 1.19781,
+          "ci_high": 1.413319
+        },
+        "country_IDN": {
+          "beta": 0.395363,
+          "se": 0.268721,
+          "hr": 1.484924,
+          "ci_low": 0.876936,
+          "ci_high": 2.514434
+        },
+        "country_IND": {
+          "beta": 0.170494,
+          "se": 0.231719,
+          "hr": 1.18589,
+          "ci_low": 0.753016,
+          "ci_high": 1.867602
+        },
+        "country_KHM": {
+          "beta": 0.575222,
+          "se": 0.273561,
+          "hr": 1.777525,
+          "ci_low": 1.039826,
+          "ci_high": 3.038582
+        },
+        "country_LAO": {
+          "beta": 1.103904,
+          "se": 0.333675,
+          "hr": 3.015918,
+          "ci_low": 1.568175,
+          "ci_high": 5.800221
+        },
+        "country_LKA": {
+          "beta": 0.814306,
+          "se": 0.458064,
+          "hr": 2.257609,
+          "ci_low": 0.919906,
+          "ci_high": 5.540562
+        },
+        "country_MNG": {
+          "beta": 0.516504,
+          "se": 0.354068,
+          "hr": 1.676157,
+          "ci_low": 0.837397,
+          "ci_high": 3.355041
+        },
+        "country_NPL": {
+          "beta": -0.001325,
+          "se": 0.352354,
+          "hr": 0.998676,
+          "ci_low": 0.500611,
+          "ci_high": 1.992274
+        },
+        "country_PAK": {
+          "beta": 0.719993,
+          "se": 0.276852,
+          "hr": 2.05442,
+          "ci_low": 1.194077,
+          "ci_high": 3.534645
+        },
+        "country_PHL": {
+          "beta": -0.153616,
+          "se": 0.351755,
+          "hr": 0.857601,
+          "ci_low": 0.430399,
+          "ci_high": 1.708832
+        },
+        "country_THA": {
+          "beta": 0.219384,
+          "se": 0.412267,
+          "hr": 1.245309,
+          "ci_low": 0.555079,
+          "ci_high": 2.793826
+        },
+        "country_VNM": {
+          "beta": 0.544743,
+          "se": 0.440818,
+          "hr": 1.724166,
+          "ci_low": 0.726698,
+          "ci_high": 4.090763
+        },
+        "year_2021": {
+          "beta": -0.62444,
+          "se": 0.24052,
+          "hr": 0.535561,
+          "ci_low": 0.334255,
+          "ci_high": 0.858104
+        },
+        "year_2022": {
+          "beta": -0.286135,
+          "se": 0.214214,
+          "hr": 0.751161,
+          "ci_low": 0.493621,
+          "ci_high": 1.14307
+        },
+        "year_2023": {
+          "beta": -0.515067,
+          "se": 0.221083,
+          "hr": 0.597461,
+          "ci_low": 0.387367,
+          "ci_high": 0.921501
+        },
+        "year_2024": {
+          "beta": -0.350768,
+          "se": 0.208638,
+          "hr": 0.704147,
+          "ci_low": 0.467812,
+          "ci_high": 1.059879
+        }
+      }
+    },
+    "M5_strict_sector": {
+      "n": 530,
+      "events": 287,
+      "candidate_clusters": 406,
+      "parameters": 22,
+      "events_per_parameter": 13.0455,
+      "sector_counts": {
+        "energy": {
+          "n": 79,
+          "events": 41
+        },
+        "finance": {
+          "n": 53,
+          "events": 28
+        },
+        "other_assigned": {
+          "n": 210,
+          "events": 120
+        },
+        "transport": {
+          "n": 61,
+          "events": 32
+        },
+        "unassigned": {
+          "n": 86,
+          "events": 45
+        },
+        "water": {
+          "n": 41,
+          "events": 21
+        }
+      },
+      "sector_reference": "other_assigned",
+      "condition_number": 3.7908,
+      "log_partial_likelihood": -1628.790834,
+      "effects": {
+        "grant_vs_loan": {
+          "beta": -0.584707,
+          "se": 0.289319,
+          "hr": 0.557269,
+          "ci_low": 0.316079,
+          "ci_high": 0.982504
+        },
+        "doubling_initial_usd": {
+          "beta": 0.264537,
+          "se": 0.043608,
+          "hr": 1.302827,
+          "ci_low": 1.1961,
+          "ci_high": 1.419078
+        },
+        "country_IDN": {
+          "beta": 0.400822,
+          "se": 0.270338,
+          "hr": 1.493052,
+          "ci_low": 0.878948,
+          "ci_high": 2.536219
+        },
+        "country_IND": {
+          "beta": 0.182379,
+          "se": 0.23585,
+          "hr": 1.200069,
+          "ci_low": 0.755876,
+          "ci_high": 1.905293
+        },
+        "country_KHM": {
+          "beta": 0.574174,
+          "se": 0.273646,
+          "hr": 1.775663,
+          "ci_low": 1.038563,
+          "ci_high": 3.035906
+        },
+        "country_LAO": {
+          "beta": 1.102526,
+          "se": 0.333421,
+          "hr": 3.011764,
+          "ci_low": 1.566795,
+          "ci_high": 5.789347
+        },
+        "country_LKA": {
+          "beta": 0.7944,
+          "se": 0.476152,
+          "hr": 2.213113,
+          "ci_low": 0.870367,
+          "ci_high": 5.627362
+        },
+        "country_MNG": {
+          "beta": 0.483804,
+          "se": 0.364967,
+          "hr": 1.622233,
+          "ci_low": 0.793328,
+          "ci_high": 3.317217
+        },
+        "country_NPL": {
+          "beta": 0.002754,
+          "se": 0.352321,
+          "hr": 1.002757,
+          "ci_low": 0.502689,
+          "ci_high": 2.000287
+        },
+        "country_PAK": {
+          "beta": 0.731045,
+          "se": 0.282036,
+          "hr": 2.07725,
+          "ci_low": 1.195142,
+          "ci_high": 3.610424
+        },
+        "country_PHL": {
+          "beta": -0.119799,
+          "se": 0.358234,
+          "hr": 0.887099,
+          "ci_low": 0.439585,
+          "ci_high": 1.790199
+        },
+        "country_THA": {
+          "beta": 0.226014,
+          "se": 0.418081,
+          "hr": 1.253593,
+          "ci_low": 0.552441,
+          "ci_high": 2.844642
+        },
+        "country_VNM": {
+          "beta": 0.588211,
+          "se": 0.463303,
+          "hr": 1.800763,
+          "ci_low": 0.726261,
+          "ci_high": 4.464993
+        },
+        "year_2021": {
+          "beta": -0.640042,
+          "se": 0.24777,
+          "hr": 0.52727,
+          "ci_low": 0.324438,
+          "ci_high": 0.85691
+        },
+        "year_2022": {
+          "beta": -0.287829,
+          "se": 0.21404,
+          "hr": 0.74989,
+          "ci_low": 0.492954,
+          "ci_high": 1.140746
+        },
+        "year_2023": {
+          "beta": -0.52448,
+          "se": 0.224545,
+          "hr": 0.591863,
+          "ci_low": 0.381143,
+          "ci_high": 0.919083
+        },
+        "year_2024": {
+          "beta": -0.35528,
+          "se": 0.213312,
+          "hr": 0.700977,
+          "ci_low": 0.461458,
+          "ci_high": 1.064819
+        },
+        "sector_energy": {
+          "beta": -0.129836,
+          "se": 0.210352,
+          "hr": 0.878239,
+          "ci_low": 0.581515,
+          "ci_high": 1.32637
+        },
+        "sector_finance": {
+          "beta": 0.006401,
+          "se": 0.277449,
+          "hr": 1.006422,
+          "ci_low": 0.584272,
+          "ci_high": 1.733583
+        },
+        "sector_transport": {
+          "beta": -0.237326,
+          "se": 0.216558,
+          "hr": 0.788734,
+          "ci_low": 0.515936,
+          "ci_high": 1.205772
+        },
+        "sector_unassigned": {
+          "beta": -0.001938,
+          "se": 0.209493,
+          "hr": 0.998064,
+          "ci_low": 0.661968,
+          "ci_high": 1.504802
+        },
+        "sector_water": {
+          "beta": -0.190957,
+          "se": 0.244901,
+          "hr": 0.826168,
+          "ci_low": 0.51122,
+          "ci_high": 1.335145
+        }
+      },
+      "schoenfeld": {
+        "event_residual_count": 287,
+        "scaled_residual_spearman_rho": {
+          "grant_vs_loan": -0.202706,
+          "doubling_initial_usd": -0.174729,
+          "country_IDN": 0.225306,
+          "country_IND": 0.051222,
+          "country_KHM": -0.039418,
+          "country_LAO": 0.023911,
+          "country_LKA": -0.101081,
+          "country_MNG": -0.156896,
+          "country_NPL": -0.099988,
+          "country_PAK": -0.031559,
+          "country_PHL": -0.11918,
+          "country_THA": 0.116527,
+          "country_VNM": -0.180828,
+          "year_2021": 0.161597,
+          "year_2022": 0.088185,
+          "year_2023": 0.083886,
+          "year_2024": 0.15143,
+          "sector_energy": 0.067127,
+          "sector_finance": 0.140874,
+          "sector_transport": 0.236203,
+          "sector_unassigned": 0.036616,
+          "sector_water": -0.043783
+        },
+        "score_max_abs": 0.0,
+        "interpretation": "Descriptive correlation, not a formal PH test; no residual p-values. Ties and unverified group dependence matter."
+      },
+      "time_interaction": {
+        "split_day": 90,
+        "joint_wald": 10.027835,
+        "nominal_exploratory_p": 0.006645,
+        "effects": {
+          "grant_vs_loan": {
+            "days_0_90": {
+              "beta": -0.374721,
+              "se": 0.759775,
+              "hr": 0.687481,
+              "ci_low": 0.155074,
+              "ci_high": 3.047771
+            },
+            "days_91_365": {
+              "beta": -0.753794,
+              "se": 0.324677,
+              "hr": 0.470578,
+              "ci_low": 0.249038,
+              "ci_high": 0.889194
+            },
+            "late_vs_early_hr_ratio": {
+              "beta": -0.379073,
+              "se": 0.818941,
+              "hr": 0.684496,
+              "ci_low": 0.137495,
+              "ci_high": 3.407644
+            }
+          },
+          "doubling_initial_usd": {
+            "days_0_90": {
+              "beta": 0.449769,
+              "se": 0.073236,
+              "hr": 1.567949,
+              "ci_low": 1.358294,
+              "ci_high": 1.809965
+            },
+            "days_91_365": {
+              "beta": 0.194819,
+              "se": 0.049208,
+              "hr": 1.215092,
+              "ci_low": 1.103374,
+              "ci_high": 1.338121
+            },
+            "late_vs_early_hr_ratio": {
+              "beta": -0.254949,
+              "se": 0.081922,
+              "hr": 0.774956,
+              "ci_low": 0.660001,
+              "ci_high": 0.909933
+            }
+          }
+        },
+        "interpretation": "Previously explored split, not independently preregistered. Proxy-cluster inference only; sector and other control coefficients held constant."
+      }
+    },
+    "M5_duplicate_sensitivity": {
+      "n": 530,
+      "events": 287,
+      "candidate_clusters": 406,
+      "parameters": 22,
+      "events_per_parameter": 13.0455,
+      "sector_counts": {
+        "energy": {
+          "n": 79,
+          "events": 41
+        },
+        "finance": {
+          "n": 54,
+          "events": 29
+        },
+        "other_assigned": {
+          "n": 230,
+          "events": 133
+        },
+        "transport": {
+          "n": 65,
+          "events": 32
+        },
+        "unassigned": {
+          "n": 54,
+          "events": 29
+        },
+        "water": {
+          "n": 48,
+          "events": 23
+        }
+      },
+      "sector_reference": "other_assigned",
+      "condition_number": 3.7305,
+      "log_partial_likelihood": -1626.892911,
+      "effects": {
+        "grant_vs_loan": {
+          "beta": -0.592512,
+          "se": 0.28962,
+          "hr": 0.552936,
+          "ci_low": 0.313437,
+          "ci_high": 0.975439
+        },
+        "doubling_initial_usd": {
+          "beta": 0.264924,
+          "se": 0.043501,
+          "hr": 1.303332,
+          "ci_low": 1.196816,
+          "ci_high": 1.419329
+        },
+        "country_IDN": {
+          "beta": 0.410459,
+          "se": 0.266969,
+          "hr": 1.50751,
+          "ci_low": 0.893338,
+          "ci_high": 2.543926
+        },
+        "country_IND": {
+          "beta": 0.193671,
+          "se": 0.23678,
+          "hr": 1.213696,
+          "ci_low": 0.763066,
+          "ci_high": 1.930447
+        },
+        "country_KHM": {
+          "beta": 0.579618,
+          "se": 0.27797,
+          "hr": 1.785357,
+          "ci_low": 1.035421,
+          "ci_high": 3.078459
+        },
+        "country_LAO": {
+          "beta": 1.120845,
+          "se": 0.334869,
+          "hr": 3.067446,
+          "ci_low": 1.591241,
+          "ci_high": 5.913138
+        },
+        "country_LKA": {
+          "beta": 0.779369,
+          "se": 0.480296,
+          "hr": 2.180096,
+          "ci_low": 0.850446,
+          "ci_high": 5.588616
+        },
+        "country_MNG": {
+          "beta": 0.539313,
+          "se": 0.351226,
+          "hr": 1.714828,
+          "ci_low": 0.861502,
+          "ci_high": 3.413384
+        },
+        "country_NPL": {
+          "beta": -0.007429,
+          "se": 0.354644,
+          "hr": 0.992599,
+          "ci_low": 0.495336,
+          "ci_high": 1.989058
+        },
+        "country_PAK": {
+          "beta": 0.773179,
+          "se": 0.281752,
+          "hr": 2.166643,
+          "ci_low": 1.247267,
+          "ci_high": 3.763701
+        },
+        "country_PHL": {
+          "beta": -0.095628,
+          "se": 0.355022,
+          "hr": 0.908802,
+          "ci_low": 0.453184,
+          "ci_high": 1.822487
+        },
+        "country_THA": {
+          "beta": 0.195391,
+          "se": 0.437827,
+          "hr": 1.215786,
+          "ci_low": 0.51544,
+          "ci_high": 2.867718
+        },
+        "country_VNM": {
+          "beta": 0.596909,
+          "se": 0.45982,
+          "hr": 1.816494,
+          "ci_low": 0.737624,
+          "ci_high": 4.473355
+        },
+        "year_2021": {
+          "beta": -0.636257,
+          "se": 0.249006,
+          "hr": 0.52927,
+          "ci_low": 0.32488,
+          "ci_high": 0.862247
+        },
+        "year_2022": {
+          "beta": -0.281348,
+          "se": 0.214253,
+          "hr": 0.754765,
+          "ci_low": 0.495951,
+          "ci_high": 1.148642
+        },
+        "year_2023": {
+          "beta": -0.550174,
+          "se": 0.225782,
+          "hr": 0.57685,
+          "ci_low": 0.370575,
+          "ci_high": 0.897943
+        },
+        "year_2024": {
+          "beta": -0.382398,
+          "se": 0.212715,
+          "hr": 0.682223,
+          "ci_low": 0.449638,
+          "ci_high": 1.035118
+        },
+        "sector_energy": {
+          "beta": -0.127966,
+          "se": 0.20687,
+          "hr": 0.879884,
+          "ci_low": 0.586594,
+          "ci_high": 1.319814
+        },
+        "sector_finance": {
+          "beta": 0.022189,
+          "se": 0.267108,
+          "hr": 1.022437,
+          "ci_low": 0.605723,
+          "ci_high": 1.725833
+        },
+        "sector_transport": {
+          "beta": -0.322869,
+          "se": 0.218653,
+          "hr": 0.724068,
+          "ci_low": 0.471696,
+          "ci_high": 1.111469
+        },
+        "sector_unassigned": {
+          "beta": 0.19501,
+          "se": 0.247827,
+          "hr": 1.215323,
+          "ci_low": 0.747723,
+          "ci_high": 1.975344
+        },
+        "sector_water": {
+          "beta": -0.288886,
+          "se": 0.245463,
+          "hr": 0.749097,
+          "ci_low": 0.46302,
+          "ci_high": 1.211928
+        }
+      },
+      "schoenfeld": {
+        "event_residual_count": 287,
+        "scaled_residual_spearman_rho": {
+          "grant_vs_loan": -0.19655,
+          "doubling_initial_usd": -0.155704,
+          "country_IDN": 0.232697,
+          "country_IND": 0.037478,
+          "country_KHM": -0.04996,
+          "country_LAO": 0.012299,
+          "country_LKA": -0.097197,
+          "country_MNG": -0.156937,
+          "country_NPL": -0.099084,
+          "country_PAK": -0.041953,
+          "country_PHL": -0.126543,
+          "country_THA": 0.135323,
+          "country_VNM": -0.176824,
+          "year_2021": 0.159046,
+          "year_2022": 0.086592,
+          "year_2023": 0.129414,
+          "year_2024": 0.178304,
+          "sector_energy": 0.032166,
+          "sector_finance": 0.093897,
+          "sector_transport": 0.185227,
+          "sector_unassigned": 0.02017,
+          "sector_water": -0.076936
+        },
+        "score_max_abs": 0.0,
+        "interpretation": "Descriptive correlation, not a formal PH test; no residual p-values. Ties and unverified group dependence matter."
+      },
+      "time_interaction": {
+        "split_day": 90,
+        "joint_wald": 9.821404,
+        "nominal_exploratory_p": 0.007367,
+        "effects": {
+          "grant_vs_loan": {
+            "days_0_90": {
+              "beta": -0.383768,
+              "se": 0.759486,
+              "hr": 0.681289,
+              "ci_low": 0.153764,
+              "ci_high": 3.018613
+            },
+            "days_91_365": {
+              "beta": -0.761031,
+              "se": 0.325226,
+              "hr": 0.467185,
+              "ci_low": 0.246976,
+              "ci_high": 0.883734
+            },
+            "late_vs_early_hr_ratio": {
+              "beta": -0.377262,
+              "se": 0.8203,
+              "hr": 0.685736,
+              "ci_low": 0.137378,
+              "ci_high": 3.422926
+            }
+          },
+          "doubling_initial_usd": {
+            "days_0_90": {
+              "beta": 0.447691,
+              "se": 0.072676,
+              "hr": 1.564696,
+              "ci_low": 1.356962,
+              "ci_high": 1.804231
+            },
+            "days_91_365": {
+              "beta": 0.195965,
+              "se": 0.049345,
+              "hr": 1.216484,
+              "ci_low": 1.104342,
+              "ci_high": 1.340014
+            },
+            "late_vs_early_hr_ratio": {
+              "beta": -0.251726,
+              "se": 0.081767,
+              "hr": 0.777458,
+              "ci_low": 0.662334,
+              "ci_high": 0.912592
+            }
+          }
+        },
+        "interpretation": "Previously explored split, not independently preregistered. Proxy-cluster inference only; sector and other control coefficients held constant."
+      }
+    },
+    "classified_only_baseline": {
+      "n": 444,
+      "events": 242,
+      "candidate_clusters": 355,
+      "parameters": 17,
+      "events_per_parameter": 14.2353,
+      "sector_counts": {},
+      "sector_reference": null,
+      "condition_number": 3.7182,
+      "log_partial_likelihood": -1334.755554,
+      "effects": {
+        "grant_vs_loan": {
+          "beta": -0.501757,
+          "se": 0.337285,
+          "hr": 0.605466,
+          "ci_low": 0.312602,
+          "ci_high": 1.172702
+        },
+        "doubling_initial_usd": {
+          "beta": 0.240704,
+          "se": 0.042395,
+          "hr": 1.272145,
+          "ci_low": 1.170711,
+          "ci_high": 1.382368
+        },
+        "country_IDN": {
+          "beta": 0.410164,
+          "se": 0.303144,
+          "hr": 1.507065,
+          "ci_low": 0.831947,
+          "ci_high": 2.730036
+        },
+        "country_IND": {
+          "beta": 0.202113,
+          "se": 0.267827,
+          "hr": 1.223987,
+          "ci_low": 0.724106,
+          "ci_high": 2.068957
+        },
+        "country_KHM": {
+          "beta": 0.658879,
+          "se": 0.301142,
+          "hr": 1.932624,
+          "ci_low": 1.071063,
+          "ci_high": 3.487226
+        },
+        "country_LAO": {
+          "beta": 0.959803,
+          "se": 0.388073,
+          "hr": 2.611183,
+          "ci_low": 1.220418,
+          "ci_high": 5.586837
+        },
+        "country_LKA": {
+          "beta": 0.899164,
+          "se": 0.49425,
+          "hr": 2.457548,
+          "ci_low": 0.932815,
+          "ci_high": 6.474534
+        },
+        "country_MNG": {
+          "beta": 0.648813,
+          "se": 0.353486,
+          "hr": 1.913269,
+          "ci_low": 0.956948,
+          "ci_high": 3.825283
+        },
+        "country_NPL": {
+          "beta": 0.074866,
+          "se": 0.409365,
+          "hr": 1.077739,
+          "ci_low": 0.483127,
+          "ci_high": 2.404176
+        },
+        "country_PAK": {
+          "beta": 0.861117,
+          "se": 0.30381,
+          "hr": 2.365802,
+          "ci_low": 1.304293,
+          "ci_high": 4.291229
+        },
+        "country_PHL": {
+          "beta": 0.008656,
+          "se": 0.377877,
+          "hr": 1.008693,
+          "ci_low": 0.480961,
+          "ci_high": 2.115477
+        },
+        "country_THA": {
+          "beta": 0.485425,
+          "se": 0.361622,
+          "hr": 1.624866,
+          "ci_low": 0.799843,
+          "ci_high": 3.300886
+        },
+        "country_VNM": {
+          "beta": 0.630673,
+          "se": 0.452168,
+          "hr": 1.878875,
+          "ci_low": 0.774483,
+          "ci_high": 4.558097
+        },
+        "year_2021": {
+          "beta": -0.647755,
+          "se": 0.240297,
+          "hr": 0.523219,
+          "ci_low": 0.326695,
+          "ci_high": 0.837963
+        },
+        "year_2022": {
+          "beta": -0.533308,
+          "se": 0.217883,
+          "hr": 0.586661,
+          "ci_low": 0.382759,
+          "ci_high": 0.899185
+        },
+        "year_2023": {
+          "beta": -0.711655,
+          "se": 0.234473,
+          "hr": 0.490831,
+          "ci_low": 0.30999,
+          "ci_high": 0.77717
+        },
+        "year_2024": {
+          "beta": -0.397332,
+          "se": 0.214142,
+          "hr": 0.672111,
+          "ci_low": 0.441736,
+          "ci_high": 1.02263
+        }
+      }
+    },
+    "classified_only_sector": {
+      "n": 444,
+      "events": 242,
+      "candidate_clusters": 355,
+      "parameters": 21,
+      "events_per_parameter": 11.5238,
+      "sector_counts": {
+        "energy": {
+          "n": 79,
+          "events": 41
+        },
+        "finance": {
+          "n": 53,
+          "events": 28
+        },
+        "other_assigned": {
+          "n": 210,
+          "events": 120
+        },
+        "transport": {
+          "n": 61,
+          "events": 32
+        },
+        "water": {
+          "n": 41,
+          "events": 21
+        }
+      },
+      "sector_reference": "other_assigned",
+      "condition_number": 3.8254,
+      "log_partial_likelihood": -1333.741039,
+      "effects": {
+        "grant_vs_loan": {
+          "beta": -0.514754,
+          "se": 0.336014,
+          "hr": 0.597647,
+          "ci_low": 0.309335,
+          "ci_high": 1.154678
+        },
+        "doubling_initial_usd": {
+          "beta": 0.242361,
+          "se": 0.043769,
+          "hr": 1.274254,
+          "ci_low": 1.169498,
+          "ci_high": 1.388393
+        },
+        "country_IDN": {
+          "beta": 0.40819,
+          "se": 0.301204,
+          "hr": 1.504093,
+          "ci_low": 0.833469,
+          "ci_high": 2.714315
+        },
+        "country_IND": {
+          "beta": 0.201688,
+          "se": 0.270372,
+          "hr": 1.223467,
+          "ci_low": 0.720196,
+          "ci_high": 2.078421
+        },
+        "country_KHM": {
+          "beta": 0.649285,
+          "se": 0.297583,
+          "hr": 1.914171,
+          "ci_low": 1.068262,
+          "ci_high": 3.429917
+        },
+        "country_LAO": {
+          "beta": 0.941068,
+          "se": 0.385709,
+          "hr": 2.562717,
+          "ci_low": 1.20333,
+          "ci_high": 5.457788
+        },
+        "country_LKA": {
+          "beta": 0.869922,
+          "se": 0.512669,
+          "hr": 2.386724,
+          "ci_low": 0.873811,
+          "ci_high": 6.519088
+        },
+        "country_MNG": {
+          "beta": 0.594907,
+          "se": 0.363104,
+          "hr": 1.812862,
+          "ci_low": 0.889795,
+          "ci_high": 3.693512
+        },
+        "country_NPL": {
+          "beta": 0.084948,
+          "se": 0.406971,
+          "hr": 1.088661,
+          "ci_low": 0.490318,
+          "ci_high": 2.41717
+        },
+        "country_PAK": {
+          "beta": 0.877532,
+          "se": 0.309295,
+          "hr": 2.404956,
+          "ci_low": 1.3117,
+          "ci_high": 4.4094
+        },
+        "country_PHL": {
+          "beta": 0.025618,
+          "se": 0.381577,
+          "hr": 1.025949,
+          "ci_low": 0.485654,
+          "ci_high": 2.167328
+        },
+        "country_THA": {
+          "beta": 0.505454,
+          "se": 0.368355,
+          "hr": 1.657738,
+          "ci_low": 0.805326,
+          "ci_high": 3.4124
+        },
+        "country_VNM": {
+          "beta": 0.668326,
+          "se": 0.473099,
+          "hr": 1.950968,
+          "ci_low": 0.771876,
+          "ci_high": 4.9312
+        },
+        "year_2021": {
+          "beta": -0.667216,
+          "se": 0.248447,
+          "hr": 0.513135,
+          "ci_low": 0.315321,
+          "ci_high": 0.835046
+        },
+        "year_2022": {
+          "beta": -0.536523,
+          "se": 0.217378,
+          "hr": 0.584778,
+          "ci_low": 0.381908,
+          "ci_high": 0.895414
+        },
+        "year_2023": {
+          "beta": -0.719942,
+          "se": 0.236456,
+          "hr": 0.486781,
+          "ci_low": 0.30624,
+          "ci_high": 0.773758
+        },
+        "year_2024": {
+          "beta": -0.380836,
+          "se": 0.213512,
+          "hr": 0.68329,
+          "ci_low": 0.449639,
+          "ci_high": 1.038357
+        },
+        "sector_energy": {
+          "beta": -0.161595,
+          "se": 0.206879,
+          "hr": 0.850785,
+          "ci_low": 0.567185,
+          "ci_high": 1.276191
+        },
+        "sector_finance": {
+          "beta": 0.004061,
+          "se": 0.281717,
+          "hr": 1.00407,
+          "ci_low": 0.57805,
+          "ci_high": 1.744063
+        },
+        "sector_transport": {
+          "beta": -0.232589,
+          "se": 0.219621,
+          "hr": 0.792479,
+          "ci_low": 0.515284,
+          "ci_high": 1.218792
+        },
+        "sector_water": {
+          "beta": -0.164844,
+          "se": 0.242305,
+          "hr": 0.848026,
+          "ci_low": 0.527422,
+          "ci_high": 1.363515
+        }
+      }
+    }
+  },
+  "grouping": {
+    "mapping": {
+      "140": "water",
+      "210": "transport",
+      "240": "finance",
+      "231": "energy",
+      "232": "energy",
+      "233": "energy",
+      "234": "energy",
+      "235": "energy",
+      "236": "energy"
+    },
+    "other_assigned": "All other nonempty prefixes, including rare ICT 220",
+    "unassigned": "No unique prefix under the relevant policy",
+    "reference": "other_assigned",
+    "minimum_events_and_nonevents_per_group": 5
+  },
+  "limitations": "Retrospective sector metadata; selected coarse grouping is analytical, not official taxonomy. Duplicates assumed additive only in sensitivity. Unassigned category is heterogeneous; complete-label analysis changes sample. Candidate project groups not fully validated. Residual rank correlations are descriptive, not a full formal PH test. Time split selected in prior exploratory work, not preregistered. No competing risks, verified receipt, forecasting or causal inference.",
+  "source_fingerprint": "22d690717bec32685290238345b83bc251b89b318210a64a4c0c40468a3e585a",
+  "wdi_sha256": "685423aa6a174b22704640b1a0e48168197257fed6edd5db7a2dcdbc0337c8e1",
+  "sector_hashes": {
+    "activity_evidence.csv": "9c2ffe601f42049f2b03fef640a0a8d8e33ca6edc1c6ffa780329bd91ffa68b6",
+    "adb_project_sector_audit.json": "dc0e96d6ee25c2c34a703da665c2a4a161b1deb402d717ac3c47bb0260e97ef1"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "statsmodels": "0.14.6"
+  }
+}
