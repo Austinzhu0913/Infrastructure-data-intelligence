@@ -1,0 +1,524 @@
+{
+  "n_full": 577,
+  "events_full": 288,
+  "finance_counts": {
+    "common_equity": {
+      "n": 24,
+      "events": 0
+    },
+    "standard_grant": {
+      "n": 89,
+      "events": 16
+    },
+    "standard_loan": {
+      "n": 464,
+      "events": 272
+    }
+  },
+  "exclusion": "No observed 365-day equity events; ordinary unpenalized equity HR not estimable. Excluded from loan/grant models; retain descriptive counts.",
+  "models": {
+    "M1_all_loan_grant": {
+      "n": 553,
+      "events": 288,
+      "clusters_proxy": 421,
+      "parameters": 1,
+      "log_partial_likelihood": -1698.402623,
+      "standardized_design_condition_number": 1.0,
+      "score_max_abs": 0.0,
+      "finance_counts": {
+        "standard_grant": {
+          "n": 89,
+          "events": 16
+        },
+        "standard_loan": {
+          "n": 464,
+          "events": 272
+        }
+      },
+      "effects": {
+        "grant_vs_loan": {
+          "beta": -1.531726,
+          "se": 0.256244,
+          "hr": 0.216162,
+          "ci_low": 0.130817,
+          "ci_high": 0.357187,
+          "model_based_se": 0.257526
+        }
+      },
+      "reference_country": null,
+      "reference_year": null
+    },
+    "M1_USD_same_sample": {
+      "n": 530,
+      "events": 287,
+      "clusters_proxy": 406,
+      "parameters": 1,
+      "log_partial_likelihood": -1671.934713,
+      "standardized_design_condition_number": 1.0,
+      "score_max_abs": 0.0,
+      "finance_counts": {
+        "standard_grant": {
+          "n": 89,
+          "events": 16
+        },
+        "standard_loan": {
+          "n": 441,
+          "events": 271
+        }
+      },
+      "effects": {
+        "grant_vs_loan": {
+          "beta": -1.608344,
+          "se": 0.255534,
+          "hr": 0.200219,
+          "ci_low": 0.121337,
+          "ci_high": 0.330382,
+          "model_based_se": 0.25761
+        }
+      },
+      "reference_country": null,
+      "reference_year": null
+    },
+    "M2_amount": {
+      "n": 530,
+      "events": 287,
+      "clusters_proxy": 406,
+      "parameters": 2,
+      "log_partial_likelihood": -1649.186931,
+      "standardized_design_condition_number": 2.269,
+      "score_max_abs": 0.0,
+      "finance_counts": {
+        "standard_grant": {
+          "n": 89,
+          "events": 16
+        },
+        "standard_loan": {
+          "n": 441,
+          "events": 271
+        }
+      },
+      "effects": {
+        "grant_vs_loan": {
+          "beta": -0.652776,
+          "se": 0.294306,
+          "hr": 0.520599,
+          "ci_low": 0.292408,
+          "ci_high": 0.926865,
+          "model_based_se": 0.295001
+        },
+        "doubling_initial_usd": {
+          "beta": 0.208473,
+          "se": 0.036045,
+          "hr": 1.231796,
+          "ci_low": 1.147775,
+          "ci_high": 1.321967,
+          "model_based_se": 0.031793
+        }
+      },
+      "reference_country": null,
+      "reference_year": null
+    },
+    "M3_country_year": {
+      "n": 530,
+      "events": 287,
+      "clusters_proxy": 406,
+      "parameters": 17,
+      "log_partial_likelihood": -1629.909189,
+      "standardized_design_condition_number": 3.6385,
+      "score_max_abs": 0.0,
+      "finance_counts": {
+        "standard_grant": {
+          "n": 89,
+          "events": 16
+        },
+        "standard_loan": {
+          "n": 441,
+          "events": 271
+        }
+      },
+      "effects": {
+        "grant_vs_loan": {
+          "beta": -0.566485,
+          "se": 0.284653,
+          "hr": 0.567517,
+          "ci_low": 0.324849,
+          "ci_high": 0.991461,
+          "model_based_se": 0.299988
+        },
+        "doubling_initial_usd": {
+          "beta": 0.263218,
+          "se": 0.042206,
+          "hr": 1.30111,
+          "ci_low": 1.19781,
+          "ci_high": 1.413319,
+          "model_based_se": 0.037472
+        },
+        "country_IDN": {
+          "beta": 0.395363,
+          "se": 0.268721,
+          "hr": 1.484924,
+          "ci_low": 0.876936,
+          "ci_high": 2.514434,
+          "model_based_se": 0.260836
+        },
+        "country_IND": {
+          "beta": 0.170494,
+          "se": 0.231719,
+          "hr": 1.18589,
+          "ci_low": 0.753016,
+          "ci_high": 1.867602,
+          "model_based_se": 0.21289
+        },
+        "country_KHM": {
+          "beta": 0.575222,
+          "se": 0.273561,
+          "hr": 1.777525,
+          "ci_low": 1.039826,
+          "ci_high": 3.038582,
+          "model_based_se": 0.269237
+        },
+        "country_LAO": {
+          "beta": 1.103904,
+          "se": 0.333675,
+          "hr": 3.015918,
+          "ci_low": 1.568175,
+          "ci_high": 5.800221,
+          "model_based_se": 0.327845
+        },
+        "country_LKA": {
+          "beta": 0.814306,
+          "se": 0.458064,
+          "hr": 2.257609,
+          "ci_low": 0.919906,
+          "ci_high": 5.540562,
+          "model_based_se": 0.329147
+        },
+        "country_MNG": {
+          "beta": 0.516504,
+          "se": 0.354068,
+          "hr": 1.676157,
+          "ci_low": 0.837397,
+          "ci_high": 3.355041,
+          "model_based_se": 0.290197
+        },
+        "country_NPL": {
+          "beta": -0.001325,
+          "se": 0.352354,
+          "hr": 0.998676,
+          "ci_low": 0.500611,
+          "ci_high": 1.992274,
+          "model_based_se": 0.321862
+        },
+        "country_PAK": {
+          "beta": 0.719993,
+          "se": 0.276852,
+          "hr": 2.05442,
+          "ci_low": 1.194077,
+          "ci_high": 3.534645,
+          "model_based_se": 0.237692
+        },
+        "country_PHL": {
+          "beta": -0.153616,
+          "se": 0.351755,
+          "hr": 0.857601,
+          "ci_low": 0.430399,
+          "ci_high": 1.708832,
+          "model_based_se": 0.272384
+        },
+        "country_THA": {
+          "beta": 0.219384,
+          "se": 0.412267,
+          "hr": 1.245309,
+          "ci_low": 0.555079,
+          "ci_high": 2.793826,
+          "model_based_se": 0.481163
+        },
+        "country_VNM": {
+          "beta": 0.544743,
+          "se": 0.440818,
+          "hr": 1.724166,
+          "ci_low": 0.726698,
+          "ci_high": 4.090763,
+          "model_based_se": 0.369605
+        },
+        "year_2021": {
+          "beta": -0.62444,
+          "se": 0.24052,
+          "hr": 0.535561,
+          "ci_low": 0.334255,
+          "ci_high": 0.858104,
+          "model_based_se": 0.197303
+        },
+        "year_2022": {
+          "beta": -0.286135,
+          "se": 0.214214,
+          "hr": 0.751161,
+          "ci_low": 0.493621,
+          "ci_high": 1.14307,
+          "model_based_se": 0.194713
+        },
+        "year_2023": {
+          "beta": -0.515067,
+          "se": 0.221083,
+          "hr": 0.597461,
+          "ci_low": 0.387367,
+          "ci_high": 0.921501,
+          "model_based_se": 0.185144
+        },
+        "year_2024": {
+          "beta": -0.350768,
+          "se": 0.208638,
+          "hr": 0.704147,
+          "ci_low": 0.467812,
+          "ci_high": 1.059879,
+          "model_based_se": 0.172248
+        }
+      },
+      "reference_country": "BGD",
+      "reference_year": "2020"
+    },
+    "M4_gdp_sensitivity": {
+      "n": 530,
+      "events": 287,
+      "clusters_proxy": 406,
+      "parameters": 18,
+      "log_partial_likelihood": -1629.135317,
+      "standardized_design_condition_number": 30.1711,
+      "score_max_abs": 0.0,
+      "finance_counts": {
+        "standard_grant": {
+          "n": 89,
+          "events": 16
+        },
+        "standard_loan": {
+          "n": 441,
+          "events": 271
+        }
+      },
+      "effects": {
+        "grant_vs_loan": {
+          "beta": -0.560603,
+          "se": 0.284409,
+          "hr": 0.570865,
+          "ci_low": 0.326922,
+          "ci_high": 0.996834,
+          "model_based_se": 0.299818
+        },
+        "doubling_initial_usd": {
+          "beta": 0.264174,
+          "se": 0.042075,
+          "hr": 1.302355,
+          "ci_low": 1.199265,
+          "ci_high": 1.414306,
+          "model_based_se": 0.037493
+        },
+        "country_IDN": {
+          "beta": -1.492714,
+          "se": 1.899261,
+          "hr": 0.224762,
+          "ci_low": 0.005433,
+          "ci_high": 9.297721,
+          "model_based_se": 1.547804
+        },
+        "country_IND": {
+          "beta": -0.22081,
+          "se": 0.449849,
+          "hr": 0.801869,
+          "ci_low": 0.332041,
+          "ci_high": 1.936492,
+          "model_based_se": 0.38071
+        },
+        "country_KHM": {
+          "beta": 0.20446,
+          "se": 0.443388,
+          "hr": 1.226862,
+          "ci_low": 0.514498,
+          "ci_high": 2.925556,
+          "model_based_se": 0.40081
+        },
+        "country_LAO": {
+          "beta": 0.215325,
+          "se": 0.915752,
+          "hr": 1.240265,
+          "ci_low": 0.206075,
+          "ci_high": 7.464551,
+          "model_based_se": 0.786563
+        },
+        "country_LKA": {
+          "beta": -1.234005,
+          "se": 2.09339,
+          "hr": 0.291124,
+          "ci_low": 0.00481,
+          "ci_high": 17.618765,
+          "model_based_se": 1.701247
+        },
+        "country_MNG": {
+          "beta": -1.536712,
+          "se": 2.068542,
+          "hr": 0.215087,
+          "ci_low": 0.003731,
+          "ci_high": 12.398262,
+          "model_based_se": 1.685238
+        },
+        "country_NPL": {
+          "beta": 1.001012,
+          "se": 1.087951,
+          "hr": 2.721033,
+          "ci_low": 0.322603,
+          "ci_high": 22.950873,
+          "model_based_se": 0.877121
+        },
+        "country_PAK": {
+          "beta": 0.862752,
+          "se": 0.312073,
+          "hr": 2.369674,
+          "ci_low": 1.285439,
+          "ci_high": 4.368433,
+          "model_based_se": 0.264969
+        },
+        "country_PHL": {
+          "beta": -1.793634,
+          "se": 1.64422,
+          "hr": 0.166355,
+          "ci_low": 0.006629,
+          "ci_high": 4.174427,
+          "model_based_se": 1.353517
+        },
+        "country_THA": {
+          "beta": -2.741799,
+          "se": 2.995889,
+          "hr": 0.064454,
+          "ci_low": 0.000182,
+          "ci_high": 22.874809,
+          "model_based_se": 2.444356
+        },
+        "country_VNM": {
+          "beta": -1.045734,
+          "se": 1.64625,
+          "hr": 0.351434,
+          "ci_low": 0.013949,
+          "ci_high": 8.853895,
+          "model_based_se": 1.337868
+        },
+        "year_2021": {
+          "beta": -0.525413,
+          "se": 0.265667,
+          "hr": 0.591311,
+          "ci_low": 0.351301,
+          "ci_high": 0.995297,
+          "model_based_se": 0.21344
+        },
+        "year_2022": {
+          "beta": -0.286415,
+          "se": 0.214511,
+          "hr": 0.750951,
+          "ci_low": 0.493196,
+          "ci_high": 1.143415,
+          "model_based_se": 0.195244
+        },
+        "year_2023": {
+          "beta": -0.620598,
+          "se": 0.250575,
+          "hr": 0.537623,
+          "ci_low": 0.328994,
+          "ci_high": 0.878553,
+          "model_based_se": 0.20338
+        },
+        "year_2024": {
+          "beta": -0.518426,
+          "se": 0.285444,
+          "hr": 0.595457,
+          "ci_low": 0.340314,
+          "ci_high": 1.041888,
+          "model_based_se": 0.219446
+        },
+        "doubling_gdp_pc": {
+          "beta": 1.553627,
+          "se": 1.561047,
+          "hr": 4.728589,
+          "ci_low": 0.221802,
+          "ci_high": 100.80847,
+          "model_based_se": 1.258416
+        }
+      },
+      "reference_country": "BGD",
+      "reference_year": "2020"
+    }
+  },
+  "time_diagnostic": {
+    "split_day": 90,
+    "early_events": 91,
+    "late_events": 196,
+    "late_risk_set": 439,
+    "joint_proxy_cluster_wald": 10.262036,
+    "joint_exploratory_p": 0.005911,
+    "effects": {
+      "grant_vs_loan": {
+        "days_0_90": {
+          "beta": -0.353537,
+          "se": 0.752141,
+          "hr": 0.7022,
+          "ci_low": 0.160782,
+          "ci_high": 3.066793
+        },
+        "days_91_365": {
+          "beta": -0.741848,
+          "se": 0.322126,
+          "hr": 0.476233,
+          "ci_low": 0.253294,
+          "ci_high": 0.895394
+        },
+        "late_vs_early_hr_ratio": {
+          "beta": -0.38831,
+          "se": 0.817496,
+          "hr": 0.678202,
+          "ci_low": 0.136617,
+          "ci_high": 3.366764
+        }
+      },
+      "doubling_initial_usd": {
+        "days_0_90": {
+          "beta": 0.449079,
+          "se": 0.071616,
+          "hr": 1.566868,
+          "ci_low": 1.361672,
+          "ci_high": 1.802986
+        },
+        "days_91_365": {
+          "beta": 0.192936,
+          "se": 0.048101,
+          "hr": 1.212806,
+          "ci_low": 1.10369,
+          "ci_high": 1.332709
+        },
+        "late_vs_early_hr_ratio": {
+          "beta": -0.256142,
+          "se": 0.081238,
+          "hr": 0.774032,
+          "ci_low": 0.660099,
+          "ci_high": 0.90763
+        }
+      }
+    },
+    "efron_point_estimates": {
+      "grant_vs_loan": 0.567614,
+      "doubling_initial_usd": 1.30182
+    },
+    "interpretation": "Exploratory two-coefficient time interaction screen, not a full PH test. Grouping proxy unverified; no confirmatory p-value. Efron sensitivity only point estimates."
+  },
+  "limitations": "Retrospective metadata and revised WDI; association only. No verified project clusters; sandwich intervals and Wald screen are exploratory, may understate uncertainty. First-day positive commitments not net exposure. Country/year indicators not causal identification; GDP sensitivity has limited within-country/year variation. No sector model due to ambiguous/sparse labels. No prediction, competing-risk or complete PH validation.",
+  "input_hashes": {
+    "candidate_covariates.csv": "18519b50f315a0a75a588255fc919422f3df7a99d7b7ea7b20414c7cab518d71",
+    "activity_lags.csv": "d9ecea1268cc61216859552c2985d1e1e908a9d92bfa6082a352ba21cec3a235",
+    "adb_covariates.json": "d91ce8420ef7d4b1609b1825955413c04bb94f6764a136a42fc8944f77dfadfa",
+    "adb_disbursement_lag.json": "7a0aaa12540280ec2ef82b8af5f153497165671f2099066934e1388553459409"
+  },
+  "source_fingerprint": "22d690717bec32685290238345b83bc251b89b318210a64a4c0c40468a3e585a",
+  "wdi_sha256": "685423aa6a174b22704640b1a0e48168197257fed6edd5db7a2dcdbc0337c8e1",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "statsmodels": "0.14.6"
+  }
+}

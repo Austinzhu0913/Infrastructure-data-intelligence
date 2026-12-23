@@ -1,0 +1,45 @@
+name: Archived ADB Cox regression
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/adb-cox-regression]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements-cox.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: adb-covariates
+          run-id: 51240413456
+          github-token: ${{ github.token }}
+          path: covariates
+      - uses: actions/download-artifact@v4
+        with:
+          name: adb-disbursement-lag
+          run-id: 51075572436
+          github-token: ${{ github.token }}
+          path: lags
+      - run: python -m unittest -v
+      - run: python adb_cox.py --covariates covariates --lags lags
+      - name: Verify published files
+        run: |
+          if test -f docs/adb_cox.md; then cmp docs/adb_cox.md outputs/adb_cox/adb_cox.md; fi
+          if test -f results/2026-12-23/adb_cox.json; then cmp results/2026-12-23/adb_cox.json outputs/adb_cox/adb_cox.json; fi
+      - name: Publication payload
+        run: python -c 'import json,pathlib; p=pathlib.Path("outputs/adb_cox"); print("PUBLICATION_PAYLOAD:"+json.dumps({n:(p/n).read_text() for n in ("adb_cox.json","adb_cox.md")}))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adb-cox
+          path: outputs/adb_cox/
