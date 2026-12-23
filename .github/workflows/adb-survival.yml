@@ -1,0 +1,36 @@
+name: Archived ADB survival research
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/adb-survival-analysis]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: adb-multicountry-panel
+          run-id: 51070656085
+          github-token: ${{ github.token }}
+          path: archive
+      - run: python -m unittest -v
+      - run: python adb_survival.py --archive archive
+      - name: Verify published files
+        run: |
+          if test -f docs/adb_survival.md; then cmp docs/adb_survival.md outputs/adb_survival/adb_survival.md; fi
+          if test -f results/2026-12-23/adb_survival.json; then cmp results/2026-12-23/adb_survival.json outputs/adb_survival/adb_survival.json; fi
+          if test -f assets/adb_survival.svg; then cmp assets/adb_survival.svg outputs/adb_survival/adb_survival.svg; fi
+      - name: Publication payload
+        run: python -c 'import json,pathlib; p=pathlib.Path("outputs/adb_survival"); print("PUBLICATION_PAYLOAD:"+json.dumps({n:(p/n).read_text() for n in ("adb_survival.json","adb_survival.md","adb_survival.svg")}))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adb-survival
+          path: outputs/adb_survival/
