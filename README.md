@@ -236,6 +236,22 @@ python adb_cox.py --covariates covariates --lags lags
 
 Four input hashes and the audited upstream source fingerprint are verified before fitting; CI checks rank, fitted scores, information matrix, sandwich covariance and split risk-set equivalence. Two numerical tests are skipped in the dependency-free offline workflow and run in full in the Cox workflow. Generated Markdown and JSON are byte-compared against regeneration. Sources: [covariate archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51240413456), [lag archive](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51075572436); artifact retention applies.
 
+### Project-group corroboration and sector labeling sensitivity
+
+[Read the evidence audit](docs/adb_project_sector_audit.md) · [Aggregate audit results](results/2026-12-23/adb_project_sector_audit.json).
+
+All 577 eligible IATI activities were checked against their archived ADB project-page and document-path links: 442 exact page matches, 132 document-path matches, two page conflicts and one unmatched record. The three exceptions were manually corroborated by official project pages and loan identifiers; the cross-country group 48118-002 was corroborated as regional. No candidate identifier was changed. The remaining links provide internal corroboration, not independent verification of all 444 candidate groups or statistical independence.
+
+The strict five-digit DAC label screen assigns 448 activities. Aggregating unique-code shares by three-digit prefix assigns 489; a separately labeled duplicate-code summation sensitivity assigns 521. The latter assumes repeated entries are additive, not verified with ADB. Original labels remain untouched; no financing amounts are allocated or new regression fitted.
+
+```bash
+python -m unittest -v
+# Extract the archived panel and covariate artifacts to archive/ and covariates/:
+python adb_project_sector_audit.py --archive archive --covariates covariates
+```
+
+The audit rechecks the twelve original XML files, pins the upstream covariate CSV and emits activity-level evidence and sector attributes in an artifact; CI verifies the published aggregate JSON and Markdown. Sources: [ADB panel](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51070656085), [covariates](https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51240413456), official project links in the brief and [IATI sector specification](https://reference.iatistandard.org/en/iati-standard/203/activity-standard/iati-activities/iati-activity/sector/). Artifact retention applies.
+
 ## Independent snapshot audit
 
 The archived WDI panel can be reconciled independently against the published coverage, matched-country trends and GIS summaries without importing the ingestion code. The SHA-256 identifies the exact original panel rather than a revised WDI vintage.
