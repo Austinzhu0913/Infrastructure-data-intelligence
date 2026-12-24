@@ -54,7 +54,7 @@ Match exact project IDs across the extracts. A change of country on the same ID 
 
 `changes.json` preserves both versions, their full quality metadata, comparable countries and ordered events. `changes.csv` has one row per event. Each includes project or coverage context, field, old and new values, observed timestamps, version IDs and source URLs. When a project is absent, its side points to the API and versioned query metadata. Membership events carry the full available project row, encoded as JSON in CSV. CSV blanks represent unavailable values and potentially executable text is escaped. Use JSON for exact source text.
 
-Amount events carry `basis`, `currency` and the original API field from `mdb_finance_basis.API_FIELDS`. The collector converts reported USD millions to whole USD. Observation time does not establish a financial effective date. A changed API field alone cannot establish disbursement, net exposure, co-financing or a cancellation. The original `projectstatusdisplay` or fallback `status` is normalized to lowercase. Rebuild older local catalogs to expose the World Bank `status` column.
+Amount events carry `basis`, `currency` and the original API field from `mdb_finance_basis.API_FIELDS`. The historical v2 collector converts reported USD millions to whole USD. The [live v3 collector](wb_live.md) receives whole USD directly. Keep API generations separate. Observation time does not establish a financial effective date. A changed API field alone cannot establish disbursement, net exposure, co-financing or a cancellation. The v2 `projectstatusdisplay` or fallback `status` and the v3 `status` are normalized to lowercase. Rebuild older local catalogs to expose the World Bank `status` column.
 
 ## Verified public inputs
 

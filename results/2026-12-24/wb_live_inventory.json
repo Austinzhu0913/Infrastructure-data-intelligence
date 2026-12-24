@@ -1,0 +1,70 @@
+{
+  "source": "World Bank Projects & Operations",
+  "source_url": "https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations",
+  "dataset_license": "CC BY 4.0 (catalog); code license separate",
+  "api": "https://search.worldbank.org/api/v3/projects",
+  "approval_year_start": 2025,
+  "approval_year_end": 2027,
+  "query_cutoff": "2026-12-24",
+  "countries": [
+    "BD",
+    "KH",
+    "IN",
+    "ID",
+    "LA",
+    "MN",
+    "NP",
+    "PK",
+    "PH",
+    "LK",
+    "TH",
+    "VN"
+  ],
+  "amount_unit": "USD; v3 curr_*_commitment fields in whole USD",
+  "amount_basis": "API-reported commitment fields at retrieval, grouped by approval year; effective date and net exposure unverified",
+  "scope": "all sectors; active/closed; uniquely attributable country projects only",
+  "snapshots": [
+    {
+      "version": "wb-v1-57b909f04199284adc44fb007f78d6546f1205258d1d3c0f0bf47e34dc969f0e",
+      "retrieved_utc": "2026-12-24T06:16:21.625542+00:00",
+      "normalized_rows_sha256": "839a44c6dc309fb284996449fe56359a7a78fc11c0844bc52f12a28f738a6dfc",
+      "included_projects": 141
+    },
+    {
+      "version": "wb-v1-1ab06aeed3f76362fc049176e6b71982d6ae711ac7b3909fa670499213d8ba97",
+      "retrieved_utc": "2026-12-24T06:17:18.113137+00:00",
+      "normalized_rows_sha256": "839a44c6dc309fb284996449fe56359a7a78fc11c0844bc52f12a28f738a6dfc",
+      "included_projects": 141
+    },
+    {
+      "version": "wb-v1-5265e4f3be71ca7cf8f32f44d57e68c3b31bb0d655dc84a1e91a86e40ba33a15",
+      "retrieved_utc": "2026-12-24T06:18:33.546052+00:00",
+      "normalized_rows_sha256": "839a44c6dc309fb284996449fe56359a7a78fc11c0844bc52f12a28f738a6dfc",
+      "included_projects": 141
+    },
+    {
+      "version": "wb-v1-11dd3517ed133b7d4edc51a8a9b87d332ea44493a4db4a76500a1d6ffb606472",
+      "retrieved_utc": "2026-12-24T06:22:56.500165+00:00",
+      "normalized_rows_sha256": "839a44c6dc309fb284996449fe56359a7a78fc11c0844bc52f12a28f738a6dfc",
+      "included_projects": 141
+    }
+  ],
+  "workbook_check": {
+    "url": "https://search.worldbank.org/api/v3/projects/all.xlsx",
+    "sha256": "361a47785f860728b0ca87e5573abec16b78e818efc3ebd3f7cc074d73c99c48",
+    "workbook_timestamp": "12/23/2026 14:00:28 EST",
+    "compared_version": "wb-v1-57b909f04199284adc44fb007f78d6546f1205258d1d3c0f0bf47e34dc969f0e",
+    "matched_ids": 141,
+    "matching_status": 137,
+    "matching_dates": 141,
+    "matching_total_including_null": 141,
+    "matching_ibrd_including_null": 141,
+    "matching_ida_including_null": 141,
+    "status_review_ids": [
+      "P511786",
+      "P512376",
+      "P514610",
+      "P518644"
+    ]
+  }
+}
