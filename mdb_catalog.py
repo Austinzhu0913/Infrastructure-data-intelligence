@@ -20,6 +20,7 @@ CREATE TABLE records(
     dataset_kind TEXT NOT NULL, record_type TEXT NOT NULL,
     iso3 TEXT, title TEXT, date_basis TEXT NOT NULL, review_flag TEXT,
     source_url TEXT NOT NULL, retrieved_utc TEXT NOT NULL, source_sha256 TEXT NOT NULL,
+    status TEXT,
     PRIMARY KEY (institution, source_id)
 );
 CREATE TABLE observations(
@@ -32,7 +33,11 @@ CREATE TABLE observations(
 CREATE INDEX country ON records(iso3, institution);
 CREATE INDEX events ON observations(institution, source_id, event_date, basis);
 """
-RECORD = "INSERT INTO records VALUES (?,?,?,?,?,?,?,?,?,?,?)"
+RECORD = """INSERT INTO records (
+    institution,source_id,dataset_kind,record_type,iso3,title,date_basis,review_flag,
+    source_url,retrieved_utc,source_sha256
+) VALUES (?,?,?,?,?,?,?,?,?,?,?)"""
+WB_RECORD = "INSERT INTO records VALUES (?,?,?,?,?,?,?,?,?,?,?,?)"
 OBSERVATION = "INSERT INTO observations VALUES (?,?,?,?,?,?,?)"
 BASES = (*API_FIELDS, *adb_panel.TYPES.values(), aiib_projects.BASIS)
 
@@ -61,9 +66,9 @@ def load_world_bank(db, root):
             flag = "component_difference"
         elif any(row[field] is None for field, _ in API_FIELDS.values()):
             flag = "incomplete_triplet"
-        db.execute(RECORD, ("WB", pid, "public", "project", row["iso3"], row["title"],
+        db.execute(WB_RECORD, ("WB", pid, "public", "project", row["iso3"], row["title"],
                             "approval", flag, row["source_url"], audit["archive_retrieved_utc"],
-                            audit["normalized_rows_sha256"]))
+                            audit["normalized_rows_sha256"], row["status"]))
     fields = normalize(projects, [], meta["retrieved_utc"], meta["api"])
     db.executemany(OBSERVATION, (("WB", pid, 0, basis, dates[pid], amount, currency)
                                  for pid, basis, amount, currency, *_ in fields))

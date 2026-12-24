@@ -24,6 +24,9 @@ COUNTRY_MAP = {"BD":"BGD", "KH":"KHM", "IN":"IND", "ID":"IDN", "LA":"LAO", "MN":
 PILOT_COUNTRIES = ("BD", "IN", "PK")
 FIELDS = "id,project_name,countrycode,boardapprovaldate,status,projectstatusdisplay,curr_total_commitment,curr_ibrd_commitment,curr_ida_commitment,lendinginstr,sector"
 AMOUNTS = ("curr_total_commitment","curr_ibrd_commitment","curr_ida_commitment")
+AMOUNT_UNIT = "USD; curr_*_commitment fields scaled from USD millions"
+AMOUNT_BASIS = "API-reported commitment fields at retrieval, grouped by approval year; effective date and net exposure unverified"
+SCOPE = "all sectors; active/closed; uniquely attributable country projects only"
 PAGE_SIZE = 100
 MAX_PAGES = 20
 
@@ -197,9 +200,9 @@ def build(output, start=2020, end=2024, countries=PILOT_COUNTRIES, fetch=get_jso
           "dataset_license":"CC BY 4.0 (catalog); code license separate",
           "retrieved_utc":datetime.now(timezone.utc).isoformat(),
           "approval_year_start":start,"approval_year_end":end,"countries":list(countries),
-          "amount_unit":"USD; curr_*_commitment fields scaled from USD millions",
-          "amount_basis":"API-reported commitment fields at retrieval, grouped by approval year; effective date and net exposure unverified",
-          "scope":"all sectors; active/closed; uniquely attributable country projects only",
+          "amount_unit":AMOUNT_UNIT,
+          "amount_basis":AMOUNT_BASIS,
+          "scope":SCOPE,
           "quality":quality,"included_projects":len(rows),
           "countries_without_eligible_records":empty_countries,
           "empty_country_policy":"explicit opt-in; absent records do not establish zero actual financing" if allow_empty_country else "strict",

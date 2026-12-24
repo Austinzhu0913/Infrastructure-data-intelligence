@@ -134,6 +134,21 @@ python mdb_projects.py --output outputs/mdb
 
 The pipeline fetches bounded, paginated queries ordered by project ID; refuses incomplete pages, inconsistent totals, duplicates and invalid amounts; preserves null rather than zero; logs exclusions; and creates a separate SQLite database, project and country-year CSVs, and quality/provenance JSON. Country/year summaries include only observed groups, not an imputed complete grid. Sector source fields are retained as raw JSON where returned; no sector-specific funding allocation is attempted. CSV source text receives formula-injection protection. The live run uploads generated artifacts rather than committing raw project records. As-of commitment amounts and API responses can change; the output hash identifies normalized rows, not a historical vintage guarantee. The expanded screen, WDI dashboard and local catalog extend this pilot. See the [roadmap](ROADMAP.md) for the remaining validation work.
 
+### World Bank Snapshot & Change Intelligence
+
+[Capture, compare and restore World Bank snapshots](docs/wb_snapshots.md) · [Roadmap](ROADMAP.md)
+
+Seal a completed project extract into a read-only, versioned ZIP before refreshing the working database. The example checks a snapshot against itself. To track changes, substitute a later comparable ZIP for the second argument and use a fresh report directory.
+
+```bash
+snapshot=$(python wb_snapshots.py seal outputs/mdb --store outputs/wb-history)
+python wb_snapshots.py verify "$snapshot"
+python wb_snapshots.py compare "$snapshot" "$snapshot" --output outputs/wb-replay
+python -m unittest -v test_wb_snapshots
+```
+
+The JSON and CSV reports distinguish reported new approvals, first observations, disappearances, coverage gaps, missing fields, status transitions and revisions to each USD field. Country-level coverage changes suppress project membership alerts for that country. A disappearance cannot establish cancellation. Rebuilt catalogs retain the World Bank project status.
+
 ### Commitment reconciliation: read before using financing totals
 
 The `curr_*_commitment` names are source field labels, not independent proof of contemporaneous net commitments. An audit of the 22 December 2026 pilot archive identified 22 of 159 projects with nonzero total-minus-IBRD-minus-IDA field differences (signed sum USD 2,197,175,309). The aggregate of the API total field is USD 45,907,706,269, not a verified net World Bank lending exposure. No unexplained residual is labeled co-financing.

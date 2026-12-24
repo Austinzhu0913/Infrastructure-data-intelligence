@@ -4,7 +4,7 @@
 
 - Python scripts and their `test_*.py` modules live at the repository root. Run commands there. Keep offline ingestion, validation and search usable with the standard library on Python 3.11.
 - `pipeline.py` builds WDI country-year data. `archive_audit.py`, `geospatial.py` and `portfolio_assets.py` verify and present snapshots. Model experiments are separate.
-- World Bank projects flow from `mdb_projects.py` through `mdb_reconcile.py`. Reuse `mdb_finance_basis.py` for amount labels and `mdb_sector_coverage.py` for sector screening.
+- World Bank projects flow from `mdb_projects.py` through `mdb_reconcile.py`. Reuse `mdb_finance_basis.py` for amount labels and `mdb_sector_coverage.py` for sector screening. Use `wb_snapshots.py` to seal and compare completed World Bank extracts. Keep versioned ZIPs outside Git and mark fictional inputs with `--synthetic`.
 - `adb_projects.py` parses IATI. `adb_panel.py` archives country XML and reconciles it with the ledger. Downstream event studies and `working_paper.py` depend on specific vintages.
 - `aiib_projects.py` validates local envelopes. `mdb_catalog.py` builds an independent searchable SQLite snapshot from these adapters. Preserve the original source identifiers and the distinction between projects and activities.
 - `docs/`, `assets/` and dated `results/` hold reviewed publications and aggregates. Regenerate dependent outputs when methods change. Explain any new data vintage and keep its lineage.
@@ -14,7 +14,7 @@
 Use a separate branch from the current default branch and open a PR for review. Leave merging to the owner. Preserve unrelated work. Run the relevant offline tests and then the complete suite.
 
 ```bash
-python -m unittest -v test_mdb_catalog test_mdb_projects test_mdb_reconcile test_adb_panel test_aiib_projects
+python -m unittest -v test_wb_snapshots test_mdb_catalog test_mdb_projects test_mdb_reconcile test_adb_panel test_aiib_projects
 python -m unittest -v
 python working_paper.py --check
 git diff --check
