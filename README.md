@@ -8,6 +8,22 @@
 
 [Read the economic research brief](docs/research_brief.md) · [Verified results](results/2026-12-22/) · [Reproduce the project](#reproduce)
 
+## Search development finance records
+
+[Catalog guide and archived inputs](docs/mdb_catalog.md) · [Roadmap](ROADMAP.md) · [Development guide](AGENTS.md)
+
+Search World Bank projects and Asian Development Bank IATI activities locally by ISO3, year, ID, title or financing measure. Inspect individual source fields, signed transactions and review flags. The catalog keeps counts separate by institution and date basis. It can also accept a rights-declared local AIIB envelope. Synthetic AIIB examples require a separate catalog.
+
+After generating the expanded World Bank and ADB panel directories documented below, run the following commands from the repository root. Use a fresh output directory for each build.
+
+```bash
+python mdb_catalog.py build --wb outputs/mdb_expanded --adb outputs/adb_panel --output outputs/catalog
+python mdb_catalog.py search outputs/catalog --iso3 IND --year 2022 --counts
+python mdb_catalog.py search outputs/catalog --institution WB --flagged --limit 5
+```
+
+For World Bank and AIIB records the year selects approvals. For ADB it selects reported transactions. The [catalog guide](docs/mdb_catalog.md) includes an offline example and a reproducible archive check.
+
 ## Featured working paper
 
 **[From Commitment to First Reported Disbursement: Financing Instruments, Scale and Timing in Asian Development Bank Activities](docs/working-paper.md)**
@@ -116,7 +132,7 @@ python -m unittest -v test_mdb_projects
 python mdb_projects.py --output outputs/mdb
 ```
 
-The pipeline fetches bounded, paginated queries ordered by project ID; refuses incomplete pages, inconsistent totals, duplicates and invalid amounts; preserves null rather than zero; logs exclusions; and creates a separate SQLite database, project and country-year CSVs, and quality/provenance JSON. Country/year summaries include only observed groups, not an imputed complete grid. Sector source fields are retained as raw JSON where returned; no sector-specific funding allocation is attempted. CSV source text receives formula-injection protection. The live run uploads generated artifacts rather than committing raw project records. As-of commitment amounts and API responses can change; the output hash identifies normalized rows, not a historical vintage guarantee. Next steps: validate sector taxonomy and allocation, extend country coverage, compare with other MDBs and join country/year summaries to WDI only with explicit coverage/measurement caveats.
+The pipeline fetches bounded, paginated queries ordered by project ID; refuses incomplete pages, inconsistent totals, duplicates and invalid amounts; preserves null rather than zero; logs exclusions; and creates a separate SQLite database, project and country-year CSVs, and quality/provenance JSON. Country/year summaries include only observed groups, not an imputed complete grid. Sector source fields are retained as raw JSON where returned; no sector-specific funding allocation is attempted. CSV source text receives formula-injection protection. The live run uploads generated artifacts rather than committing raw project records. As-of commitment amounts and API responses can change; the output hash identifies normalized rows, not a historical vintage guarantee. The expanded screen, WDI dashboard and local catalog extend this pilot. See the [roadmap](ROADMAP.md) for the remaining validation work.
 
 ### Commitment reconciliation: read before using financing totals
 
@@ -346,6 +362,6 @@ Additional sources: [Natural Earth](https://www.naturalearthdata.com/downloads/1
 
 ## Validation and limitations
 
-Offline tests use synthetic fixtures for pagination, missingness, duplicates, refresh behavior, map bins, model abstention and evidence validation. All eleven offline regression tests passed. Live WDI and GIS integration and both model-inference workflows succeeded. Inference success is not semantic accuracy; this is a research prototype. Future extensions include original-document ingestion and chunking, independent human-labeled benchmark, sector-level investment pipeline linkage, richer geospatial accessibility metrics and temporal data vintages.
+Offline tests use synthetic fixtures for pagination, missingness, duplicates, refresh behavior, map bins, model abstention and evidence validation. The push and PR workflow runs the offline suite. Install `requirements-cox.txt` to include the optional Cox tests locally. Live WDI and GIS integration and both model-inference workflows succeeded. Inference success is not semantic accuracy; this is a research prototype. Future extensions include original-document ingestion and chunking, independent human-labeled benchmark, sector-level investment pipeline linkage, richer geospatial accessibility metrics and temporal data vintages.
 
 Independent portfolio project; not affiliated with or endorsed by AIIB or the World Bank.
