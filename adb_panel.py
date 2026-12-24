@@ -33,6 +33,13 @@ def fetch(code):
 
 def independent_audit(root):
     """Re-read archived XML and independently reconcile rows, counts and annual sums."""
+    report, _ = audit_with_titles(root)
+    return report
+
+
+def audit_with_titles(root):
+    """Return the audit and first title narrative per activity from the same verified XML."""
+    titles = {}
     root=Path(root)
     meta=json.loads((root/"manifest.json").read_text())
     expected_activities=[]; expected_tx=[]; groups=defaultdict(list)
@@ -48,6 +55,7 @@ def independent_audit(root):
         type_counts=Counter(); a_count=0; t_count=0
         for node in doc.findall("iati-activity"):
             aid=node.findtext("iati-identifier").strip()
+            titles[aid] = (node.findtext("title/narrative") or "").strip() or None
             require(node.find("reporting-org").get("ref")==ORG,"Unexpected publisher")
             require([x.get("code") for x in node.findall("recipient-country")]==[code] and not node.findall("recipient-region"),"Country mismatch")
             status=node.find("activity-status")
@@ -80,7 +88,7 @@ def independent_audit(root):
     require(len(expected_activities)==meta["activity_count"] and len(expected_tx)==meta["selected_transactions"],"Manifest totals mismatch")
     require(sum(r["transaction_count"] for r in expected)==meta["window_transactions"],"Window count mismatch")
     return {"status":"pass","source_hashes_verified":sum(v["status"]=="observed" for v in meta["countries"].values()),
-            "activities_reconciled":len(expected_activities),"transactions_reconciled":len(expected_tx),"summary_rows":len(expected)}
+            "activities_reconciled":len(expected_activities),"transactions_reconciled":len(expected_tx),"summary_rows":len(expected)}, titles
 
 def build(output, countries=tuple(COUNTRY_MAP), getter=fetch):
     require(bool(countries) and len(set(countries))==len(countries) and set(countries)<=set(COUNTRY_MAP),"Invalid country selection")
