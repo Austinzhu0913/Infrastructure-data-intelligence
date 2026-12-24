@@ -1,0 +1,82 @@
+{
+  "source": "World Bank Projects & Operations",
+  "source_url": "https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations",
+  "dataset_license": "CC BY 4.0 (catalog); code license separate",
+  "approval_window": [
+    2020,
+    2024
+  ],
+  "version_format": "wb-v1-<sha256 of sealed ZIP>",
+  "snapshots": [
+    {
+      "version": "wb-v1-4551004136e0c557ace223024746790bc56bffb216593e66b5f2a8a076932fc9",
+      "retrieved_utc": "2026-12-22T07:15:24.386287+00:00",
+      "countries": [
+        "BD",
+        "IN",
+        "PK"
+      ],
+      "included_projects": 159,
+      "normalized_rows_sha256": "95c52973c80247e850b620455faa3bea101cca59fd405d6b393021c05fa26f1e",
+      "run_url": "https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50998237419",
+      "github_artifact_sha256": "87f27fc98f195cf6bf9169bffa978abf4ce16e265d038e192594914ff10e2f5c"
+    },
+    {
+      "version": "wb-v1-b189083f5c56b68adea85c60f0ea853c26869ae27c76a424dcb3d6e1d8967bcd",
+      "retrieved_utc": "2026-12-22T07:16:05.440215+00:00",
+      "countries": [
+        "BD",
+        "IN",
+        "PK"
+      ],
+      "included_projects": 159,
+      "normalized_rows_sha256": "95c52973c80247e850b620455faa3bea101cca59fd405d6b393021c05fa26f1e",
+      "run_url": "https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/50998356334",
+      "github_artifact_sha256": "2680604e216ce379e56a0bae204c0736298ff4359890900cdab47f3c8ee37298"
+    },
+    {
+      "version": "wb-v1-537525d348e4c311f10b961b9abd59847022f8e9851938246d645109d28f4d86",
+      "retrieved_utc": "2026-12-22T09:08:11.324995+00:00",
+      "countries": [
+        "BD",
+        "KH",
+        "IN",
+        "ID",
+        "LA",
+        "MN",
+        "NP",
+        "PK",
+        "PH",
+        "LK",
+        "TH",
+        "VN"
+      ],
+      "included_projects": 295,
+      "normalized_rows_sha256": "90a0f21672943594baaa30ec424a27d7f0ec307f1e06a2f2018980791b313614",
+      "run_url": "https://github.com/Austinzhu0913/Infrastructure-data-intelligence/actions/runs/51018337962",
+      "github_artifact_sha256": "c735beafa1890240204c8a0b4ae7b260ea9eb349a6dca728bec04355bb955b5d"
+    },
+    {
+      "version": "wb-v1-e30603d41357883d43fc5d8986472329f3daa3263aee85e77b76ba32b1bd2d2c",
+      "retrieved_utc": "2026-12-24T06:01:37.607660+00:00",
+      "countries": [
+        "BD",
+        "KH",
+        "IN",
+        "ID",
+        "LA",
+        "MN",
+        "NP",
+        "PK",
+        "PH",
+        "LK",
+        "TH",
+        "VN"
+      ],
+      "included_projects": 295,
+      "normalized_rows_sha256": "90a0f21672943594baaa30ec424a27d7f0ec307f1e06a2f2018980791b313614",
+      "collector_commit": "6639524c3de25510ac1f2340267df486c4921fb4",
+      "command": "python mdb_projects.py --countries BD KH IN ID LA MN NP PK PH LK TH VN --allow-empty-country --output outputs/wb_live"
+    }
+  ]
+}

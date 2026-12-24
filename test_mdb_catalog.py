@@ -95,6 +95,7 @@ class CatalogTests(unittest.TestCase):
         record, = search(self.catalog, source_id="P100001")
         self.assertEqual(record["matching_observations"], 3)
         self.assertEqual(record["date_basis"], "approval")
+        self.assertEqual(record["status"], "active")
         self.assertEqual(record["source_sha256"], self.wb_meta["normalized_rows_sha256"])
         rows = search(self.catalog, source_id="P100002", details=True)
         self.assertEqual({r["basis"]: r["amount"] for r in rows},
