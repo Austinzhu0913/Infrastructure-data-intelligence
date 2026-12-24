@@ -38,6 +38,7 @@ class Snapshot:
     meta: dict
     projects: dict
     coverage: dict
+    component_checks: dict
 
     @property
     def observed(self):
@@ -50,10 +51,12 @@ class Snapshot:
 
 def validate(root, version, kind):
     """Audit the exact bytes to be retained, including metadata and both CSVs."""
-    reconcile(root, [])
+    audit = reconcile(root, [])
     meta = json.loads((root / "quality.json").read_text(encoding="utf-8"))
-    require(all(meta[k] == v for k, v in CONTRACT.items()) and
-            meta["amount_basis"] in (wb.AMOUNT_BASIS, PILOT_BASIS),
+    recent = meta["api"] == wb.RECENT_API
+    contract = dict(CONTRACT, api=wb.RECENT_API, amount_unit=wb.RECENT_UNIT) if recent else CONTRACT
+    require(all(meta[k] == v for k, v in contract.items()) and
+            (meta["amount_basis"] == wb.AMOUNT_BASIS or not recent and meta["amount_basis"] == PILOT_BASIS),
             "Unsupported World Bank query or amount basis")
     start, end = meta["approval_year_start"], meta["approval_year_end"]
     require(1947 <= start <= end <= 2100, "Invalid approval window")
@@ -77,19 +80,29 @@ def validate(root, version, kind):
         rows = [dict(row) for row in con.execute("SELECT * FROM projects ORDER BY project_id")]
     require(rows, "Empty project extract")
     normalize(rows, [], meta["retrieved_utc"], meta["api"])
+    if recent:
+        observed = datetime.fromisoformat(meta["retrieved_utc"]).astimezone(timezone.utc).date()
+        cutoff = date.fromisoformat(meta["query_cutoff"])
+        require((start, end) == wb.RECENT_WINDOW and date(start, 1, 1) <= cutoff <= min(observed, date(end, 12, 31)),
+                "Invalid recent query cutoff or window")
+        stages = meta["approval_stages"]
+        require(isinstance(stages, dict) and set(stages) == {r["project_id"] for r in rows}
+                and all(s is None or isinstance(s, str) for s in stages.values()), "Stage coverage mismatch")
     for row in rows:
         pid = row["project_id"]
         require(re.fullmatch(r"P[0-9]+", pid) and row["source_url"] ==
                 f"https://projects.worldbank.org/en/projects-operations/project-detail/{pid}",
                 "Project identity or URL mismatch")
         approved = date.fromisoformat(row["approval_date"])
+        if recent:
+            require(approved <= cutoff, "Approval after query cutoff")
         require(approved.year == row["approval_year"] and start <= approved.year <= end,
                 "Project outside approval window")
         require(row["title"].strip(), "Missing project title")
         json.loads(row["sector_raw_json"])
         require(row["status"] in ("active", "closed"), "Unsupported project status")
         require(all(row[k] is None or row[k] <= 10**15 for k in FINANCE), "Amount exceeds USD limit")
-    return Snapshot(version, kind, meta, {r["project_id"]: r for r in rows}, coverage)
+    return Snapshot(version, kind, meta, {r["project_id"]: r for r in rows}, coverage, audit["component_checks"])
 
 
 def version_id(stream):
@@ -149,7 +162,16 @@ def missing(field, value):
     return value is None or (isinstance(value, str) and not value.strip())
 
 
+def approval_supported(snapshot, pid):
+    # An active v3 row can still carry a negotiation stage and a provisional date.
+    return (snapshot.meta["api"] != wb.RECENT_API or
+            snapshot.meta["approval_stages"][pid] in ("Board Approved", "CD Approved", "RVP Approved"))
+
+
 def compare(old, new):
+    require(old.meta["api"] == new.meta["api"], "Cannot mix API versions")
+    if old.meta["api"] == wb.RECENT_API:
+        require(old.meta["query_cutoff"] <= new.meta["query_cutoff"], "Query cutoff went backwards")
     require(old.kind == new.kind, "Cannot mix synthetic and public snapshots")
     require(all(old.meta[k] == new.meta[k] for k in ("approval_year_start", "approval_year_end")),
             "Different approval windows")
@@ -166,8 +188,8 @@ def compare(old, new):
             "currency": "USD" if basis else None, "source_field": source_field,
             "old_observed_utc": old.meta["retrieved_utc"], "new_observed_utc": new.meta["retrieved_utc"],
             "old_version": old.version, "new_version": new.version,
-            "old_source_url": old.projects[pid]["source_url"] if pid in old.projects else wb.API,
-            "new_source_url": new.projects[pid]["source_url"] if pid in new.projects else wb.API,
+            "old_source_url": old.projects[pid]["source_url"] if pid in old.projects else old.meta["api"],
+            "new_source_url": new.projects[pid]["source_url"] if pid in new.projects else new.meta["api"],
         })
 
     comparable = []
@@ -187,7 +209,8 @@ def compare(old, new):
             continue
         if a is None:
             approved = date.fromisoformat(b["approval_date"])
-            event = ("new_approval" if old.observed.date() < approved <= new.observed.date()
+            event = ("new_approval" if approval_supported(new, pid) and
+                     old.observed.date() < approved <= new.observed.date()
                      else "first_observed")
             emit(iso, event, "record", None, b, pid)
         elif b is None:

@@ -14,9 +14,13 @@
 
 Implemented immutable local archives, verification, country coverage checks and field-level JSON and CSV comparisons. The two-snapshot method distinguishes reported new approvals from records first seen in the comparison. A missing record alone cannot establish cancellation.
 
-### Next milestone — investigate recurring changes
+### Live monitoring for 2025–2027
 
-Track first and last sightings across a series of verified World Bank snapshots. Distinguish reappearances from first observations, detect partial country coverage drops and link flagged financing revisions to dated primary evidence. Retain the source observations and the review decision separately.
+The [live collector](docs/wb_live.md) uses the v3 API and a UTC cutoff. It tracks first and last sightings, reappearances, field revisions, uncertain absences and coverage warnings across verified versions. See the [first live brief](results/2026-12-24/wb_live_brief.md).
+
+### Next milestone — corroborate revisions
+
+Follow the stage conflicts and financing discrepancies over longer intervals. Link reported changes to dated approval, restructuring and cancellation documents. Retain the source observations and review decisions separately.
 
 ## Later milestones
 

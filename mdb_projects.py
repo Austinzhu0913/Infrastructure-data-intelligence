@@ -18,6 +18,9 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
 API = "https://search.worldbank.org/api/v2/projects"
+RECENT_API = "https://search.worldbank.org/api/v3/projects"
+RECENT_WINDOW = (2025, 2027)
+RECENT_UNIT = "USD; v3 curr_*_commitment fields in whole USD"
 SOURCE = "https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations"
 COUNTRY_MAP = {"BD":"BGD", "KH":"KHM", "IN":"IND", "ID":"IDN", "LA":"LAO", "MN":"MNG",
                "NP":"NPL", "PK":"PAK", "PH":"PHL", "LK":"LKA", "TH":"THA", "VN":"VNM"}
@@ -48,7 +51,7 @@ def get_json(url):
     raise RuntimeError("Unreachable")
 
 
-def pages(country, start, end, fetch=get_json, page_size=PAGE_SIZE):
+def pages(country, start, end, fetch=get_json, page_size=PAGE_SIZE, *, cutoff=None):
     """Fail closed on unstable totals, duplicate IDs or incomplete pages."""
     if country not in COUNTRY_MAP or not 1 <= page_size <= 100 or not 1947 <= start <= end <= 2100:
         raise ValueError("Invalid pilot query")
@@ -58,9 +61,14 @@ def pages(country, start, end, fetch=get_json, page_size=PAGE_SIZE):
         q = {"format":"json","countrycode_exact":country,"strdate":f"{start}-01-01",
              "enddate":f"{end}-12-31","rows":page_size,"os":p*page_size,
              "fl":FIELDS,"srt":"id","order":"desc"}
-        payload = fetch(API+"?"+urlencode(q))
+        if cutoff is not None:
+            q.update(enddate=cutoff.isoformat(), fl=FIELDS + ",last_stage_reached_name")
+        endpoint = RECENT_API if cutoff is not None else API
+        payload = fetch(endpoint+"?"+urlencode(q))
         if not isinstance(payload,dict) or "total" not in payload:
             raise ValueError("Unexpected Projects API response")
+        if "os" in payload and int(payload["os"]) != q["os"]:
+            raise ValueError("Unexpected API offset")
         now_total = int(payload["total"])
         if now_total < 0 or (total is not None and total != now_total):
             raise ValueError("Unstable API total")
@@ -88,7 +96,11 @@ def pages(country, start, end, fetch=get_json, page_size=PAGE_SIZE):
 
 
 def millions_to_usd(value):
-    """Source curr_*_commitment fields report USD millions. Missing is not zero."""
+    """v2 curr_*_commitment fields report USD millions. Missing is not zero."""
+    return _whole_usd(value, 1_000_000)
+
+
+def _whole_usd(value, multiplier):
     if value is None or (isinstance(value,str) and value.strip() in ("","N/A","NA","--")):
         return None
     if isinstance(value,bool) or not isinstance(value,(int,float,str,Decimal)):
@@ -97,7 +109,7 @@ def millions_to_usd(value):
         text = str(value).strip()
         if "," in text and not re.fullmatch(r"\d{1,3}(,\d{3})+(\.\d+)?",text):
             raise ValueError("Malformed numeric grouping")
-        amount = Decimal(text.replace(",",""))*1_000_000
+        amount = Decimal(text.replace(",","")) * multiplier
     except InvalidOperation as exc:
         raise ValueError("Invalid commitment value") from exc
     if not amount.is_finite() or amount < 0 or amount != amount.to_integral_value() or amount > 10**15:
@@ -113,10 +125,13 @@ def country_codes(raw):
     return tuple(sorted(set(x.strip().upper() for x in raw if x.strip())))
 
 
-def normalize(record, query_country, start, end):
+def normalize(record, query_country, start, end, *, cutoff=None):
     """Keep only uniquely attributable active/closed projects approved in window."""
     pid = record["id"]
-    status = str(record.get("projectstatusdisplay") or record.get("status") or "").strip().lower()
+    # The live series follows v3 status, even if another display field disagrees.
+    raw_status = record.get("status") if cutoff is not None else (
+        record.get("projectstatusdisplay") or record.get("status"))
+    status = str(raw_status or "").strip().lower()
     if status not in ("active","closed"):
         return None,"status_excluded"
     if country_codes(record.get("countrycode")) != (query_country,):
@@ -130,10 +145,14 @@ def normalize(record, query_country, start, end):
         return None,"approval_date_missing_or_invalid"
     if not start <= approved.year <= end:
         return None,"outside_approval_window"
+    if cutoff is not None and approved > cutoff:
+        return None,"after_observation_cutoff"
     title = record.get("project_name")
     if not isinstance(title,str) or not title.strip():
         raise ValueError(f"Missing project title: {pid}")
-    amounts = [millions_to_usd(record.get(x)) for x in AMOUNTS]
+    # The catalog's v3 endpoint already returns dollars. Never infer the unit from magnitude.
+    scale = 1 if cutoff is not None else 1_000_000
+    amounts = [_whole_usd(record.get(x), scale) for x in AMOUNTS]
     return (pid,COUNTRY_MAP[query_country],title.strip(),approved.isoformat(),approved.year,status,
             *amounts,str(record.get("lendinginstr") or ""),
             json.dumps(record.get("sector"),ensure_ascii=False,sort_keys=True),
@@ -170,20 +189,30 @@ def write_csv(path, cursor):
             w.writerow([("'" + x) if isinstance(x,str) and x.lstrip().startswith(("=","+","-","@","\t","\r")) else x for x in row])
 
 
-def build(output, start=2020, end=2024, countries=PILOT_COUNTRIES, fetch=get_json, allow_empty_country=False):
+def build(output, start=2020, end=2024, countries=PILOT_COUNTRIES, fetch=get_json, allow_empty_country=False, *, recent=False):
     if not countries or len(set(countries))!=len(countries) or any(c not in COUNTRY_MAP for c in countries):
         raise ValueError("Invalid country selection")
+    cutoff = None
+    stages = {}
+    if recent:
+        if (start, end) != RECENT_WINDOW:
+            raise ValueError("Use the fixed recent approval window")
+        cutoff = min(datetime.now(timezone.utc).date(), date(end, 12, 31))
+        if cutoff.year < start:
+            raise ValueError("Recent window has not started")
     rows, seen, quality = [],set(),{}
     for country in countries:
-        raw,total=pages(country,start,end,fetch)
+        raw,total=pages(country,start,end,fetch,cutoff=cutoff)
         q={"api_total":total,"included":0,"excluded":{}}
         for record in raw:
-            row, reason=normalize(record,country,start,end)
+            row, reason=normalize(record,country,start,end,cutoff=cutoff)
             if row is None:
                 q["excluded"][reason]=q["excluded"].get(reason,0)+1
                 continue
             if row[0] in seen:
                 raise ValueError(f"Duplicate included ID across queries: {row[0]}")
+            if recent:
+                stages[row[0]] = record.get("last_stage_reached_name")
             rows.append(row); seen.add(row[0]); q["included"]+=1
         if q["included"]+sum(q["excluded"].values())!=total:
             raise ValueError("Project count mismatch")
@@ -209,6 +238,9 @@ def build(output, start=2020, end=2024, countries=PILOT_COUNTRIES, fetch=get_jso
           "missing_total":sum(r[6] is None for r in rows),
           "reported_current_total_usd":sum(r[6] for r in rows if r[6] is not None) if any(r[6] is not None for r in rows) else None,
           "normalized_rows_sha256":hashlib.sha256(json.dumps(rows,ensure_ascii=False,separators=(",",":")).encode()).hexdigest()}
+    if recent:
+        meta.update(api=RECENT_API, amount_unit=RECENT_UNIT, query_cutoff=cutoff.isoformat(),
+                    approval_stages=stages)
     out=Path(output)
     out.mkdir(parents=True,exist_ok=True)
     tmp=out/"projects.sqlite.tmp"

@@ -8,6 +8,21 @@
 
 [Read the economic research brief](docs/research_brief.md) · [Verified results](results/2026-12-22/) · [Reproduce the project](#reproduce)
 
+## World Bank live project intelligence
+
+[Latest verified brief](results/2026-12-24/wb_live_brief.md) · [Source checks and lifecycle rules](docs/wb_live.md) · [Snapshot inventory](results/2026-12-24/wb_live_inventory.json)
+
+Track approvals, status and reported financing across a fixed 2025–2027 cohort using the World Bank v3 endpoint. Each query ends on the current UTC date or the end of 2027, whichever comes first. The historical 2020–2024 research series remains separate. The first collection creates a baseline. Subsequent collections accumulate verified ZIPs in the same local store.
+
+```bash
+python wb_live.py collect --store outputs/wb-recent
+python wb_live.py report outputs/wb-recent/wb-v1-*.zip --output outputs/live-report
+python wb_live.py query outputs/live-report --recent
+python wb_live.py query outputs/live-report --event amount_changed
+```
+
+Choose a fresh report directory for each update. The Markdown brief separates recent reported approvals from newly observed records. The JSON history preserves sources, stage warnings, gaps, reappearances and individual USD fields. An absence cannot establish cancellation.
+
 ## Search development finance records
 
 [Catalog guide and archived inputs](docs/mdb_catalog.md) · [Roadmap](ROADMAP.md) · [Development guide](AGENTS.md)
