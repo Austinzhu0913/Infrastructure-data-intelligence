@@ -1,0 +1,22 @@
+{
+  "conventions": "docs/project_finance.md",
+  "inputs": [
+    "project_finance_base_case.json",
+    "project_finance_scenarios.json"
+  ],
+  "provenance": "Synthetic analyst assumptions only. No external records.",
+  "scope": "SHA-256 of exact file bytes by basename",
+  "sha256": {
+    "project_finance_annual.csv": "bf419599aa73d1050d5f148be5736ccacc9f7c5739b7c6fe5926fcab51e3374d",
+    "project_finance_base_case.json": "1c4f926898cbec215091c46dc7495196eba52e949abdc2951f1f78782eaf5422",
+    "project_finance_dashboard.svg": "b27a436f403307df8940e8b090606f2e9458b7c8a8e1e640acd05717fc2cd470",
+    "project_finance_investment_memo.md": "3e4412a202d726494070eba499d5e5f1378512b99465028792ee119429e68f6d",
+    "project_finance_min_dscr_matrix.csv": "438c5cdce29f94f4c410e3c9b7c125bfaddf5ccb14b92417226296ac93c17428",
+    "project_finance_project_npv_matrix.csv": "fe792ffbc356fe2a8d44ed79f346239e162b18376d37ae66e66d21241e703fbd",
+    "project_finance_scenarios.csv": "0701f79ad270950bf1e9907dc0387123965de836bd924ae4b70d57dad5bb3ecf",
+    "project_finance_scenarios.json": "76fad57dae2186828c35df7a3612a3dd9af92062f2bb84bd366ebf438daa87d1",
+    "project_finance_sensitivity.csv": "2265664cc5d643afc3d85d57f767440c4da695ad8dc8a49251ae0af58ced0ff9",
+    "project_finance_summary.json": "17d89c02791149048063ed628171d8e729302baa44b88475d16f7f36422e29ba"
+  },
+  "version": "1.0.0"
+}

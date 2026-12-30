@@ -1,0 +1,48 @@
+{
+  "base": {
+    "actual_service": 81.73447740671467,
+    "average_dscr": 1.6646893564358713,
+    "breaches": [
+      "2040-12-31"
+    ],
+    "cod": "2029-01-01",
+    "commitment": 50.7,
+    "construction_gap": 0.0,
+    "debt_drawn": 50.7,
+    "debt_to_capital": 0.6344740940410698,
+    "debt_to_equity": 1.735784204888499,
+    "discounted_payback": 19.29607342614825,
+    "equity": 30.807000000000002,
+    "equity_irr": 0.11400167051098573,
+    "equity_irr_status": "ok",
+    "equity_npv": -0.2710907002646926,
+    "equity_required": 30.80700000000001,
+    "first_distress": null,
+    "funding_requirement": 84.281304,
+    "idc": 2.774304,
+    "interest_paid": 28.260173406714685,
+    "llcr": 1.661821486966026,
+    "maturity": "2042-12-31",
+    "min_cash": 1.0,
+    "min_dscr": 1.0953871332860659,
+    "operating_dcf": 82.3678890267534,
+    "payback": 10.81187215459561,
+    "peak_debt": 53.474304,
+    "project_cost": 83.281304,
+    "project_irr": 0.09717171923493431,
+    "project_irr_status": "ok",
+    "project_npv": 11.355543347741069,
+    "scheduled_service": 81.73447740671467,
+    "service_shortfall": 0.0,
+    "shortfall": 0.0,
+    "under_one": [],
+    "wacc": 0.0695,
+    "warnings": [
+      "Illustrative DSCR breach and distribution lock."
+    ]
+  },
+  "kind": "synthetic",
+  "name": "Sunplain Solar SPV",
+  "units": "nominal USD million, annual",
+  "version": "1.0.0"
+}
