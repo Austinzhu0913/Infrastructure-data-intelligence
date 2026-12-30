@@ -1,0 +1,21 @@
+{
+  "cases": {
+    "Base": {},
+    "Upside": {"capex": 0.95, "generation": 1.05, "price": 1.05},
+    "Downside": {"capex": 1.10, "price": 0.9, "generation": 0.95, "rate_add": 0.01},
+    "Combined": {"capex": 1.2, "price": 0.8, "generation": 0.9, "rate_add": 0.02, "delay": 1},
+    "CAPEX +10%": {"capex": 1.1},
+    "CAPEX +20%": {"capex": 1.2},
+    "Tariff -10%": {"price": 0.9},
+    "Tariff -20%": {"price": 0.8},
+    "Generation -10%": {"generation": 0.9},
+    "Generation -20%": {"generation": 0.8},
+    "Rate +100bp": {"rate_add": 0.01},
+    "Rate +200bp": {"rate_add": 0.02},
+    "OPEX +10%": {"expenses": 1.1},
+    "OPEX +20%": {"expenses": 1.2},
+    "Delay +1y": {"delay": 1}
+  },
+  "capex_axis": [0.9, 1, 1.1, 1.2, 1.3],
+  "price_axis": [0.8, 0.9, 1, 1.1, 1.2]
+}

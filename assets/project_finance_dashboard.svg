@@ -1,0 +1,706 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1510" width="1200" height="1510" role="img" aria-labelledby="title"><title id="title">Synthetic solar SPV investment dashboard</title><rect width="100%" height="100%" fill="#eef3f6"/><g font-family="DejaVu Sans, sans-serif">
+<text x="30" y="43" font-size="30" fill="#173b5f" text-anchor="start" font-weight="700">100 MW   /   Solar project finance</text>
+<text x="30" y="73" font-size="14" fill="#173b5f" text-anchor="start" font-weight="400">SYNTHETIC STUDY     •     Annual nominal USD million unless specified     •     t0 = 2027-01-01</text>
+<rect x="28" y="98" width="562" height="300" rx="8" fill="white"/>
+<text x="48" y="130" font-size="18" fill="#173b5f" text-anchor="start" font-weight="700">Operating performance</text>
+<path d="M104.0,351.0 L554.0,351.0" stroke="#cedae2" stroke-width="1"/>
+<text x="94" y="356.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">0.00</text>
+<path d="M104.0,309.5 L554.0,309.5" stroke="#cedae2" stroke-width="1"/>
+<text x="94" y="314.5" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">3.51</text>
+<path d="M104.0,268.0 L554.0,268.0" stroke="#cedae2" stroke-width="1"/>
+<text x="94" y="273.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">7.01</text>
+<path d="M104.0,226.5 L554.0,226.5" stroke="#cedae2" stroke-width="1"/>
+<text x="94" y="231.5" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">10.52</text>
+<path d="M104.0,185.00000000000003 L554.0,185.00000000000003" stroke="#cedae2" stroke-width="1"/>
+<text x="94" y="190.00000000000003" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">14.02</text>
+<path d="M104.0,351.0 L554.0,351.0" stroke="#8193a0" stroke-width="1"/>
+<text x="104.0" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">t0</text>
+<text x="187.33333333333331" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2031</text>
+<text x="287.33333333333337" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2037</text>
+<text x="370.6666666666667" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2042</text>
+<text x="470.6666666666667" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2048</text>
+<text x="554.0" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2053</text>
+<text x="52" y="157" font-size="14" fill="#00776a" text-anchor="start" font-weight="400">━  Revenue</text>
+<circle data-key="revenue" data-t="0" data-value="0.0" cx="104.0" cy="351.0" r="2.6" fill="#00776a"/>
+<path d="M104.0,351.0 L120.66666666666667,351.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="1" data-value="0.0" cx="120.66666666666667" cy="351.0" r="2.6" fill="#00776a"/>
+<path d="M120.66666666666667,351.0 L137.33333333333334,351.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="2" data-value="0.0" cx="137.33333333333334" cy="351.0" r="2.6" fill="#00776a"/>
+<path d="M137.33333333333334,351.0 L154.0,203.5512214140781" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="3" data-value="12.456105258239997" cx="154.0" cy="203.5512214140781" r="2.6" fill="#00776a"/>
+<path d="M154.0,203.5512214140781 L170.66666666666669,202.8213499600778" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="4" data-value="12.517762979268284" cx="170.66666666666669" cy="202.8213499600778" r="2.6" fill="#00776a"/>
+<path d="M170.66666666666669,202.8213499600778 L187.33333333333331,202.08786564238014" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="5" data-value="12.579725906015666" cx="187.33333333333331" cy="202.08786564238014" r="2.6" fill="#00776a"/>
+<path d="M187.33333333333331,202.08786564238014 L204.0,201.3507505773099" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="6" data-value="12.641995549250444" cx="204.0" cy="201.3507505773099" r="2.6" fill="#00776a"/>
+<path d="M204.0,201.3507505773099 L220.66666666666669,200.60998679266763" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="7" data-value="12.704573427219232" cx="220.66666666666669" cy="200.60998679266763" r="2.6" fill="#00776a"/>
+<path d="M220.66666666666669,200.60998679266763 L237.33333333333334,199.86555622729125" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="8" data-value="12.767461065683973" cx="237.33333333333334" cy="199.86555622729125" r="2.6" fill="#00776a"/>
+<path d="M237.33333333333334,199.86555622729125 L254.0,199.11744073061638" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="9" data-value="12.830659997959105" cx="254.0" cy="199.11744073061638" r="2.6" fill="#00776a"/>
+<path d="M254.0,199.11744073061638 L270.66666666666663,198.36562206223294" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="10" data-value="12.894171764949002" cx="270.66666666666663" cy="198.36562206223294" r="2.6" fill="#00776a"/>
+<path d="M270.66666666666663,198.36562206223294 L287.33333333333337,197.61008189144104" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="11" data-value="12.957997915185498" cx="287.33333333333337" cy="197.61008189144104" r="2.6" fill="#00776a"/>
+<path d="M287.33333333333337,197.61008189144104 L304.0,196.85080179680364" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="12" data-value="13.022140004865667" cx="304.0" cy="196.85080179680364" r="2.6" fill="#00776a"/>
+<path d="M304.0,196.85080179680364 L320.66666666666663,196.08776326569782" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="13" data-value="13.086599597889752" cx="320.66666666666663" cy="196.08776326569782" r="2.6" fill="#00776a"/>
+<path d="M320.66666666666663,196.08776326569782 L337.33333333333337,195.32094769386305" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="14" data-value="13.151378265899305" cx="337.33333333333337" cy="195.32094769386305" r="2.6" fill="#00776a"/>
+<path d="M337.33333333333337,195.32094769386305 L354.0,194.55033638494766" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="15" data-value="13.21647758831551" cx="354.0" cy="194.55033638494766" r="2.6" fill="#00776a"/>
+<path d="M354.0,194.55033638494766 L370.6666666666667,193.77591055005314" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="16" data-value="13.28189915237767" cx="370.6666666666667" cy="193.77591055005314" r="2.6" fill="#00776a"/>
+<path d="M370.6666666666667,193.77591055005314 L387.3333333333333,192.99765130727587" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="17" data-value="13.34764455318194" cx="387.3333333333333" cy="192.99765130727587" r="2.6" fill="#00776a"/>
+<path d="M387.3333333333333,192.99765130727587 L404.0,192.2155396812469" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="18" data-value="13.413715393720192" cx="404.0" cy="192.2155396812469" r="2.6" fill="#00776a"/>
+<path d="M404.0,192.2155396812469 L420.6666666666667,191.42955660266904" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="19" data-value="13.480113284919108" cx="420.6666666666667" cy="191.42955660266904" r="2.6" fill="#00776a"/>
+<path d="M420.6666666666667,191.42955660266904 L437.3333333333333,190.63968290785232" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="20" data-value="13.546839845679454" cx="437.3333333333333" cy="190.63968290785232" r="2.6" fill="#00776a"/>
+<path d="M437.3333333333333,190.63968290785232 L454.0,189.84589933824617" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="21" data-value="13.613896702915568" cx="454.0" cy="189.84589933824617" r="2.6" fill="#00776a"/>
+<path d="M454.0,189.84589933824617 L470.6666666666667,189.04818653997052" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="22" data-value="13.681285491594998" cx="470.6666666666667" cy="189.04818653997052" r="2.6" fill="#00776a"/>
+<path d="M470.6666666666667,189.04818653997052 L487.3333333333333,188.24652506334334" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="23" data-value="13.749007854778396" cx="487.3333333333333" cy="188.24652506334334" r="2.6" fill="#00776a"/>
+<path d="M487.3333333333333,188.24652506334334 L504.0,187.4408953624069" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="24" data-value="13.81706544365955" cx="504.0" cy="187.4408953624069" r="2.6" fill="#00776a"/>
+<path d="M504.0,187.4408953624069 L520.6666666666667,186.63127779445077" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="25" data-value="13.885459917605665" cx="520.6666666666667" cy="186.63127779445077" r="2.6" fill="#00776a"/>
+<path d="M520.6666666666667,186.63127779445077 L537.3333333333333,185.81765261953336" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="26" data-value="13.95419294419781" cx="537.3333333333333" cy="185.81765261953336" r="2.6" fill="#00776a"/>
+<path d="M537.3333333333333,185.81765261953336 L554.0,185.00000000000003" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="revenue" data-t="27" data-value="14.023266199271593" cx="554.0" cy="185.00000000000003" r="2.6" fill="#00776a"/>
+<text x="267" y="157" font-size="14" fill="#173b5f" text-anchor="start" font-weight="400">━  EBITDA</text>
+<circle data-key="ebitda" data-t="0" data-value="0.0" cx="104.0" cy="351.0" r="2.6" fill="#173b5f"/>
+<path d="M104.0,351.0 L120.66666666666667,351.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="1" data-value="0.0" cx="120.66666666666667" cy="351.0" r="2.6" fill="#173b5f"/>
+<path d="M120.66666666666667,351.0 L137.33333333333334,351.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="2" data-value="0.0" cx="137.33333333333334" cy="351.0" r="2.6" fill="#173b5f"/>
+<path d="M137.33333333333334,351.0 L154.0,221.89930069487826" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="3" data-value="10.906105258239997" cx="154.0" cy="221.89930069487826" r="2.6" fill="#173b5f"/>
+<path d="M154.0,221.89930069487826 L170.66666666666669,221.62813122289793" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="4" data-value="10.929012979268284" cx="170.66666666666669" cy="221.62813122289793" r="2.6" fill="#173b5f"/>
+<path d="M170.66666666666669,221.62813122289793 L187.33333333333331,221.36481643677078" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="5" data-value="10.951257156015666" cx="187.33333333333331" cy="221.36481643677078" r="2.6" fill="#173b5f"/>
+<path d="M187.33333333333331,221.36481643677078 L204.0,221.10962514156031" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="6" data-value="10.972815080500444" cx="204.0" cy="221.10962514156031" r="2.6" fill="#173b5f"/>
+<path d="M204.0,221.10962514156031 L220.66666666666669,220.8628332210243" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="7" data-value="10.993663446750483" cx="220.66666666666669" cy="220.8628332210243" r="2.6" fill="#173b5f"/>
+<path d="M220.66666666666669,220.8628332210243 L237.33333333333334,220.62472381635686" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="8" data-value="11.013778335703504" cx="237.33333333333334" cy="220.62472381635686" r="2.6" fill="#173b5f"/>
+<path d="M237.33333333333334,220.62472381635686 L254.0,220.3955875094086" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="9" data-value="11.033135199729125" cx="254.0" cy="220.3955875094086" r="2.6" fill="#173b5f"/>
+<path d="M254.0,220.3955875094086 L270.66666666666663,220.17572251049498" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="10" data-value="11.051708846763272" cx="270.66666666666663" cy="220.17572251049498" r="2.6" fill="#173b5f"/>
+<path d="M270.66666666666663,220.17572251049498 L287.33333333333337,219.9654348509096" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="11" data-value="11.069473424045126" cx="287.33333333333337" cy="219.9654348509096" r="2.6" fill="#173b5f"/>
+<path d="M287.33333333333337,219.9654348509096 L304.0,219.76503858025893" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="12" data-value="11.086402401446787" cx="304.0" cy="219.76503858025893" r="2.6" fill="#173b5f"/>
+<path d="M304.0,219.76503858025893 L320.66666666666663,219.57485596873948" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="13" data-value="11.1024685543854" cx="320.66666666666663" cy="219.57485596873948" r="2.6" fill="#173b5f"/>
+<path d="M320.66666666666663,219.57485596873948 L337.33333333333337,219.39521771448074" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="14" data-value="11.117643946307345" cx="337.33333333333337" cy="219.39521771448074" r="2.6" fill="#173b5f"/>
+<path d="M337.33333333333337,219.39521771448074 L354.0,219.22646315608077" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="15" data-value="11.131899910733749" cx="354.0" cy="219.22646315608077" r="2.6" fill="#173b5f"/>
+<path d="M354.0,219.22646315608077 L370.6666666666667,219.0689404904646" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="16" data-value="11.145207032856366" cx="370.6666666666667" cy="219.0689404904646" r="2.6" fill="#173b5f"/>
+<path d="M370.6666666666667,219.0689404904646 L387.3333333333333,218.92300699619767" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="17" data-value="11.157535130672603" cx="387.3333333333333" cy="218.92300699619767" r="2.6" fill="#173b5f"/>
+<path d="M387.3333333333333,218.92300699619767 L404.0,218.7890292623917" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="18" data-value="11.168853235648122" cx="404.0" cy="218.7890292623917" r="2.6" fill="#173b5f"/>
+<path d="M404.0,218.7890292623917 L420.6666666666667,218.66738342334247" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="19" data-value="11.179129572895237" cx="420.6666666666667" cy="218.66738342334247" r="2.6" fill="#173b5f"/>
+<path d="M420.6666666666667,218.66738342334247 L437.3333333333333,218.55845539904257" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="20" data-value="11.188331540854985" cx="437.3333333333333" cy="218.55845539904257" r="2.6" fill="#173b5f"/>
+<path d="M437.3333333333333,218.55845539904257 L454.0,218.46264114171618" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="21" data-value="11.196425690470488" cx="454.0" cy="218.46264114171618" r="2.6" fill="#173b5f"/>
+<path d="M454.0,218.46264114171618 L470.6666666666667,218.38034688852724" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="22" data-value="11.203377703838793" cx="470.6666666666667" cy="218.38034688852724" r="2.6" fill="#173b5f"/>
+<path d="M470.6666666666667,218.38034688852724 L487.3333333333333,218.311989420614" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="23" data-value="11.209152372328285" cx="487.3333333333333" cy="218.311989420614" r="2.6" fill="#173b5f"/>
+<path d="M487.3333333333333,218.311989420614 L504.0,218.2579963286093" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="24" data-value="11.213713574148185" cx="504.0" cy="218.2579963286093" r="2.6" fill="#173b5f"/>
+<path d="M504.0,218.2579963286093 L520.6666666666667,218.21880628480824" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="25" data-value="11.217024251356518" cx="520.6666666666667" cy="218.21880628480824" r="2.6" fill="#173b5f"/>
+<path d="M520.6666666666667,218.21880628480824 L537.3333333333333,218.19486932214974" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="26" data-value="11.219046386292435" cx="537.3333333333333" cy="218.19486932214974" r="2.6" fill="#173b5f"/>
+<path d="M537.3333333333333,218.19486932214974 L554.0,218.18664712018185" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="ebitda" data-t="27" data-value="11.219740977418581" cx="554.0" cy="218.18664712018185" r="2.6" fill="#173b5f"/>
+<rect x="610" y="98" width="562" height="300" rx="8" fill="white"/>
+<text x="630" y="130" font-size="18" fill="#173b5f" text-anchor="start" font-weight="700">Investment cash flows</text>
+<path d="M686.0,351.0 L1136.0,351.0" stroke="#cedae2" stroke-width="1"/>
+<text x="676" y="356.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">-46.80</text>
+<path d="M686.0,309.5 L1136.0,309.5" stroke="#cedae2" stroke-width="1"/>
+<text x="676" y="314.5" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">-25.53</text>
+<path d="M686.0,268.0 L1136.0,268.0" stroke="#cedae2" stroke-width="1"/>
+<text x="676" y="273.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">-4.25</text>
+<path d="M686.0,226.5 L1136.0,226.5" stroke="#cedae2" stroke-width="1"/>
+<text x="676" y="231.5" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">17.02</text>
+<path d="M686.0,185.0 L1136.0,185.0" stroke="#cedae2" stroke-width="1"/>
+<text x="676" y="190.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">38.30</text>
+<path d="M686.0,259.70838955366077 L1136.0,259.70838955366077" stroke="#8193a0" stroke-width="1"/>
+<text x="686.0" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">t0</text>
+<text x="769.3333333333334" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2031</text>
+<text x="869.3333333333334" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2037</text>
+<text x="952.6666666666667" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2042</text>
+<text x="1052.6666666666667" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2048</text>
+<text x="1136.0" y="377" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2053</text>
+<text x="634" y="157" font-size="14" fill="#00776a" text-anchor="start" font-weight="400">━  Project FCFF</text>
+<circle data-key="fcff" data-t="0" data-value="-2.0" cx="686.0" cy="263.60974042743595" r="2.6" fill="#00776a"/>
+<path d="M686.0,263.60974042743595 L702.6666666666666,320.5694631845536" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="1" data-value="-31.200000000000003" cx="702.6666666666666" cy="320.5694631845536" r="2.6" fill="#00776a"/>
+<path d="M702.6666666666666,320.5694631845536 L719.3333333333334,351.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="2" data-value="-46.8" cx="719.3333333333334" cy="351.0" r="2.6" fill="#00776a"/>
+<path d="M719.3333333333334,351.0 L736.0,244.53633579960734" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="3" data-value="7.777846312691198" cx="736.0" cy="244.53633579960734" r="2.6" fill="#00776a"/>
+<path d="M736.0,244.53633579960734 L752.6666666666666,241.77839382454772" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="4" data-value="9.191685807927819" cx="752.6666666666666" cy="241.77839382454772" r="2.6" fill="#00776a"/>
+<path d="M752.6666666666666,241.77839382454772 L769.3333333333334,241.7458085075177" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="5" data-value="9.208390440802065" cx="769.3333333333334" cy="241.7458085075177" r="2.6" fill="#00776a"/>
+<path d="M769.3333333333334,241.7458085075177 L786.0,241.71422470112879" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="6" data-value="9.224581656312159" cx="786.0" cy="241.71422470112879" r="2.6" fill="#00776a"/>
+<path d="M786.0,241.71422470112879 L802.6666666666666,241.6836764330577" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="7" data-value="9.240242010409734" cx="802.6666666666666" cy="241.6836764330577" r="2.6" fill="#00776a"/>
+<path d="M802.6666666666666,241.6836764330577 L819.3333333333334,241.65419862617307" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="8" data-value="9.255353600132562" cx="819.3333333333334" cy="241.65419862617307" r="2.6" fill="#00776a"/>
+<path d="M819.3333333333334,241.65419862617307 L836.0,241.62582712113556" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="9" data-value="9.2698980520188" cx="836.0" cy="241.62582712113556" r="2.6" fill="#00776a"/>
+<path d="M836.0,241.62582712113556 L852.6666666666666,241.5985986995642" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="10" data-value="9.283856510231011" cx="852.6666666666666" cy="241.5985986995642" r="2.6" fill="#00776a"/>
+<path d="M852.6666666666666,241.5985986995642 L869.3333333333334,241.57255110778246" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="11" data-value="9.297209624382743" cx="869.3333333333334" cy="241.57255110778246" r="2.6" fill="#00776a"/>
+<path d="M869.3333333333334,241.57255110778246 L886.0,241.54772308115975" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="12" data-value="9.30993753706018" cx="886.0" cy="241.54772308115975" r="2.6" fill="#00776a"/>
+<path d="M886.0,241.54772308115975 L902.6666666666666,241.52415436906202" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="13" data-value="9.322019871031289" cx="902.6666666666666" cy="241.52415436906202" r="2.6" fill="#00776a"/>
+<path d="M902.6666666666666,241.52415436906202 L919.3333333333334,247.3539120710904" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="14" data-value="6.333435716134618" cx="919.3333333333334" cy="247.3539120710904" r="2.6" fill="#00776a"/>
+<path d="M919.3333333333334,247.3539120710904 L936.0,241.3684201424707" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="15" data-value="9.401855923532063" cx="936.0" cy="241.3684201424707" r="2.6" fill="#00776a"/>
+<path d="M936.0,241.3684201424707 L952.6666666666667,241.34887839760478" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="16" data-value="9.411873861163496" cx="952.6666666666667" cy="241.34887839760478" r="2.6" fill="#00776a"/>
+<path d="M952.6666666666667,241.34887839760478 L969.3333333333333,241.33076562591225" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="17" data-value="9.42115924577953" cx="969.3333333333333" cy="241.33076562591225" r="2.6" fill="#00776a"/>
+<path d="M969.3333333333333,241.33076562591225 L986.0,241.31412704343052" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="18" data-value="9.429688897697574" cx="986.0" cy="241.31412704343052" r="2.6" fill="#00776a"/>
+<path d="M986.0,241.31412704343052 L1002.6666666666667,241.29900904358198" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="19" data-value="9.437439033656972" cx="1002.6666666666667" cy="241.29900904358198" r="2.6" fill="#00776a"/>
+<path d="M1002.6666666666667,241.29900904358198 L1019.3333333333333,241.28545922684106" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="20" data-value="9.444385251610342" cx="1019.3333333333333" cy="241.28545922684106" r="2.6" fill="#00776a"/>
+<path d="M1019.3333333333333,241.28545922684106 L1036.0,241.27352643114435" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="21" data-value="9.450502515134076" cx="1036.0" cy="241.27352643114435" r="2.6" fill="#00776a"/>
+<path d="M1036.0,241.27352643114435 L1052.6666666666667,241.2632607630619" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="22" data-value="9.455765137448537" cx="1052.6666666666667" cy="241.2632607630619" r="2.6" fill="#00776a"/>
+<path d="M1052.6666666666667,241.2632607630619 L1069.3333333333333,243.20538906663688" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="23" data-value="8.460146765038147" cx="1069.3333333333333" cy="243.20538906663688" r="2.6" fill="#00776a"/>
+<path d="M1069.3333333333333,243.20538906663688 L1086.0,243.1986132085868" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="24" data-value="8.463620360861384" cx="1086.0" cy="243.1986132085868" r="2.6" fill="#00776a"/>
+<path d="M1086.0,243.1986132085868 L1102.6666666666667,243.19366273320117" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="25" data-value="8.46615818714043" cx="1102.6666666666667" cy="243.19366273320117" r="2.6" fill="#00776a"/>
+<path d="M1102.6666666666667,243.19366273320117 L1119.3333333333333,243.19059314920324" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="26" data-value="8.46773178771995" cx="1119.3333333333333" cy="243.19059314920324" r="2.6" fill="#00776a"/>
+<path d="M1119.3333333333333,243.19059314920324 L1136.0,241.69801313641227" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="fcff" data-t="27" data-value="9.232892400585659" cx="1136.0" cy="241.69801313641227" r="2.6" fill="#00776a"/>
+<text x="849" y="157" font-size="14" fill="#173b5f" text-anchor="start" font-weight="400">━  Sponsor</text>
+<circle data-key="sponsor_cf" data-t="0" data-value="-3.0" cx="686.0" cy="265.56041586432355" r="2.6" fill="#173b5f"/>
+<path d="M686.0,265.56041586432355 L702.6666666666666,281.40536230307407" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="1" data-value="-11.122800000000002" cx="702.6666666666666" cy="281.40536230307407" r="2.6" fill="#173b5f"/>
+<path d="M702.6666666666666,281.40536230307407 L719.3333333333334,292.2538486777807" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="2" data-value="-16.6842" cx="719.3333333333334" cy="292.2538486777807" r="2.6" fill="#173b5f"/>
+<path d="M719.3333333333334,292.2538486777807 L736.0,254.53873611085578" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="3" data-value="2.6501863636799974" cx="736.0" cy="254.53873611085578" r="2.6" fill="#173b5f"/>
+<path d="M736.0,254.53873611085578 L752.6666666666666,254.50522196431206" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="4" data-value="2.667367154451213" cx="752.6666666666666" cy="254.50522196431206" r="2.6" fill="#173b5f"/>
+<path d="M752.6666666666666,254.50522196431206 L769.3333333333334,254.22408409077852" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="5" data-value="2.811490501788839" cx="769.3333333333334" cy="254.22408409077852" r="2.6" fill="#173b5f"/>
+<path d="M769.3333333333334,254.22408409077852 L786.0,253.92903453902088" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="6" data-value="2.9627455728161367" cx="786.0" cy="253.92903453902088" r="2.6" fill="#173b5f"/>
+<path d="M786.0,253.92903453902088 L802.6666666666666,253.61921246564177" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="7" data-value="3.1215736728272043" cx="802.6666666666666" cy="253.61921246564177" r="2.6" fill="#173b5f"/>
+<path d="M802.6666666666666,253.61921246564177 L819.3333333333334,253.29370422778746" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="8" data-value="3.2884431743849194" cx="819.3333333333334" cy="253.29370422778746" r="2.6" fill="#173b5f"/>
+<path d="M819.3333333333334,253.29370422778746 L836.0,252.95154018400754" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="9" data-value="3.463851157337662" cx="836.0" cy="252.95154018400754" r="2.6" fill="#173b5f"/>
+<path d="M836.0,252.95154018400754 L852.6666666666666,252.59169130237467" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="10" data-value="3.6483251476428107" cx="852.6666666666666" cy="252.59169130237467" r="2.6" fill="#173b5f"/>
+<path d="M852.6666666666666,252.59169130237467 L869.3333333333334,252.21306556428013" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="11" data-value="3.8424249609355123" cx="869.3333333333334" cy="252.21306556428013" r="2.6" fill="#173b5f"/>
+<path d="M869.3333333333334,252.21306556428013 L886.0,251.8145041516257" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="12" data-value="4.046744657137946" cx="886.0" cy="251.8145041516257" r="2.6" fill="#173b5f"/>
+<path d="M886.0,251.8145041516257 L902.6666666666666,251.39477740439435" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="13" data-value="4.261914612782167" cx="902.6666666666666" cy="251.39477740439435" r="2.6" fill="#173b5f"/>
+<path d="M902.6666666666666,251.39477740439435 L919.3333333333334,259.70838955366077" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="14" data-value="0.0" cx="919.3333333333334" cy="259.70838955366077" r="2.6" fill="#173b5f"/>
+<path d="M919.3333333333334,259.70838955366077 L936.0,242.06833696707685" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="15" data-value="9.04304850156396" cx="936.0" cy="242.06833696707685" r="2.6" fill="#173b5f"/>
+<path d="M936.0,242.06833696707685 L952.6666666666667,250.33277100416444" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="16" data-value="4.806344701020927" cx="952.6666666666667" cy="250.33277100416444" r="2.6" fill="#173b5f"/>
+<path d="M952.6666666666667,250.33277100416444 L969.3333333333333,249.81451394691777" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="17" data-value="5.072025524927529" cx="969.3333333333333" cy="249.81451394691777" r="2.6" fill="#173b5f"/>
+<path d="M969.3333333333333,249.81451394691777 L986.0,249.79795548489187" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="18" data-value="5.0805141036591674" cx="986.0" cy="249.79795548489187" r="2.6" fill="#173b5f"/>
+<path d="M986.0,249.79795548489187 L1002.6666666666667,249.78292113590504" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="19" data-value="5.088221356594504" cx="1002.6666666666667" cy="249.78292113590504" r="2.6" fill="#173b5f"/>
+<path d="M1002.6666666666667,249.78292113590504 L1019.3333333333333,249.76945859625243" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="20" data-value="5.095122832564316" cx="1019.3333333333333" cy="249.76945859625243" r="2.6" fill="#173b5f"/>
+<path d="M1019.3333333333333,249.76945859625243 L1036.0,249.75761680212435" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="21" data-value="5.101193444775943" cx="1036.0" cy="249.75761680212435" r="2.6" fill="#173b5f"/>
+<path d="M1036.0,249.75761680212435 L1052.6666666666667,249.7474459608385" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="22" data-value="5.106407454802172" cx="1052.6666666666667" cy="249.7474459608385" r="2.6" fill="#173b5f"/>
+<path d="M1052.6666666666667,249.7474459608385 L1069.3333333333333,243.64694280542574" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="23" data-value="8.233787356169291" cx="1069.3333333333333" cy="243.64694280542574" r="2.6" fill="#173b5f"/>
+<path d="M1069.3333333333333,243.64694280542574 L1086.0,243.64026973716113" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="24" data-value="8.237208257534217" cx="1086.0" cy="243.64026973716113" r="2.6" fill="#173b5f"/>
+<path d="M1086.0,243.64026973716113 L1102.6666666666667,243.63542619462882" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="25" data-value="8.239691265440467" cx="1102.6666666666667" cy="243.63542619462882" r="2.6" fill="#173b5f"/>
+<path d="M1102.6666666666667,243.63542619462882 L1119.3333333333333,243.63246779791666" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="26" data-value="8.241207866642403" cx="1119.3333333333333" cy="243.63246779791666" r="2.6" fill="#173b5f"/>
+<path d="M1119.3333333333333,243.63246779791666 L1136.0,185.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="sponsor_cf" data-t="27" data-value="38.298728809987026" cx="1136.0" cy="185.0" r="2.6" fill="#173b5f"/>
+<rect x="28" y="416" width="562" height="300" rx="8" fill="white"/>
+<text x="48" y="448" font-size="18" fill="#173b5f" text-anchor="start" font-weight="700">Debt profile</text>
+<path d="M104.0,669.0 L554.0,669.0" stroke="#cedae2" stroke-width="1"/>
+<text x="94" y="674.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">0.00</text>
+<path d="M104.0,627.5 L554.0,627.5" stroke="#cedae2" stroke-width="1"/>
+<text x="94" y="632.5" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">13.37</text>
+<path d="M104.0,586.0 L554.0,586.0" stroke="#cedae2" stroke-width="1"/>
+<text x="94" y="591.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">26.74</text>
+<path d="M104.0,544.5 L554.0,544.5" stroke="#cedae2" stroke-width="1"/>
+<text x="94" y="549.5" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">40.11</text>
+<path d="M104.0,503.0 L554.0,503.0" stroke="#cedae2" stroke-width="1"/>
+<text x="94" y="508.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">53.47</text>
+<path d="M104.0,669.0 L554.0,669.0" stroke="#8193a0" stroke-width="1"/>
+<text x="104.0" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">t0</text>
+<text x="187.33333333333331" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2031</text>
+<text x="287.33333333333337" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2037</text>
+<text x="370.6666666666667" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2042</text>
+<text x="470.6666666666667" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2048</text>
+<text x="554.0" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2053</text>
+<text x="52" y="475" font-size="14" fill="#00776a" text-anchor="start" font-weight="400">━  Closing principal</text>
+<circle data-key="debt" data-t="0" data-value="0.0" cx="104.0" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M104.0,669.0 L120.66666666666667,604.15625" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="1" data-value="20.8884" cx="120.66666666666667" cy="604.15625" r="2.6" fill="#00776a"/>
+<path d="M120.66666666666667,604.15625 L137.33333333333334,503.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="2" data-value="53.474304" cx="137.33333333333334" cy="503.0" r="2.6" fill="#00776a"/>
+<path d="M137.33333333333334,503.0 L154.0,503.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="3" data-value="53.474304" cx="154.0" cy="503.0" r="2.6" fill="#00776a"/>
+<path d="M154.0,503.0 L170.66666666666669,511.79137748644314" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="4" data-value="50.64229922717579" cx="170.66666666666669" cy="511.79137748644314" r="2.6" fill="#00776a"/>
+<path d="M170.66666666666669,511.79137748644314 L187.33333333333331,521.1102376220729" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="5" data-value="47.64037416798213" cx="187.33333333333331" cy="521.1102376220729" r="2.6" fill="#00776a"/>
+<path d="M187.33333333333331,521.1102376220729 L204.0,530.9882293658404" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="6" data-value="44.45833360523685" cx="204.0" cy="530.9882293658404" r="2.6" fill="#00776a"/>
+<path d="M204.0,530.9882293658404 L220.66666666666669,541.4589006142342" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="7" data-value="41.085370608726855" cx="220.66666666666669" cy="541.4589006142342" r="2.6" fill="#00776a"/>
+<path d="M220.66666666666669,541.4589006142342 L237.33333333333334,552.5578121375313" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="8" data-value="37.510029832426255" cx="237.33333333333334" cy="552.5578121375313" r="2.6" fill="#00776a"/>
+<path d="M237.33333333333334,552.5578121375313 L254.0,564.3226583522264" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="9" data-value="33.72016860954763" cx="254.0" cy="564.3226583522264" r="2.6" fill="#00776a"/>
+<path d="M254.0,564.3226583522264 L270.66666666666663,576.7933953398032" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="10" data-value="29.702915713296278" cx="270.66666666666663" cy="576.7933953398032" r="2.6" fill="#00776a"/>
+<path d="M270.66666666666663,576.7933953398032 L287.33333333333337,590.0123765466345" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="11" data-value="25.444627643269847" cx="287.33333333333337" cy="590.0123765466345" r="2.6" fill="#00776a"/>
+<path d="M287.33333333333337,590.0123765466345 L304.0,604.0244966258758" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="12" data-value="20.930842289041834" cx="304.0" cy="604.0244966258758" r="2.6" fill="#00776a"/>
+<path d="M304.0,604.0244966258758 L320.66666666666663,618.8773439098715" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="13" data-value="16.14622981356014" cx="320.66666666666663" cy="618.8773439098715" r="2.6" fill="#00776a"/>
+<path d="M320.66666666666663,618.8773439098715 L337.33333333333337,634.621362030907" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="14" data-value="11.074540589549542" cx="337.33333333333337" cy="634.621362030907" r="2.6" fill="#00776a"/>
+<path d="M337.33333333333337,634.621362030907 L354.0,651.3100212392045" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="15" data-value="5.698550012098308" cx="354.0" cy="651.3100212392045" r="2.6" fill="#00776a"/>
+<path d="M354.0,651.3100212392045 L370.6666666666667,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="16" data-value="0.0" cx="370.6666666666667" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M370.6666666666667,669.0 L387.3333333333333,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="17" data-value="0.0" cx="387.3333333333333" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M387.3333333333333,669.0 L404.0,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="18" data-value="0.0" cx="404.0" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M404.0,669.0 L420.6666666666667,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="19" data-value="0.0" cx="420.6666666666667" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M420.6666666666667,669.0 L437.3333333333333,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="20" data-value="0.0" cx="437.3333333333333" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M437.3333333333333,669.0 L454.0,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="21" data-value="0.0" cx="454.0" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M454.0,669.0 L470.6666666666667,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="22" data-value="0.0" cx="470.6666666666667" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M470.6666666666667,669.0 L487.3333333333333,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="23" data-value="0.0" cx="487.3333333333333" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M487.3333333333333,669.0 L504.0,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="24" data-value="0.0" cx="504.0" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M504.0,669.0 L520.6666666666667,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="25" data-value="0.0" cx="520.6666666666667" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M520.6666666666667,669.0 L537.3333333333333,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="26" data-value="0.0" cx="537.3333333333333" cy="669.0" r="2.6" fill="#00776a"/>
+<path d="M537.3333333333333,669.0 L554.0,669.0" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="debt" data-t="27" data-value="0.0" cx="554.0" cy="669.0" r="2.6" fill="#00776a"/>
+<text x="267" y="475" font-size="14" fill="#173b5f" text-anchor="start" font-weight="400">━  Scheduled service</text>
+<circle data-key="service" data-t="0" data-value="0.0" cx="104.0" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M104.0,669.0 L120.66666666666667,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="1" data-value="0.0" cx="120.66666666666667" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M120.66666666666667,669.0 L137.33333333333334,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="2" data-value="0.0" cx="137.33333333333334" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M137.33333333333334,669.0 L154.0,659.04" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="3" data-value="3.2084582399999997" cx="154.0" cy="659.04" r="2.6" fill="#173b5f"/>
+<path d="M154.0,659.04 L170.66666666666669,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="4" data-value="6.0404630128242065" cx="170.66666666666669" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M170.66666666666669,650.2486225135568 L187.33333333333331,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="5" data-value="6.0404630128242065" cx="187.33333333333331" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M187.33333333333331,650.2486225135568 L204.0,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="6" data-value="6.0404630128242065" cx="204.0" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M204.0,650.2486225135568 L220.66666666666669,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="7" data-value="6.0404630128242065" cx="220.66666666666669" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M220.66666666666669,650.2486225135568 L237.33333333333334,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="8" data-value="6.040463012824207" cx="237.33333333333334" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M237.33333333333334,650.2486225135568 L254.0,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="9" data-value="6.040463012824205" cx="254.0" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M254.0,650.2486225135568 L270.66666666666663,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="10" data-value="6.0404630128242065" cx="270.66666666666663" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M270.66666666666663,650.2486225135568 L287.33333333333337,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="11" data-value="6.0404630128242065" cx="287.33333333333337" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M287.33333333333337,650.2486225135568 L304.0,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="12" data-value="6.040463012824205" cx="304.0" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M304.0,650.2486225135568 L320.66666666666663,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="13" data-value="6.040463012824206" cx="320.66666666666663" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M320.66666666666663,650.2486225135568 L337.33333333333337,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="14" data-value="6.0404630128242065" cx="337.33333333333337" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M337.33333333333337,650.2486225135568 L354.0,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="15" data-value="6.0404630128242065" cx="354.0" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M354.0,650.2486225135568 L370.6666666666667,650.2486225135568" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="16" data-value="6.0404630128242065" cx="370.6666666666667" cy="650.2486225135568" r="2.6" fill="#173b5f"/>
+<path d="M370.6666666666667,650.2486225135568 L387.3333333333333,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="17" data-value="0.0" cx="387.3333333333333" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M387.3333333333333,669.0 L404.0,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="18" data-value="0.0" cx="404.0" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M404.0,669.0 L420.6666666666667,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="19" data-value="0.0" cx="420.6666666666667" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M420.6666666666667,669.0 L437.3333333333333,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="20" data-value="0.0" cx="437.3333333333333" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M437.3333333333333,669.0 L454.0,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="21" data-value="0.0" cx="454.0" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M454.0,669.0 L470.6666666666667,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="22" data-value="0.0" cx="470.6666666666667" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M470.6666666666667,669.0 L487.3333333333333,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="23" data-value="0.0" cx="487.3333333333333" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M487.3333333333333,669.0 L504.0,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="24" data-value="0.0" cx="504.0" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M504.0,669.0 L520.6666666666667,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="25" data-value="0.0" cx="520.6666666666667" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M520.6666666666667,669.0 L537.3333333333333,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="26" data-value="0.0" cx="537.3333333333333" cy="669.0" r="2.6" fill="#173b5f"/>
+<path d="M537.3333333333333,669.0 L554.0,669.0" stroke="#173b5f" stroke-width="2.4"/>
+<circle data-key="service" data-t="27" data-value="0.0" cx="554.0" cy="669.0" r="2.6" fill="#173b5f"/>
+<rect x="610" y="416" width="562" height="300" rx="8" fill="white"/>
+<text x="630" y="448" font-size="18" fill="#173b5f" text-anchor="start" font-weight="700">Debt service coverage  /  ×</text>
+<path d="M686.0,669.0 L1136.0,669.0" stroke="#cedae2" stroke-width="1"/>
+<text x="676" y="674.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">0.00</text>
+<path d="M686.0,627.5 L1136.0,627.5" stroke="#cedae2" stroke-width="1"/>
+<text x="676" y="632.5" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">0.67</text>
+<path d="M686.0,586.0 L1136.0,586.0" stroke="#cedae2" stroke-width="1"/>
+<text x="676" y="591.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">1.34</text>
+<path d="M686.0,544.5 L1136.0,544.5" stroke="#cedae2" stroke-width="1"/>
+<text x="676" y="549.5" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">2.02</text>
+<path d="M686.0,503.0 L1136.0,503.0" stroke="#cedae2" stroke-width="1"/>
+<text x="676" y="508.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">2.69</text>
+<path d="M686.0,669.0 L1136.0,669.0" stroke="#8193a0" stroke-width="1"/>
+<text x="686.0" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">t0</text>
+<text x="769.3333333333334" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2031</text>
+<text x="869.3333333333334" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2037</text>
+<text x="952.6666666666667" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2042</text>
+<text x="1052.6666666666667" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2048</text>
+<text x="1136.0" y="695" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2053</text>
+<text x="634" y="475" font-size="14" fill="#00776a" text-anchor="start" font-weight="400">━  DSCR</text>
+<circle data-key="dscr" data-t="3" data-value="2.686953211736737" cx="736.0" cy="503.0" r="2.6" fill="#00776a"/>
+<path d="M736.0,503.0 L752.6666666666666,566.3669590179181" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="4" data-value="1.6612661391392347" cx="752.6666666666666" cy="566.3669590179181" r="2.6" fill="#00776a"/>
+<path d="M752.6666666666666,566.3669590179181 L769.3333333333334,566.6305823351973" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="5" data-value="1.6569990095063911" cx="769.3333333333334" cy="566.6305823351973" r="2.6" fill="#00776a"/>
+<path d="M769.3333333333334,566.6305823351973 L786.0,566.9255251206339" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="6" data-value="1.6522249283942998" cx="786.0" cy="566.9255251206339" r="2.6" fill="#00776a"/>
+<path d="M786.0,566.9255251206339 L802.6666666666666,567.2535298901553" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="7" data-value="1.6469156906296587" cx="802.6666666666666" cy="567.2535298901553" r="2.6" fill="#00776a"/>
+<path d="M802.6666666666666,567.2535298901553 L819.3333333333334,567.6164376995315" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="8" data-value="1.6410414960274418" cx="819.3333333333334" cy="567.6164376995315" r="2.6" fill="#00776a"/>
+<path d="M819.3333333333334,567.6164376995315 L836.0,568.0161938936435" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="9" data-value="1.6345708563305696" cx="836.0" cy="568.0161938936435" r="2.6" fill="#00776a"/>
+<path d="M836.0,568.0161938936435 L852.6666666666666,568.4548541965655" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="10" data-value="1.6274704966329916" cx="852.6666666666666" cy="568.4548541965655" r="2.6" fill="#00776a"/>
+<path d="M852.6666666666666,568.4548541965655 L869.3333333333334,568.9345911628081" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="11" data-value="1.6197052509568808" cx="869.3333333333334" cy="568.9345911628081" r="2.6" fill="#00776a"/>
+<path d="M869.3333333333334,568.9345911628081 L886.0,569.4577010112826" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="12" data-value="1.6112379516348967" cx="886.0" cy="569.4577010112826" r="2.6" fill="#00776a"/>
+<path d="M886.0,569.4577010112826 L902.6666666666666,570.026610864843" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="13" data-value="1.6020293121275906" cx="902.6666666666666" cy="570.026610864843" r="2.6" fill="#00776a"/>
+<path d="M902.6666666666666,570.026610864843 L919.3333333333334,601.32697043952" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="14" data-value="1.0953871332860659" cx="919.3333333333334" cy="601.32697043952" r="2.6" fill="#00776a"/>
+<path d="M919.3333333333334,601.32697043952 L936.0,570.7221807617983" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="15" data-value="1.5907704942443877" cx="936.0" cy="570.7221807617983" r="2.6" fill="#00776a"/>
+<path d="M936.0,570.7221807617983 L952.6666666666667,571.4444802073384" stroke="#00776a" stroke-width="2.4"/>
+<circle data-key="dscr" data-t="16" data-value="1.579079019455054" cx="952.6666666666667" cy="571.4444802073384" r="2.6" fill="#00776a"/>
+<text x="849" y="475" font-size="14" fill="#b14125" text-anchor="start" font-weight="400">━  Illustrative floor</text>
+<circle data-key="floor" data-t="0" data-value="1.25" cx="686.0" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M686.0,591.7749857743595 L702.6666666666666,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="1" data-value="1.25" cx="702.6666666666666" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M702.6666666666666,591.7749857743595 L719.3333333333334,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="2" data-value="1.25" cx="719.3333333333334" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M719.3333333333334,591.7749857743595 L736.0,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="3" data-value="1.25" cx="736.0" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M736.0,591.7749857743595 L752.6666666666666,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="4" data-value="1.25" cx="752.6666666666666" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M752.6666666666666,591.7749857743595 L769.3333333333334,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="5" data-value="1.25" cx="769.3333333333334" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M769.3333333333334,591.7749857743595 L786.0,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="6" data-value="1.25" cx="786.0" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M786.0,591.7749857743595 L802.6666666666666,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="7" data-value="1.25" cx="802.6666666666666" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M802.6666666666666,591.7749857743595 L819.3333333333334,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="8" data-value="1.25" cx="819.3333333333334" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M819.3333333333334,591.7749857743595 L836.0,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="9" data-value="1.25" cx="836.0" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M836.0,591.7749857743595 L852.6666666666666,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="10" data-value="1.25" cx="852.6666666666666" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M852.6666666666666,591.7749857743595 L869.3333333333334,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="11" data-value="1.25" cx="869.3333333333334" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M869.3333333333334,591.7749857743595 L886.0,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="12" data-value="1.25" cx="886.0" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M886.0,591.7749857743595 L902.6666666666666,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="13" data-value="1.25" cx="902.6666666666666" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M902.6666666666666,591.7749857743595 L919.3333333333334,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="14" data-value="1.25" cx="919.3333333333334" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M919.3333333333334,591.7749857743595 L936.0,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="15" data-value="1.25" cx="936.0" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M936.0,591.7749857743595 L952.6666666666667,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="16" data-value="1.25" cx="952.6666666666667" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M952.6666666666667,591.7749857743595 L969.3333333333333,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="17" data-value="1.25" cx="969.3333333333333" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M969.3333333333333,591.7749857743595 L986.0,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="18" data-value="1.25" cx="986.0" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M986.0,591.7749857743595 L1002.6666666666667,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="19" data-value="1.25" cx="1002.6666666666667" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M1002.6666666666667,591.7749857743595 L1019.3333333333333,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="20" data-value="1.25" cx="1019.3333333333333" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M1019.3333333333333,591.7749857743595 L1036.0,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="21" data-value="1.25" cx="1036.0" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M1036.0,591.7749857743595 L1052.6666666666667,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="22" data-value="1.25" cx="1052.6666666666667" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M1052.6666666666667,591.7749857743595 L1069.3333333333333,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="23" data-value="1.25" cx="1069.3333333333333" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M1069.3333333333333,591.7749857743595 L1086.0,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="24" data-value="1.25" cx="1086.0" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M1086.0,591.7749857743595 L1102.6666666666667,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="25" data-value="1.25" cx="1102.6666666666667" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M1102.6666666666667,591.7749857743595 L1119.3333333333333,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="26" data-value="1.25" cx="1119.3333333333333" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<path d="M1119.3333333333333,591.7749857743595 L1136.0,591.7749857743595" stroke="#b14125" stroke-width="2.4"/>
+<circle data-key="floor" data-t="27" data-value="1.25" cx="1136.0" cy="591.7749857743595" r="2.6" fill="#b14125"/>
+<rect x="28" y="735" width="1144" height="454" rx="8" fill="white"/>
+<text x="48" y="767" font-size="18" fill="#173b5f" text-anchor="start" font-weight="700">Scenario comparison    /    Project NPV (USD m)</text>
+<text x="930" y="767" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">Min DSCR</text>
+<text x="1142" y="767" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">First failure</text>
+<text x="48" y="795" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Base</text>
+<rect x="530" y="784" width="83.67564346043429" height="12" fill="#00776a" data-key="project_npv" data-value="11.355543347741069"/>
+<text x="620.6756434604342" y="795" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">11.36</text>
+<text x="930" y="795" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">1.095</text>
+<text x="1142" y="795" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="821" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Upside</text>
+<rect x="530" y="810" width="172.5813215825524" height="12" fill="#00776a" data-key="project_npv" data-value="23.42084980999014"/>
+<text x="709.5813215825524" y="821" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">23.42</text>
+<text x="930" y="821" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">1.318</text>
+<text x="1142" y="821" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="847" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Downside</text>
+<rect x="474.7927919969394" y="836" width="55.2072080030606" height="12" fill="#b14125" data-key="project_npv" data-value="-7.492118586251964"/>
+<text x="467.7927919969394" y="847" font-size="13" fill="#173b5f" text-anchor="end" font-weight="400">-7.49</text>
+<text x="930" y="847" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">0.758</text>
+<text x="1142" y="847" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="873" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Combined</text>
+<rect x="310.0" y="862" width="220.0" height="12" fill="#b14125" data-key="project_npv" data-value="-29.85599432748084"/>
+<text x="303.0" y="873" font-size="13" fill="#173b5f" text-anchor="end" font-weight="400">-29.86</text>
+<text x="930" y="873" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">0.497</text>
+<text x="1142" y="873" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">2032-12-31</text>
+<text x="48" y="899" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">CAPEX +10%</text>
+<rect x="530" y="888" width="38.870011883730726" height="12" fill="#00776a" data-key="project_npv" data-value="5.275012974135351"/>
+<text x="575.8700118837307" y="899" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">5.28</text>
+<text x="930" y="899" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">1.015</text>
+<text x="1142" y="899" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="925" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">CAPEX +20%</text>
+<rect x="524.0643803070274" y="914" width="5.935619692972598" height="12" fill="#b14125" data-key="project_npv" data-value="-0.805517399470334"/>
+<text x="517.0643803070274" y="925" font-size="13" fill="#173b5f" text-anchor="end" font-weight="400">-0.81</text>
+<text x="930" y="925" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">0.948</text>
+<text x="1142" y="925" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="951" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Tariff -10%</text>
+<rect x="530" y="940" width="18.79480215919894" height="12" fill="#00776a" data-key="project_npv" data-value="2.550625030232583"/>
+<text x="555.794802159199" y="951" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">2.55</text>
+<text x="930" y="951" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">0.932</text>
+<text x="1142" y="951" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="977" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Tariff -20%</text>
+<rect x="483.9139608579635" y="966" width="46.086039142036526" height="12" fill="#b14125" data-key="project_npv" data-value="-6.25429328727592"/>
+<text x="476.9139608579635" y="977" font-size="13" fill="#173b5f" text-anchor="end" font-weight="400">-6.25</text>
+<text x="930" y="977" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">0.769</text>
+<text x="1142" y="977" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="1003" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Generation -10%</text>
+<rect x="530" y="992" width="18.794802159198877" height="12" fill="#00776a" data-key="project_npv" data-value="2.550625030232574"/>
+<text x="555.7948021591989" y="1003" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">2.55</text>
+<text x="930" y="1003" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">0.932</text>
+<text x="1142" y="1003" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="1029" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Generation -20%</text>
+<rect x="483.9139608579635" y="1018" width="46.08603914203652" height="12" fill="#b14125" data-key="project_npv" data-value="-6.254293287275919"/>
+<text x="476.9139608579635" y="1029" font-size="13" fill="#173b5f" text-anchor="end" font-weight="400">-6.25</text>
+<text x="930" y="1029" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">0.769</text>
+<text x="1142" y="1029" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="1055" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Rate +100bp</text>
+<rect x="530" y="1044" width="83.67564346043429" height="12" fill="#00776a" data-key="project_npv" data-value="11.355543347741069"/>
+<text x="620.6756434604342" y="1055" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">11.36</text>
+<text x="930" y="1055" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">1.034</text>
+<text x="1142" y="1055" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="1081" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Rate +200bp</text>
+<rect x="530" y="1070" width="83.67564346043429" height="12" fill="#00776a" data-key="project_npv" data-value="11.355543347741069"/>
+<text x="620.6756434604342" y="1081" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">11.36</text>
+<text x="930" y="1081" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">0.979</text>
+<text x="1142" y="1081" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="1107" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">OPEX +10%</text>
+<rect x="530" y="1096" width="73.99409002245679" height="12" fill="#00776a" data-key="project_npv" data-value="10.041668781716258"/>
+<text x="610.9940900224568" y="1107" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">10.04</text>
+<text x="930" y="1107" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">1.070</text>
+<text x="1142" y="1107" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="1133" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">OPEX +20%</text>
+<rect x="530" y="1122" width="64.31253658447928" height="12" fill="#00776a" data-key="project_npv" data-value="8.727794215691443"/>
+<text x="601.3125365844793" y="1133" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">8.73</text>
+<text x="930" y="1133" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">1.045</text>
+<text x="1142" y="1133" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<text x="48" y="1159" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Delay +1y</text>
+<rect x="530" y="1148" width="38.71678159312344" height="12" fill="#00776a" data-key="project_npv" data-value="5.254218234648219"/>
+<text x="575.7167815931234" y="1159" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">5.25</text>
+<text x="930" y="1159" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">1.042</text>
+<text x="1142" y="1159" font-size="14" fill="#173b5f" text-anchor="end" font-weight="400">—</text>
+<path d="M530,777 L530,1164" stroke="#173b5f" stroke-width="1"/>
+<rect x="28" y="1204" width="562" height="282" rx="8" fill="white"/>
+<text x="48" y="1236" font-size="18" fill="#173b5f" text-anchor="start" font-weight="700">Project NPV  /  USD m</text>
+<text x="48" y="1261" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Rows  ·  tariff      Columns  ·  works cost      *  funding failure</text>
+<text x="161.2" y="1287" font-size="12" fill="#173b5f" text-anchor="middle" font-weight="400">90%</text>
+<text x="251.60000000000002" y="1287" font-size="12" fill="#173b5f" text-anchor="middle" font-weight="400">100%</text>
+<text x="342.0" y="1287" font-size="12" fill="#173b5f" text-anchor="middle" font-weight="400">110%</text>
+<text x="432.40000000000003" y="1287" font-size="12" fill="#173b5f" text-anchor="middle" font-weight="400">120%</text>
+<text x="522.8" y="1287" font-size="12" fill="#173b5f" text-anchor="middle" font-weight="400">130%</text>
+<text x="103" y="1318.6" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">80%</text>
+<text x="103" y="1353.8" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">90%</text>
+<text x="103" y="1389.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">100%</text>
+<text x="103" y="1424.2" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">110%</text>
+<text x="103" y="1459.4" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">120%</text>
+<rect data-key="grid_project_npv" data-value="-0.17376291367021846" x="116.0" y="1297.0" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="161.2" y="1318.6" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">-0.17</text>
+<rect data-key="grid_project_npv" data-value="-6.25429328727592" x="206.4" y="1297.0" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="251.60000000000002" y="1318.6" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">-6.25</text>
+<rect data-key="grid_project_npv" data-value="-12.33482366088164" x="296.8" y="1297.0" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="342.0" y="1318.6" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">-12.33</text>
+<rect data-key="grid_project_npv" data-value="-18.415354034487326" x="387.20000000000005" y="1297.0" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="432.40000000000003" y="1318.6" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">-18.42</text>
+<rect data-key="grid_project_npv" data-value="-24.495884408093044" x="477.6" y="1297.0" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="522.8000000000001" y="1318.6" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">-24.50</text>
+<rect data-key="grid_project_npv" data-value="8.631155403838287" x="116.0" y="1332.2" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="161.2" y="1353.8" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">8.63</text>
+<rect data-key="grid_project_npv" data-value="2.550625030232583" x="206.4" y="1332.2" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="251.60000000000002" y="1353.8" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">2.55</text>
+<rect data-key="grid_project_npv" data-value="-3.5299053433731356" x="296.8" y="1332.2" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="342.0" y="1353.8" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">-3.53</text>
+<rect data-key="grid_project_npv" data-value="-9.610435716978822" x="387.20000000000005" y="1332.2" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="432.40000000000003" y="1353.8" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">-9.61</text>
+<rect data-key="grid_project_npv" data-value="-15.690966090584542" x="477.6" y="1332.2" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="522.8000000000001" y="1353.8" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">-15.69</text>
+<rect data-key="grid_project_npv" data-value="17.436073721346773" x="116.0" y="1367.4" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="161.2" y="1389.0" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">17.44</text>
+<rect data-key="grid_project_npv" data-value="11.355543347741069" x="206.4" y="1367.4" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="251.60000000000002" y="1389.0" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">11.36</text>
+<rect data-key="grid_project_npv" data-value="5.275012974135351" x="296.8" y="1367.4" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="342.0" y="1389.0" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">5.28</text>
+<rect data-key="grid_project_npv" data-value="-0.805517399470334" x="387.20000000000005" y="1367.4" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="432.40000000000003" y="1389.0" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">-0.81</text>
+<rect data-key="grid_project_npv" data-value="-6.886047773076054" x="477.6" y="1367.4" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="522.8000000000001" y="1389.0" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">-6.89</text>
+<rect data-key="grid_project_npv" data-value="26.24099203885527" x="116.0" y="1402.6" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="161.2" y="1424.1999999999998" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">26.24</text>
+<rect data-key="grid_project_npv" data-value="20.16046166524957" x="206.4" y="1402.6" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="251.60000000000002" y="1424.1999999999998" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">20.16</text>
+<rect data-key="grid_project_npv" data-value="14.07993129164385" x="296.8" y="1402.6" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="342.0" y="1424.1999999999998" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">14.08</text>
+<rect data-key="grid_project_npv" data-value="7.999400918038163" x="387.20000000000005" y="1402.6" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="432.40000000000003" y="1424.1999999999998" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">8.00</text>
+<rect data-key="grid_project_npv" data-value="1.9188705444324452" x="477.6" y="1402.6" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="522.8000000000001" y="1424.1999999999998" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.92</text>
+<rect data-key="grid_project_npv" data-value="35.045910356363756" x="116.0" y="1437.8" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="161.2" y="1459.3999999999999" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">35.05</text>
+<rect data-key="grid_project_npv" data-value="28.96537998275805" x="206.4" y="1437.8" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="251.60000000000002" y="1459.3999999999999" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">28.97</text>
+<rect data-key="grid_project_npv" data-value="22.884849609152333" x="296.8" y="1437.8" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="342.0" y="1459.3999999999999" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">22.88</text>
+<rect data-key="grid_project_npv" data-value="16.804319235546643" x="387.20000000000005" y="1437.8" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="432.40000000000003" y="1459.3999999999999" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">16.80</text>
+<rect data-key="grid_project_npv" data-value="10.723788861940925" x="477.6" y="1437.8" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="522.8000000000001" y="1459.3999999999999" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">10.72</text>
+<rect x="610" y="1204" width="562" height="282" rx="8" fill="white"/>
+<text x="630" y="1236" font-size="18" fill="#173b5f" text-anchor="start" font-weight="700">Minimum DSCR  /  ×</text>
+<text x="630" y="1261" font-size="13" fill="#173b5f" text-anchor="start" font-weight="400">Rows  ·  tariff      Columns  ·  works cost      *  funding failure</text>
+<text x="743.2" y="1287" font-size="12" fill="#173b5f" text-anchor="middle" font-weight="400">90%</text>
+<text x="833.6" y="1287" font-size="12" fill="#173b5f" text-anchor="middle" font-weight="400">100%</text>
+<text x="924.0" y="1287" font-size="12" fill="#173b5f" text-anchor="middle" font-weight="400">110%</text>
+<text x="1014.4000000000001" y="1287" font-size="12" fill="#173b5f" text-anchor="middle" font-weight="400">120%</text>
+<text x="1104.8" y="1287" font-size="12" fill="#173b5f" text-anchor="middle" font-weight="400">130%</text>
+<text x="685" y="1318.6" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">80%</text>
+<text x="685" y="1353.8" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">90%</text>
+<text x="685" y="1389.0" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">100%</text>
+<text x="685" y="1424.2" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">110%</text>
+<text x="685" y="1459.4" font-size="12" fill="#173b5f" text-anchor="end" font-weight="400">120%</text>
+<rect data-key="grid_min_dscr" data-value="0.8313697563267218" x="698.0" y="1297.0" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="743.2" y="1318.6" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">0.83</text>
+<rect data-key="grid_min_dscr" data-value="0.7690624711421522" x="788.4" y="1297.0" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="833.6" y="1318.6" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">0.77</text>
+<rect data-key="grid_min_dscr" data-value="0.7180837832638675" x="878.8" y="1297.0" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="924.0" y="1318.6" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">0.72</text>
+<rect data-key="grid_min_dscr" data-value="0.6756015433652974" x="969.2" y="1297.0" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="1014.4000000000001" y="1318.6" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">0.68</text>
+<rect data-key="grid_min_dscr" data-value="0.6513921871535016" x="1059.6" y="1297.0" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="1104.8" y="1318.6" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">0.65</text>
+<rect data-key="grid_min_dscr" data-value="1.0126612352955626" x="698.0" y="1332.2" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="743.2" y="1353.8" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.01</text>
+<rect data-key="grid_min_dscr" data-value="0.9322248022141091" x="788.4" y="1332.2" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="833.6" y="1353.8" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">0.93</text>
+<rect data-key="grid_min_dscr" data-value="0.8664131751474647" x="878.8" y="1332.2" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="924.0" y="1353.8" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">0.87</text>
+<rect data-key="grid_min_dscr" data-value="0.8115701525919281" x="969.2" y="1332.2" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="1014.4000000000001" y="1353.8" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">0.81</text>
+<rect data-key="grid_min_dscr" data-value="0.7651645181218587" x="1059.6" y="1332.2" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="1104.8" y="1353.8" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">0.77</text>
+<rect data-key="grid_min_dscr" data-value="1.193952714264404" x="698.0" y="1367.4" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="743.2" y="1389.0" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.19</text>
+<rect data-key="grid_min_dscr" data-value="1.0953871332860659" x="788.4" y="1367.4" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="833.6" y="1389.0" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.10</text>
+<rect data-key="grid_min_dscr" data-value="1.014742567031062" x="878.8" y="1367.4" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="924.0" y="1389.0" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.01</text>
+<rect data-key="grid_min_dscr" data-value="0.9475387618185588" x="969.2" y="1367.4" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="1014.4000000000001" y="1389.0" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">0.95</text>
+<rect data-key="grid_min_dscr" data-value="0.8906740035618256" x="1059.6" y="1367.4" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="1104.8" y="1389.0" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">0.89</text>
+<rect data-key="grid_min_dscr" data-value="1.3752441932332444" x="698.0" y="1402.6" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="743.2" y="1424.1999999999998" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.38</text>
+<rect data-key="grid_min_dscr" data-value="1.2585494643580228" x="788.4" y="1402.6" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="833.6" y="1424.1999999999998" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.26</text>
+<rect data-key="grid_min_dscr" data-value="1.1630719589146585" x="878.8" y="1402.6" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="924.0" y="1424.1999999999998" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.16</text>
+<rect data-key="grid_min_dscr" data-value="1.0835073710451895" x="969.2" y="1402.6" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="1014.4000000000001" y="1424.1999999999998" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.08</text>
+<rect data-key="grid_min_dscr" data-value="1.016183489001792" x="1059.6" y="1402.6" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="1104.8" y="1424.1999999999998" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.02</text>
+<rect data-key="grid_min_dscr" data-value="1.556535672202085" x="698.0" y="1437.8" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="743.2" y="1459.3999999999999" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.56</text>
+<rect data-key="grid_min_dscr" data-value="1.4217117954299794" x="788.4" y="1437.8" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="833.6" y="1459.3999999999999" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.42</text>
+<rect data-key="grid_min_dscr" data-value="1.3114013507982556" x="878.8" y="1437.8" width="88.4" height="33.2" fill="#a6dfd1"/>
+<text x="924.0" y="1459.3999999999999" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.31</text>
+<rect data-key="grid_min_dscr" data-value="1.2194759802718198" x="969.2" y="1437.8" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="1014.4000000000001" y="1459.3999999999999" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.22</text>
+<rect data-key="grid_min_dscr" data-value="1.141692974441759" x="1059.6" y="1437.8" width="88.4" height="33.2" fill="#ffd8ca"/>
+<text x="1104.8" y="1459.3999999999999" font-size="13" fill="#173b5f" text-anchor="middle" font-weight="400">1.14</text>
+</g></svg>

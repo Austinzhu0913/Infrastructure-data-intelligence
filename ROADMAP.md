@@ -10,6 +10,16 @@
 | AIIB | Rights-aware local validation and approved funding normalization | Synthetic verification only. Real records require evidence of authorized use. |
 | Cross-MDB discovery | [Audited local catalog](docs/mdb_catalog.md), grouped counts, source detail and review flags | One snapshot per input. Identity remains institution-specific. |
 
+## Infrastructure project finance and investment analysis
+
+The [synthetic solar SPV](docs/project_finance.md) adds annual limited-recourse financing, linked statements,
+project and sponsor valuation, credit tests, editable Excel schedules, stress cases and a reproducible investment memo.
+Keep analytical assumptions separate from the observed MDB datasets.
+
+The next proposed milestone is a funded replacement reserve and debt resizing comparison. Measure its effect
+on annual coverage, sponsor NPV, trapped cash and downside shortfalls. Require explicit reserve funding and release
+rules before comparing alternative debt structures. Monthly liquidity and default recovery remain outside this version.
+
 ## World Bank snapshot monitoring
 
 Implemented immutable local archives, verification, country coverage checks and field-level JSON and CSV comparisons. The two-snapshot method distinguishes reported new approvals from records first seen in the comparison. A missing record alone cannot establish cancellation.

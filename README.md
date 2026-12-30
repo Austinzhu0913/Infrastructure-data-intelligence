@@ -8,6 +8,40 @@
 
 [Read the economic research brief](docs/research_brief.md) · [Verified results](results/2026-12-22/) · [Reproduce the project](#reproduce)
 
+## Infrastructure Project Finance and Investment Analysis
+
+**Independent infrastructure investment research and project finance analytics prototype.**
+This standalone, synthetic 100 MW solar SPV links construction funding and annual operations to three financial
+statements, debt service, taxes, distributions and DCF valuation. It uses no MDB project observations.
+All terms and thresholds are illustrative. No actual investment, approval or advice is represented.
+
+| Base case, nominal USD million | Result |
+|---|---:|
+| Investment excluding opening reserve | 83.281 |
+| Project IRR / NPV at 8% | 9.717% / 11.356 |
+| Sponsor IRR / NPV at 11.5% | 11.400% / −0.271 |
+| Minimum DSCR / LLCR at commissioning | 1.095× / 1.662× |
+
+**Screening conclusion — requires restructuring.** The 2040 replacement locks dividends under the 1.25× test.
+Base payments remain funded. Combined stress produces the first payment gap in 2032. Compare 15 named cases
+and a 25-point tariff and construction cost grid before interpreting the positive project NPV.
+
+[Investment memo](docs/project_finance_investment_memo.md) · [Learning guide](docs/project_finance_learning_guide.md) · [Model and formulas](docs/project_finance.md) · [Versioned tables](results/2026-12-30/)
+
+![Solar SPV annual performance, financing, stress tests and sensitivity matrices](assets/project_finance_dashboard.svg)
+
+Run from the repository root using fresh output paths. The first command is offline and standard-library only.
+The optional Excel generator builds an editable formula model. Use local LibreOffice for the verification switch.
+
+```bash
+python project_finance.py --output outputs/project_finance/base
+python -m pip install -r requirements-finance-excel.txt
+python project_finance_excel.py --output outputs/project_finance/Infrastructure_Project_Finance_Model.xlsx --verify
+```
+
+Select a case in Summary C5. Annual periods can hide intra-year liquidity risks.
+After a missed obligation, future schedules are conditional and sponsor valuation is withheld.
+
 ## World Bank live project intelligence
 
 [Latest verified brief](results/2026-12-24/wb_live_brief.md) · [Source checks and lifecycle rules](docs/wb_live.md) · [Snapshot inventory](results/2026-12-24/wb_live_inventory.json)
